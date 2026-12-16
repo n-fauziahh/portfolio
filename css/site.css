@@ -571,10 +571,10 @@ html.has-pnav { scroll-padding-top: 136px; }
 .exhibit,.exhibit>*,.split>*{min-width:0}.tree{max-width:100%}
 
 /* ===== Type scale: one set of sizes for every page =====
-   Display 38–64 · Section 28–44 · Card title 20–26 · Lead 19–24
+   Display 32–52 · Section 28–44 · Card title 20–26 · Lead 19–24
    Body 17–19 · Secondary 16 · Caption 13.5 · Label 12–15 */
 body{font-size:clamp(17px,1.35vw,19px)}
-h1,.intro h1{font-size:clamp(38px,5.2vw,64px)}
+h1,.intro h1{font-size:clamp(32px,4.2vw,52px)}
 h2,.section-head h2{font-size:clamp(28px,3.4vw,44px)}
 .lead,.intro .lead,.case-hero .sub{font-size:clamp(19px,2vw,24px)}
 .feature h3,.next-case h3{font-size:clamp(22px,2.2vw,26px)}
