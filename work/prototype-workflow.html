@@ -54,59 +54,58 @@
 <section id="map"><div class="wrap">
   <p class="chapter-tag"><i>0</i> The skill</p>
   <h2 class="short">How the prototype skill works, from a brief to a published prototype</h2>
-  <p class="lead short">The team wrote most of this skill. The parts marked <b>Mine</b> are what I added to it. I drew this map from the skill’s own instructions.</p>
+  <p class="lead short">The team wrote most of this skill. The parts marked <b>Mine</b> are what I added. Each box says what happens, and the small line says why.</p>
   <figure class="exhibit">
     <p class="ex-n">The prototype skill</p>
-    <p class="ex-t">Four parts: where the design comes from, the rules and steps, the checks, and what comes out</p>
+    <p class="ex-t">Read it left to right: what goes in, what Claude follows, what gets checked, and what comes out</p>
     <div class="smap">
       <div class="zone z-in">
-        <h4>Start</h4><p>The skill first asks where the design comes from</p>
-        <div class="box">A Figma design</div>
-        <div class="box">A description from the designer</div>
-        <div class="box">The live app</div>
-        <div class="box">A prototype that already exists</div>
-        <div class="box">The product’s frontend code<small>read through Azure DevOps</small></div>
+        <h4>1 · Start</h4><p>Before building, Claude asks where the design comes from</p>
+        <div class="box">A Figma design<small>It reads the frames and the designer’s notes on the board.</small></div>
+        <div class="box">A description<small>It asks what the screen must do before how it looks.</small></div>
+        <div class="box">The live app<small>It copies the real page structure and classes.</small></div>
+        <div class="box">An existing prototype<small>A new feature on a built screen is an edit, not a new folder.</small></div>
+        <div class="box">The product’s code<small>For screens the live app can’t show, such as ones behind a permission.</small></div>
       </div>
       <div class="zone z-core">
-        <h4>The skill</h4><p>Claude Code follows the /prototype skill</p>
+        <h4>2 · Build</h4><p>Claude follows three rules, in seven steps</p>
         <div class="engine">/prototype</div>
         <p class="sub">Three rules</p>
-        <div class="box">Colours, sizes and icons come only from the design system<small>492 tokens, 252 icons</small></div>
-        <div class="box">Table and filter labels come only from the team’s naming list<small>143 terms</small></div>
-        <div class="box mine">Sentences follow the design team’s UX writing rules<small>39 rules, added 4 Nov 2026</small></div>
-        <p class="sub">Steps</p>
+        <div class="box">Colours, sizes and icons only from the design system<small>A made-up class name fails quietly: the text just shows in the browser’s default style.</small></div>
+        <div class="box">Table and filter labels only from the team’s naming list<small>The live app has nine labels for one creation date. The list picks one.</small></div>
+        <div class="box mine">Sentences follow the design team’s 39 UX writing rules<small>Nothing on screen promises something nobody has built.</small></div>
+        <p class="sub">Seven steps</p>
         <ol>
-          <li>Start a new branch</li>
-          <li>Find the design system’s name for each part</li>
-          <li>Copy the real markup</li>
-          <li class="mine">Build the page. New pages start with the shared cards, fields and drawer (my change, 23 Sep)</li>
-          <li>Build the Stages panel</li>
-          <li>Check that it renders</li>
-          <li class="mine">Check the copy before anyone sees it (my step, 4 Nov)</li>
-          <li>Write the flows in FLOWS.md</li>
+          <li>Open a new branch, so the live prototype stays safe</li>
+          <li>Look up each part’s real name in the design system</li>
+          <li>Copy the real markup, don’t redraw it</li>
+          <li class="mine">Build the page from the shared cards, fields and drawer (my change, 23 Sep)</li>
+          <li>Add the screen to the Stages panel</li>
+          <li class="mine">Look at it, and check the copy before anyone sees it (my step, 4 Nov)</li>
+          <li>Write each journey in FLOWS.md</li>
         </ol>
       </div>
       <div class="zone z-chk">
-        <h4>Checks</h4><p>Scripts run before anyone sees the page</p>
-        <div class="box">Every class and icon exists in the design system</div>
-        <div class="box">Labels match the naming list</div>
-        <div class="box">Every tab, drawer and dialog has its own link</div>
-        <div class="box">FLOWS.md covers every click in the code</div>
-        <div class="box">Screens copied from code are still up to date</div>
-        <div class="box mine">The copy follows the UX writing rules and the 358-term glossary<small>3 scripts, from my UX writing skill</small></div>
-        <div class="box">Every button can really be clicked</div>
+        <h4>3 · Check</h4><p>Scripts catch what looks fine on screen</p>
+        <div class="box">Classes and icons exist<small>Catches an icon name that sounds right but shows nothing.</small></div>
+        <div class="box">Labels match the naming list<small>Wrong labels must be fixed. Unclear ones are for the designer to judge.</small></div>
+        <div class="box">Every tab, drawer and dialog has a link<small>So feedback points to one exact screen.</small></div>
+        <div class="box">FLOWS.md covers every click<small>So no click is left out of a journey.</small></div>
+        <div class="box">Screens copied from code are up to date<small>Flags a copy that may be older than the product.</small></div>
+        <div class="box mine">The copy follows the rules and the 358-term glossary<small>Fails must be fixed. The rest is for a person to judge.</small></div>
+        <div class="box">Every button can be clicked<small>A page can look perfect and still be unclickable.</small></div>
       </div>
       <div class="zone z-out">
-        <h4>Out</h4><p>Other team skills take it from here</p>
-        <div class="box">/prototype-commit<small>asks whether to write a new version, then publishes</small></div>
-        <div class="box">The release notes page<small>one entry per version</small></div>
-        <div class="box">GitHub Pages<small>one link for developers</small></div>
-        <div class="box">/prototype-to-figma<small>Figma frames, organised by the flows</small></div>
-        <div class="box">/prototype-handover<small>writes the handover notes</small></div>
+        <h4>4 · Ship</h4><p>Other team skills take it from here</p>
+        <div class="box">/prototype-commit<small>Checks the links, asks “Add these changes to a new version?”, then publishes.</small></div>
+        <div class="box">The release notes page<small>Per version: what changed, and the decisions behind it.</small></div>
+        <div class="box">GitHub Pages<small>One link for developers, always the latest version.</small></div>
+        <div class="box">/prototype-to-figma<small>Builds Figma frames from the team’s real components, one section per flow.</small></div>
+        <div class="box">/prototype-handover<small>Writes the handover notes, including new labels for the naming list.</small></div>
       </div>
     </div>
     <div class="smap-key"><span>Team’s work</span><span class="k-mine">Mine</span></div>
-    <p class="ex-s">Source: the prototype skill’s instructions and git history in the team repo, up to 4 Nov 2026. Most of the skill was written by team members. Mine: the UX writing rule and its three copy scripts (4 Nov), and the shared parts in new pages (23 Sep).</p>
+    <p class="ex-s">Source: the prototype skills’ instructions and git history in the team repo, up to 4 Nov 2026. Most of the skill was written by team members. Mine: the UX writing rule and its three copy scripts (4 Nov), and the shared parts in new pages (23 Sep).</p>
   </figure>
 </div></section>
 
