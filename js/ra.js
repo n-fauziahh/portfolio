@@ -2,62 +2,32 @@
 (function () {
   'use strict';
 
-  /* ---------- Prototype tour: a public copy of the prototype's Stages drawer ---------- */
-  var SHOTS = {
-    'trip-planner': { img: 'trip-planner', url: 'prototype/?tab=phase-3&sub=trip-planner', cap: '<b>Trip Planner.</b> Unavailable vehicles show a hatched block with the reason: cleaning, maintenance, inactive.' },
-    'trip-overview': { img: 'trip-overview', url: 'prototype/?tab=phase-3&sub=trip-planner', cap: '<b>Assign resources.</b> Opening a trip shows each stop and the vehicle, trailer and driver assigned to it.' },
-    'trips': { img: 'trips', url: 'prototype/?tab=phase-3&sub=trip-actions', cap: '<b>Trips list.</b> Where planners start trip actions.' },
-    'driver-info': { img: 'driver-info', url: 'prototype/?tab=phase-4&sub=driver-information', cap: '<b>Driver details.</b> Status, active period and working hours for every driver, in one table.' },
-    'leave-requests': { img: 'leave-requests', url: 'prototype/?tab=phase-4&sub=manager', cap: '<b>Leave requests.</b> Pending requests sit beside the timeline. A warning icon marks the ones that clash with work.' },
-    'leave-warning': { img: 'leave-warning', url: 'prototype/?tab=phase-4&sub=manager', cap: '<b>The warning (v10).</b> Before approving, the manager sees the driver’s planned trips, and how many others are already on leave.' },
-    'add-event': { img: 'add-event', url: 'prototype/?tab=phase-4&sub=manager', cap: '<b>Add event.</b> Mark a driver unavailable for a period, once or repeating.' },
-    'driving-hours': { img: 'driving-hours', url: 'prototype/?tab=phase-6&sub=trip-planner', cap: '<b>Driving hours.</b> My early design, now being improved by a team member.' },
-    'select-driver': { img: 'select-driver', url: 'prototype/?tab=phase-7&sub=trip-details', cap: '<b>Select driver.</b> My early design for recommendations, now being improved by a team member.' },
-    'team-availability': { img: 'team-availability', url: 'prototype/?tab=phase-8&sub=team-manager', cap: '<b>Team availability.</b> The same logic for office staff: planners, operators, managers.' }
-  };
-  var PHASES = [
-    { n: 1, t: 'Fleet per subgroup', s: ['tech', 'Tech only'], flows: [['Fleet refactor', null]] },
-    { n: 2, t: 'Fleet foundations', s: ['done', 'Design done'], flows: [['Carrier groups', null], ['New fleet menu', null]] },
-    { n: 3, t: 'Basic availability', s: ['done', 'Design done'], flows: [['Trip Planner', 'trip-planner'], ['Assign resources', 'trip-overview'], ['Trip actions', 'trips']] },
-    { n: 4, t: 'Richer driver availability', s: ['design', 'In design'], flows: [['Driver details', 'driver-info'], ['Leave requests', 'leave-requests'], ['Leave warning', 'leave-warning'], ['Add event', 'add-event']] },
-    { n: 5, t: 'Driving hours integration', s: ['up', 'Upcoming'], flows: [['Not designed yet', null]] },
-    { n: 6, t: 'Driving hours in planning', s: ['design', 'In design'], flows: [['Trip Planner', 'driving-hours']] },
-    { n: 7, t: 'Resource recommendations', s: ['design', 'In design'], flows: [['Select driver', 'select-driver']] },
-    { n: 8, t: 'Office staff availability', s: ['done', 'Design done'], flows: [['Team availability', 'team-availability']] }
-  ];
-
+  /* ---------- Prototype tour: real screens with the real Stages drawer, made clickable ---------- */
+  var FLOWS = [ { "name": "Carrier Group Setup", "phase": "Phase 2 · Fleet Management & Foundations", "status": "Design done", "url": "resource-availability/prototype/?tab=phase-2&sub=carrier-group-setup" }, { "name": "Fleet and Driver Management - New Menu", "phase": "Phase 2 · Fleet Management & Foundations", "status": "Design done", "url": "resource-availability/prototype/?tab=phase-2&sub=new-menu" }, { "name": "Fleet and Driver Management - Add Events", "phase": "Phase 3 · Basic Resource Availability", "status": "Design done", "url": "resource-availability/prototype/?tab=phase-3&sub=add-events" }, { "name": "Trip Planner", "phase": "Phase 3 · Basic Resource Availability", "status": "Design done", "url": "resource-availability/prototype/?tab=phase-3&sub=trip-planner" }, { "name": "Trip Actions", "phase": "Phase 3 · Basic Resource Availability", "status": "Design done", "url": "resource-availability/prototype/?tab=phase-3&sub=trip-actions" }, { "name": "Fleet and Driver Management - Advanced Driver Information", "phase": "Phase 4 · Richer Driver Availability", "status": "In design", "url": "resource-availability/prototype/?tab=phase-4&sub=driver-information" }, { "name": "Fleet and Driver Management - Manager", "phase": "Phase 4 · Richer Driver Availability", "status": "In design", "url": "resource-availability/prototype/?tab=phase-4&sub=manager" }, { "name": "Trip Planner", "phase": "Phase 6 · Driving Hours as Planning Information", "status": "In design", "url": "resource-availability/prototype/?tab=phase-6&sub=trip-planner" }, { "name": "Trip Planner", "phase": "Phase 7 · Resource Recommendations", "status": "In design", "url": "resource-availability/prototype/?tab=phase-7&sub=trip-planner" }, { "name": "Trip Details - Actions", "phase": "Phase 7 · Resource Recommendations", "status": "In design", "url": "resource-availability/prototype/?tab=phase-7&sub=trip-details" }, { "name": "Team Availability", "phase": "Phase 8 · Office Personnel Availability", "status": "Design done", "url": "resource-availability/prototype/?tab=phase-8&sub=team-availability" }, { "name": "Team Availability - Manager", "phase": "Phase 8 · Office Personnel Availability", "status": "Design done", "url": "resource-availability/prototype/?tab=phase-8&sub=team-manager" } ];
+  var ROWS = [17.501, 19.923, 27.298, 29.719, 32.141, 39.516, 44.139, 64.392, 75.289, 77.711, 85.085, 87.507]; /* each flow row's top, as % of the drawer image height */
   var tour = document.getElementById('tour');
-  if (tour && tour.querySelector('.stages')) {
-    var list = tour.querySelector('.stages');
-    var img = tour.querySelector('.scr img');
-    var url = tour.querySelector('.bar-top span');
-    var cap = tour.querySelector('.tour-cap');
-    var html = '<h5>Stages · 8 phases</h5>';
-    PHASES.forEach(function (p) {
-      html += '<div class="ph"><div class="ph-h"><em>' + p.n + '</em>' + p.t + '<span class="badge ' + p.s[0] + '">' + p.s[1] + '</span></div>';
-      p.flows.forEach(function (f) {
-        html += f[1]
-          ? '<button type="button" class="flow" data-k="' + f[1] + '" aria-pressed="false">' + f[0] + '</button>'
-          : '<span class="flow off">' + f[0] + '</span>';
-      });
-      html += '</div>';
+  if (tour && tour.querySelector('.pt-screen')) {
+    var bg = tour.querySelector('.pt-bg'), dr = tour.querySelector('.pt-dr'), box = tour.querySelector('.pt-drawer');
+    var inner = tour.querySelector('.pt-in'), url = tour.querySelector('.bar-top span'), cap = tour.querySelector('.tour-cap');
+    var D = '../assets/resource-availability/tour/';
+    FLOWS.forEach(function (f, i) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'pt-hit'; b.style.top = ROWS[i] + '%';
+      b.setAttribute('aria-label', f.phase + ': ' + f.name);
+      b.addEventListener('click', function () { pick(i); });
+      inner.appendChild(b);
     });
-    list.innerHTML = html;
-    var buttons = list.querySelectorAll('button.flow');
-    function pick(k) {
-      var s = SHOTS[k];
-      img.src = '../assets/resource-availability/' + s.img + '.webp';
-      img.alt = cap.textContent = '';
-      cap.innerHTML = s.cap;
-      img.alt = cap.textContent;
-      url.textContent = 'resource-availability/' + s.url;
-      buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.k === k ? 'true' : 'false'); });
+    var hits = inner.querySelectorAll('.pt-hit');
+    function pick(i, first) {
+      var f = FLOWS[i];
+      bg.src = D + 'bg' + i + '.webp'; dr.src = D + 'dr' + i + '.webp';
+      bg.alt = 'Prototype screen: ' + f.name + ', ' + f.phase;
+      url.textContent = f.url;
+      cap.innerHTML = '<b>' + f.name + '</b> · ' + f.phase + ' · ' + f.status;
+      hits.forEach(function (h, k) { h.setAttribute('aria-pressed', k === i ? 'true' : 'false'); });
+      if (first) box.scrollTop = 0;
     }
-    list.addEventListener('click', function (e) {
-      var b = e.target.closest('button.flow');
-      if (b) pick(b.dataset.k);
-    });
-    pick('trip-planner');
+    pick(3, true);
   }
 
   /* ---------- Version explorer: changes per version, from the release notes ---------- */

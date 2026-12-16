@@ -639,3 +639,16 @@ section{padding:clamp(56px,8vw,104px) 0}
 @media (max-width:760px){.psteps>li{grid-template-columns:30px 1fr}.psteps .pwhy,.psteps .out{grid-column:2}.pwrap .phead{display:none}}
 .psteps .pwhy i{display:none}@media (max-width:760px){.psteps .pwhy i{display:block}}
 .case-hero h1{font-size:clamp(30px,3.6vw,44px)}
+
+/* Prototype tour: real screenshot + real Stages drawer, clickable rows */
+.pt-wrap{overflow-x:auto}
+.pt-screen{position:relative;aspect-ratio:1440/900;line-height:0;background:#aaa}
+.pt-bg{width:100%;height:100%;display:block}
+.pt-drawer{position:absolute;left:60.07%;top:22.33%;width:39.86%;height:77.56%;overflow-y:auto;background:#fff;scrollbar-width:thin;overscroll-behavior:contain}
+.pt-in{position:relative}
+.pt-dr{width:100%;height:auto;display:block}
+.pt-hit{position:absolute;left:4.18%;width:91.64%;height:2.2%;border:0;background:transparent;border-radius:10px;cursor:pointer;padding:0}
+.pt-hit:hover{background:rgba(120,160,40,.14)}
+.pt-hit:focus-visible{outline:2px solid #1d4fa3;outline-offset:1px}
+.pt-hit[aria-pressed="true"]{background:transparent;cursor:default}
+@media (max-width:700px){.pt-screen{min-width:720px}}
