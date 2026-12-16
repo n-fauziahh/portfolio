@@ -69,7 +69,7 @@
       case 'g': case 'G': toggleOverview(); break;
       case 'Escape': toggleOverview(false); break;
       case 'f': case 'F':
-        document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.();
+        document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.().catch(() => {});
         break;
     }
   });

@@ -79,6 +79,7 @@ b { font-weight: 600; color: var(--ink); }
   padding: 20px 40px; border-radius: 999px; transition: transform .2s var(--ease), box-shadow .2s;
 }
 .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(23, 24, 28, .18); }
+.mail { margin-top: 28px; font-size: 20px; color: var(--muted); }
 .btn.ghost { background: var(--card); color: var(--ink); border: 1px solid var(--line); }
 
 /* ---------- cards ---------- */
