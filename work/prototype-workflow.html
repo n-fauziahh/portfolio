@@ -24,7 +24,7 @@
   <a class="back" href="resource-availability.html">← Resource Availability</a>
   <h1>How I built the Resource Availability prototype with the team’s tools, and what I added to them</h1>
   <p class="sub">Our design team shares a set of Claude Code tools for prototyping, built by several team members. This page shows what I made with them on one feature, and the parts I added for everyone. Read the <a href="resource-availability.html">case study</a> first for the big picture.</p>
-  <nav class="toc" aria-label="On this page"><a href="#summary">Summary</a><a href="#split">Mine and the team’s</a><a href="#system">1 · Design system</a><a href="#decisions">2 · Versions</a><a href="#handover">3 · Handover</a><a href="#added">4 · What I added</a></nav>
+  <nav class="toc" aria-label="On this page"><a href="#summary">Summary</a><a href="#split">Mine and the team’s</a><a href="#map">0 · The skill</a><a href="#system">1 · Design system</a><a href="#decisions">2 · Versions</a><a href="#handover">3 · Handover</a><a href="#added">4 · What I added</a></nav>
 </header>
 
 <section id="summary"><div class="wrap">
@@ -51,6 +51,65 @@
 </div></section>
 
 <div class="story">
+<section id="map"><div class="wrap">
+  <p class="chapter-tag"><i>0</i> The skill</p>
+  <h2 class="short">How the prototype skill works, from a brief to a published prototype</h2>
+  <p class="lead short">The team wrote most of this skill. The parts marked <b>Mine</b> are what I added to it. I drew this map from the skill’s own instructions.</p>
+  <figure class="exhibit">
+    <p class="ex-n">The prototype skill</p>
+    <p class="ex-t">Four parts: where the design comes from, the rules and steps, the checks, and what comes out</p>
+    <div class="smap">
+      <div class="zone z-in">
+        <h4>Start</h4><p>The skill first asks where the design comes from</p>
+        <div class="box">A Figma design</div>
+        <div class="box">A description from the designer</div>
+        <div class="box">The live app</div>
+        <div class="box">A prototype that already exists</div>
+        <div class="box">The product’s frontend code<small>read through Azure DevOps</small></div>
+      </div>
+      <div class="zone z-core">
+        <h4>The skill</h4><p>Claude Code follows the /prototype skill</p>
+        <div class="engine">/prototype</div>
+        <p class="sub">Three rules</p>
+        <div class="box">Colours, sizes and icons come only from the design system<small>492 tokens, 252 icons</small></div>
+        <div class="box">Table and filter labels come only from the team’s naming list<small>143 terms</small></div>
+        <div class="box mine">Sentences follow the design team’s UX writing rules<small>39 rules, added 4 Nov 2026</small></div>
+        <p class="sub">Steps</p>
+        <ol>
+          <li>Start a new branch</li>
+          <li>Find the design system’s name for each part</li>
+          <li>Copy the real markup</li>
+          <li class="mine">Build the page. New pages start with the shared cards, fields and drawer (my change, 23 Sep)</li>
+          <li>Build the Stages panel</li>
+          <li>Check that it renders</li>
+          <li class="mine">Check the copy before anyone sees it (my step, 4 Nov)</li>
+          <li>Write the flows in FLOWS.md</li>
+        </ol>
+      </div>
+      <div class="zone z-chk">
+        <h4>Checks</h4><p>Scripts run before anyone sees the page</p>
+        <div class="box">Every class and icon exists in the design system</div>
+        <div class="box">Labels match the naming list</div>
+        <div class="box">Every tab, drawer and dialog has its own link</div>
+        <div class="box">FLOWS.md covers every click in the code</div>
+        <div class="box">Screens copied from code are still up to date</div>
+        <div class="box mine">The copy follows the UX writing rules and the 358-term glossary<small>3 scripts, from my UX writing skill</small></div>
+        <div class="box">Every button can really be clicked</div>
+      </div>
+      <div class="zone z-out">
+        <h4>Out</h4><p>Other team skills take it from here</p>
+        <div class="box">/prototype-commit<small>asks whether to write a new version, then publishes</small></div>
+        <div class="box">The release notes page<small>one entry per version</small></div>
+        <div class="box">GitHub Pages<small>one link for developers</small></div>
+        <div class="box">/prototype-to-figma<small>Figma frames, organised by the flows</small></div>
+        <div class="box">/prototype-handover<small>writes the handover notes</small></div>
+      </div>
+    </div>
+    <div class="smap-key"><span>Team’s work</span><span class="k-mine">Mine</span></div>
+    <p class="ex-s">Source: the prototype skill’s instructions and git history in the team repo, up to 4 Nov 2026. Most of the skill was written by team members. Mine: the UX writing rule and its three copy scripts (4 Nov), and the shared parts in new pages (23 Sep).</p>
+  </figure>
+</div></section>
+
 <section id="system"><div class="wrap">
   <p class="chapter-tag"><i>1</i> Design system</p>
   <h2 class="short">Every colour, space and icon comes from the design system</h2>
