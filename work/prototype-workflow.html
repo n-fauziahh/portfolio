@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The prototype workflow | Nabila Fauziah</title>
+<meta name="description" content="How our design team's Claude Code prototype skills turn a design into versioned, checked, developer-ready working code.">
+<link rel="icon" href="../assets/brand/logo-nf.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<div class="progress"></div>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="../index.html" aria-label="Home"><img src="../assets/brand/logo-nf.png" alt=""></a>
+  <ul><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#about">About</a></li><li><a class="pill" href="../index.html#contact">Contact</a></li></ul>
+  <button class="notes-toggle" type="button">Notes on</button>
+</div></header>
+
+<main>
+<header class="case-hero wrap">
+  <a class="back" href="resource-availability.html">← Resource Availability</a>
+  <h1>The prototype workflow: from a design to code developers can build from</h1>
+  <p class="sub">Our design team’s Claude Code skills, shown on the Resource Availability prototype. A detail page: read the <a href="resource-availability.html">case study</a> first for the big picture.</p>
+</header>
+
+<section id="summary"><div class="wrap">
+  <p class="eyebrow">In 30 seconds</p>
+  <ol class="exec">
+    <li><div><b>Prototypes are working code on the real design system.</b><p>Developers see real components and tokens, not a picture.</p></div></li>
+    <li><div><b>Every version is checked, logged and published by a skill.</b><p>Designers never type git. One command saves, another publishes after checks.</p></div></li>
+    <li><div><b>Developers get one link with four views.</b><p>Flows, specs, a Stages drawer and release notes, all built from the same source.</p></div></li>
+  </ol>
+</div></section>
+
+<section id="pipeline"><div class="wrap">
+  <figure class="exhibit">
+    <p class="ex-n">Exhibit 1</p>
+    <p class="ex-t">Five skills take a prototype from first build to developer handover</p>
+    <div class="steps" style="--n:5">
+      <div><h5><span class="skill">/prototype</span></h5><p>Builds pages from the design system.</p><span class="out">working HTML</span></div>
+      <div><h5><span class="skill">/ux-writing</span></h5><p>Checks the copy on every page.</p><span class="out">clean copy</span></div>
+      <div><h5><span class="skill">/prototype-to-figma</span></h5><p>Rebuilds screens from the Figma library.</p><span class="out">Figma frames</span></div>
+      <div><h5><span class="skill">/prototype-commit</span></h5><p>Saves, checks, offers <span class="skill">/ux-review</span>, publishes.</p><span class="out">a new version</span></div>
+      <div><h5>Handover skill</h5><p>Writes flows and specs from the build.</p><span class="out">developer docs</span></div>
+    </div>
+    <p class="ex-s">Source: the team’s prototype skills. The UX checks are explained on <a href="ux-checks.html">their own page</a>.</p>
+  </figure>
+</div></section>
+
+<div class="story">
+<section id="system"><div class="wrap">
+  <p class="chapter-tag"><i>1</i> Design system</p>
+  <h2 class="short">The prototype may not invent a single colour, spacing or icon</h2>
+  <div class="tally" style="margin-top:22px">
+    <div><b>492</b><span>design tokens the prototype can use</span></div>
+    <div><b>252</b><span>icons from the system</span></div>
+    <div><b>DS gap</b><span>label shown when a part is missing; sent to the design system team, not patched locally</span></div>
+  </div>
+  <figure class="exhibit">
+    <p class="ex-n">Exhibit 2</p>
+    <p class="ex-t">Real components, so developers recognise every part</p>
+    <div class="browser" style="max-width:900px"><div class="bar-top"><i></i><i></i><i></i><span>…/phase-4/driver-information</span><b>v10</b></div>
+      <div class="scr"><img src="../assets/resource-availability/driver-info.webp" alt="Driver table built from design-system components" loading="lazy"></div></div>
+    <p class="ex-s">Source: prototype v10, built with <span class="skill">/prototype</span> on the compiled design system.</p>
+  </figure>
+</div></section>
+
+<section id="figma"><div class="wrap">
+  <p class="chapter-tag"><i>2</i> Figma</p>
+  <h2 class="short">Figma frames are rebuilt from the prototype, not drawn from scratch</h2>
+  <figure class="exhibit">
+    <p class="ex-n">Exhibit 3</p>
+    <p class="ex-t">Code first, then Figma for critique and visual polish</p>
+    <div class="steps" style="--n:3">
+      <div><h5>HTML prototype</h5><p>Holds the behaviour and the states.</p></div>
+      <div><h5><span class="skill">/prototype-to-figma</span></h5><p>Rebuilds each screen from library components bound to tokens.</p></div>
+      <div><h5>Designer check</h5><p>Five checks before a frame counts as done.</p></div>
+    </div>
+    <p class="ex-s">Source: Figma handover notes, 29 Oct 2026.</p>
+  </figure>
+  <p class="todo">Add one Figma screenshot (the leave-warning frames) and name the 5 checks.</p>
+</div></section>
+
+<section id="decisions"><div class="wrap">
+  <p class="chapter-tag"><i>3</i> Versions</p>
+  <h2 class="short">Each version lists its changes and the numbered decisions behind them</h2>
+  <p class="lead short">Here is one decision, from the log to the screen: the leave warning in v10.</p>
+  <div class="two" style="margin-top:22px;max-width:900px">
+    <figure class="exhibit" style="margin:0">
+      <p class="ex-n">Exhibit 4 · Before deciding</p>
+      <p class="ex-t">A warning icon marks requests that clash with planned work</p>
+      <div class="browser"><div class="bar-top"><i></i><i></i><i></i><span>…/phase-4/manager</span><b>v10</b></div>
+        <div class="scr"><img src="../assets/resource-availability/leave-panel.webp" alt="Leave request panel; one card has a warning icon" loading="lazy"><span class="hot" style="left:6%;top:40%">1</span></div></div>
+      <p class="ex-s">Decision D35. Source: prototype v10.</p>
+    </figure>
+    <figure class="exhibit" style="margin:0">
+      <p class="ex-n">Exhibit 5 · Opening it</p>
+      <p class="ex-t">One message, numbers never names, and it never blocks approval</p>
+      <div class="browser"><div class="bar-top"><i></i><i></i><i></i><span>…/phase-4/manager · request</span><b>v10</b></div>
+        <div class="scr"><img src="../assets/resource-availability/leave-drawer.webp" alt="Request drawer with a warning that 3 other drivers are already on leave" loading="lazy"><span class="hot" style="left:3%;top:12%">2</span><span class="hot" style="left:82%;top:16%">3</span><span class="hot" style="left:80%;top:96.5%">4</span></div></div>
+      <p class="ex-s">Decisions D34, D37, D26. Source: prototype v10, decided with the product owner.</p>
+    </figure>
+  </div>
+  <div class="hot-notes" style="grid-template-columns:repeat(4,1fr)">
+    <p><span><b>Flag first.</b> The card warns before anyone opens it.</span></p>
+    <p><span><b>Counts, not names:</b> “3 other drivers are already on leave.”</span></p>
+    <p><span><b>“Driver’s request”</b> badge: who asked for it.</span></p>
+    <p><span><b>Approve stays open.</b> The planner decides, the tool informs.</span></p>
+  </div>
+</div></section>
+
+<section id="branches"><div class="wrap">
+  <p class="chapter-tag"><i>4</i> Branches</p>
+  <h2 class="short">Designers never type git: “commit” saves, “publish” goes live</h2>
+  <div>
+    <figure class="exhibit">
+      <p class="ex-n">Exhibit 6</p>
+      <p class="ex-t">Only a checked “publish” reaches the link testers open</p>
+      <div class="svg-scroll"><svg viewBox="0 0 700 190" role="img" aria-labelledby="gf-t">
+      <title id="gf-t">Branch flow: branch from main, commit, run three gates, publish to main, GitHub Pages serves it, tag the version shown to an audience.</title>
+      <line x1="20" y1="40" x2="680" y2="40" stroke="#17181c" stroke-width="2"/>
+      <text x="20" y="24" font-size="13" fill="#6b7280" font-family="Hanken Grotesk, sans-serif">main → GitHub Pages (the shared link)</text>
+      <path d="M80 40 C 110 40, 110 120, 150 120 L 440 120 C 480 120, 480 40, 520 40" fill="none" stroke="#2e6bd1" stroke-width="2"/>
+      <g fill="#fff" stroke="#2e6bd1" stroke-width="2"><circle cx="190" cy="120" r="7"/><circle cx="260" cy="120" r="7"/><circle cx="330" cy="120" r="7"/></g>
+      <rect x="375" y="104" width="70" height="32" rx="8" fill="#fff6d6" stroke="#f0c94a"/>
+      <text x="410" y="125" font-size="12.5" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" fill="#17181c">3 gates</text>
+      <circle cx="80" cy="40" r="7" fill="#17181c"/><circle cx="520" cy="40" r="8" fill="#17181c"/>
+      <path d="M560 26 h88 l10 14 l-10 14 h-88z" fill="#e8f3ec" stroke="#1f7a4d"/>
+      <text x="606" y="45" font-size="12" text-anchor="middle" font-family="ui-monospace, monospace" fill="#17181c">tag</text>
+      <g font-size="12.5" font-family="Hanken Grotesk, sans-serif" fill="#3a3d45" text-anchor="middle">
+        <text x="80" y="66">branch</text>
+        <text x="260" y="150">commit (saves, doesn’t publish)</text>
+        <text x="520" y="66">publish</text>
+        <text x="606" y="78">prototype-date-audience</text>
+      </g>
+      <text x="410" y="178" font-size="12" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" fill="#6b7280">handover build · flow check · naming check, then a browser check</text>
+    </svg></div>
+      <p class="ex-s">Source: team git guidelines, agreed 14 Oct 2026 after an audit of 1,041 commits.</p>
+    </figure>
+    <figure class="exhibit" style="max-width:620px">
+      <p class="ex-n">Exhibit 7</p>
+      <p class="ex-t">One folder per prototype, one landing page per folder</p>
+      <pre class="tree"><b>prototypes/</b>
+└─ <b>resource-availability/</b>   <s># branch: same name</s>
+   ├─ index.html          <s># landing page</s>
+   ├─ <em>prototype/</em>           <s># the one link + Stages</s>
+   ├─ <em>release/</em>             <s># “what’s new” for users</s>
+   ├─ <em>test-cases/</em>          <s># usability scripts</s>
+   ├─ release-notes.json  <s># v1–v10, D1–D37</s>
+   ├─ FLOWS.md · HANDOVER.md
+   └─ internal/alt2 · alt3 <s># design directions</s></pre>
+      <p class="ex-s">Source: prototype repository, Nov 2026.</p>
+    </figure>
+  </div>
+  <p class="short" style="color:var(--ink-2)">Every version shown to users gets a tag (prototype, date, audience), so we can reopen exactly what they saw.</p>
+</div></section>
+
+<section id="handover"><div class="wrap">
+  <p class="chapter-tag"><i>5</i> Handover</p>
+  <h2 class="short">Developers get one link, four views, and one rule</h2>
+  <figure class="exhibit">
+    <p class="ex-n">Exhibit 8</p>
+    <p class="ex-t">If the prototype and the story disagree, the story wins</p>
+    <div class="steps" style="--n:4">
+      <div><h5>Flows</h5><p>28 flows: role, steps, decisions, open questions.</p><span class="out">What does the user do?</span></div>
+      <div><h5>Specs</h5><p>Rules and edge cases, like the leave warning.</p><span class="out">What are the rules?</span></div>
+      <div><h5>Stages drawer</h5><p>What is designed, and what isn’t yet.</p><span class="out">Is this final?</span></div>
+      <div><h5>Release notes</h5><p>What changed, and why.</p><span class="out">What’s new?</span></div>
+    </div>
+    <p class="ex-s">Source: handover skill output; the rule was agreed at refinement on 29 Oct 2026.</p>
+  </figure>
+  <div class="sidebar"><h4>Who built what</h4><p>Teammates built <span class="skill">/prototype</span>, <span class="skill">/prototype-to-figma</span>, the handover skill, versioning and the git rules. I built the Resource Availability prototype on top of them, and the UX checks inside the workflow.</p></div>
+</div></section>
+</div>
+
+<section><div class="wrap">
+  <a class="next-case" href="ux-checks.html"><span>Next →</span><h3>The two UX checks inside the workflow</h3></a>
+</div></section>
+</main>
+<footer>Nabila Fauziah · <a href="../index.html#contact">Get in touch</a></footer>
+<script src="../js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The UX checks | Nabila Fauziah</title>
+<meta name="description" content="Two Claude Code skills I built to check copy and usability inside the prototype workflow: /ux-writing and /ux-review.">
+<link rel="icon" href="../assets/brand/logo-nf.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<div class="progress"></div>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="../index.html" aria-label="Home"><img src="../assets/brand/logo-nf.png" alt=""></a>
+  <ul><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#about">About</a></li><li><a class="pill" href="../index.html#contact">Contact</a></li></ul>
+  <button class="notes-toggle" type="button">Notes on</button>
+</div></header>
+
+<main>
+<header class="case-hero wrap">
+  <a class="back" href="resource-availability.html">← Resource Availability</a>
+  <h1>The UX checks: two skills that review copy and usability before anyone else sees a screen</h1>
+  <p class="sub">I built both checks and placed them in our team’s prototype workflow. This detail page explains what they check, when they run, and what they leave to the designer.</p>
+</header>
+
+<section id="summary"><div class="wrap">
+  <p class="eyebrow">In 30 seconds</p>
+  <ol class="exec">
+    <li><div><b><span class="skill">/ux-writing</span> checks every word against 39 rules and a 358-term glossary.</b><p>It runs on every page while the prototype is built.</p></div></li>
+    <li><div><b><span class="skill">/ux-review</span> checks the flow against Nielsen’s 10 heuristics, read for logistics.</b><p>It is offered when a version is published, and only runs if the designer says yes.</p></div></li>
+    <li><div><b>Both suggest; neither changes the design.</b><p>The designer decides. A sync guard stops a commit if the rules in the prototype are out of date.</p></div></li>
+  </ol>
+</div></section>
+
+<section id="pattern"><div class="wrap">
+  <figure class="exhibit">
+    <p class="ex-n">Exhibit 1</p>
+    <p class="ex-t">Both checks follow one pattern: one source of rules, copied into the prototype, guarded at commit</p>
+    <div class="steps" style="--n:4">
+      <div><h5>Source of truth</h5><p>Rules live in the team’s knowledge vault.</p><span class="out">edited in one place</span></div>
+      <div><h5>Generated copy</h5><p>A script copies the rules into the prototype repo.</p><span class="out">same rules everywhere</span></div>
+      <div><h5>Run</h5><p>Writing: while building. Review: at publish.</p><span class="out">findings, not edits</span></div>
+      <div><h5>Sync guard</h5><p>A commit is refused while the copy is behind the source.</p><span class="out">no stale rules</span></div>
+    </div>
+    <p class="ex-s">Source: skill files for <span class="skill">/ux-writing</span> (4 Nov 2026) and <span class="skill">/ux-review</span> (24 Nov 2026).</p>
+  </figure>
+</div></section>
+
+<div class="story">
+<section id="writing"><div class="wrap">
+  <p class="chapter-tag"><i>1</i> <span class="skill">/ux-writing</span></p>
+  <h2 class="short">Copy is checked by scripts first, then by judgement, and never invented</h2>
+  <div class="two" style="margin-top:22px">
+    <figure class="exhibit" style="margin:0">
+      <p class="ex-n">Exhibit 2</p>
+      <p class="ex-t">Two modes: write new copy, or review copy that exists</p>
+      <table class="htable">
+        <tr><th>Mode</th><th>What it needs</th><th>What it does</th></tr>
+        <tr><td>Create</td><td>Where the text lives, who reads it, what happened, what to do next, tone</td><td>Writes copy that follows the rules. If a behaviour isn’t defined, it asks instead of guessing.</td></tr>
+        <tr><td>Review</td><td>A page or a component</td><td>Runs 3 scripts, then applies the rules in a fixed order.</td></tr>
+      </table>
+      <p class="ex-s">Tone options: neutral-operational, reassuring, blocking.</p>
+    </figure>
+    <figure class="exhibit" style="margin:0">
+      <p class="ex-n">Exhibit 3</p>
+      <p class="ex-t">Every finding is a fail to fix, or a check for the designer to judge</p>
+      <div class="sev">
+        <div class="c"><b>Fail</b><span>Breaks a hard rule. Fixed before the version is saved.</span></div>
+        <div class="m"><b>Check</b><span>Might be wrong. The designer decides.</span></div>
+        <div class="n"><b>Dismissed</b><span>Judged fine and logged, so it isn’t raised again.</span></div>
+      </div>
+      <p class="ex-s">Hard rules come first. Example: every claim must trace to a source.</p>
+    </figure>
+  </div>
+  <figure class="exhibit">
+    <p class="ex-n">Exhibit 4</p>
+    <p class="ex-t">The result: short, glossary-consistent labels a planner reads at a glance</p>
+    <div class="browser" style="max-width:900px"><div class="bar-top"><i></i><i></i><i></i><span>…/phase-3/add-event</span><b>v10</b></div>
+      <div class="scr"><img src="../assets/resource-availability/add-event.webp" alt="Add event form with short, consistent labels" loading="lazy"></div></div>
+    <p class="ex-s">Source: prototype v10. Names and places are replaced with fictional ones.</p>
+  </figure>
+</div></section>
+
+<section id="review"><div class="wrap">
+  <p class="chapter-tag"><i>2</i> <span class="skill">/ux-review</span></p>
+  <h2 class="short">The usability review asks first, then checks the riskiest heuristics first</h2>
+  <div class="two" style="margin-top:22px">
+    <figure class="exhibit" style="margin:0">
+      <p class="ex-n">Exhibit 5</p>
+      <p class="ex-t">It always asks, because a review at the wrong moment is noise</p>
+      <div class="ask">
+        <p>Do you want me to check the UX against the heuristic evaluation? I’ll go through the ten heuristics and give you suggestions to consider later. Nothing changes now.</p>
+        <div class="btns"><span>Yes, check it</span><span>Not now</span></div>
+      </div>
+      <p class="ex-s">Source: the skill’s opening question, shown when a version is published with <span class="skill">/prototype-commit</span>.</p>
+    </figure>
+    <figure class="exhibit" style="margin:0">
+      <p class="ex-n">Exhibit 6</p>
+      <p class="ex-t">Before it starts, it needs five facts about the work</p>
+      <div class="chiprow"><span class="dchip">Who is the user</span><span class="dchip">Which task</span><span class="dchip">How often</span><span class="dchip">What’s at stake</span><span class="dchip">Which device</span></div>
+      <p class="ex-s" style="margin-top:14px">These decide which heuristics matter most. A driver on a phone weighs status and error recovery higher; finance weighs error prevention and consistency.</p>
+    </figure>
+  </div>
+
+  <figure class="exhibit">
+    <p class="ex-n">Exhibit 7</p>
+    <p class="ex-t">Nielsen’s 10 heuristics, written as questions a logistics planner would ask</p>
+    <div class="table-scroll"><table class="htable">
+      <tr><th>#</th><th>Heuristic</th><th>In logistics terms</th></tr>
+      <tr><td>1</td><td>Visibility of system status</td><td>Can I see at once who is free, booked or on leave?</td></tr>
+      <tr><td>2</td><td>Match with the real world</td><td>Does it use the words planners and drivers use?</td></tr>
+      <tr><td>3</td><td>User control and freedom</td><td>Can I undo an assignment without starting over?</td></tr>
+      <tr><td>4</td><td>Consistency and standards</td><td>Does “unavailable” mean the same on every screen?</td></tr>
+      <tr class="key"><td>5</td><td>Error prevention</td><td>Does it warn me before I double-book a driver?</td></tr>
+      <tr><td>6</td><td>Recognition over recall</td><td>Do I see the driver’s hours, or must I remember them?</td></tr>
+      <tr><td>7</td><td>Flexibility and efficiency</td><td>Can I plan 40 trips fast, not one at a time?</td></tr>
+      <tr><td>8</td><td>Minimal design</td><td>Is the screen showing only what helps this decision?</td></tr>
+      <tr><td>9</td><td>Recover from errors</td><td>If something fails, do I know what to do next?</td></tr>
+      <tr><td>10</td><td>Help and documentation</td><td>Can I find the rule when I’m unsure?</td></tr>
+    </table></div>
+    <p class="ex-s">Source: Jakob Nielsen, <a href="https://www.nngroup.com/articles/ten-usability-heuristics/">10 Usability Heuristics for User Interface Design</a>, Nielsen Norman Group (first published 1994). The logistics questions are mine.</p>
+  </figure>
+  <p class="todo">Shorten the questions in rows 1–10 if they don’t match the skill’s own wording.</p>
+
+  <figure class="exhibit">
+    <p class="ex-n">Exhibit 8</p>
+    <p class="ex-t">Findings are ranked, each comes with a fix, and nothing is applied</p>
+    <div class="steps" style="--n:4">
+      <div><h5>Rank</h5><p>Critical, major, minor. Optional 0–4 score per heuristic.</p></div>
+      <div><h5>Fix</h5><p>Each finding has one concrete suggestion.</p></div>
+      <div><h5>Scale</h5><p>What breaks with 10× more drivers or trips?</p></div>
+      <div><h5>Keep</h5><p>Strengths to protect in the next version.</p></div>
+    </div>
+    <p class="ex-s">Output: a <code>UX-REVIEW.md</code> file in the prototype folder, with a checkbox per finding.</p>
+  </figure>
+
+  <div class="sidebar"><h4>In the Resource Availability case</h4><p>Heuristic 5, error prevention, is the leave warning: a planner sees that other drivers are already on leave before approving another request. In the usability test, the planner asked for the same kind of warning before double-booking a driver, and the next version added it. <a href="prototype-workflow.html#decisions">See the decision →</a></p></div>
+  <p class="todo check">Confirm: when did I build /ux-review (it replaced /ux-critique and /ux-usability-heuristics on 19 Nov)? Was it run on this prototype, and what did it find?</p>
+</div></section>
+</div>
+
+<section><div class="wrap">
+  <a class="next-case" href="resource-availability.html"><span>Back to the case →</span><h3>Resource Availability: the big picture</h3></a>
+</div></section>
+</main>
+<footer>Nabila Fauziah · <a href="../index.html#contact">Get in touch</a></footer>
+<script src="../js/site.js"></script>
+</body>
+</html>

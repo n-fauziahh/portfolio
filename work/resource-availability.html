@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Resource Availability | Nabila Fauziah</title>
-<meta name="description" content="How I took a 42-story business brief to a tested, developer-ready prototype with a team-built set of Claude Code skills.">
+<meta name="description" content="From a 42-story brief to a tested prototype developers could build from, using Claude Code skills.">
 <link rel="icon" href="../assets/brand/logo-nf.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,24 +22,48 @@
 <main>
 <header class="case-hero wrap">
   <a class="back" href="../index.html#work">← All work</a>
-  <h1>Resource Availability: from a 42-story brief to a tested prototype developers could build from</h1>
-  <p class="sub">Planners tracked which drivers and trucks were free on paper and from memory. I designed the replacement end to end, using Claude Code skills our design team built together.</p>
+  <h1>Planners tracked driver availability from memory. I designed the system that replaces it.</h1>
+  <p class="sub">A complex B2B logistics feature, taken from a vague brief to a tested, developer-ready prototype in working code.</p>
   <dl class="facts">
     <div><dt>My role</dt><dd>Product Designer · owned 6 of 8 phases</dd></div>
-    <div><dt>Company</dt><dd>CtrlChain · B2B logistics software</dd></div>
+    <div><dt>Company</dt><dd>CtrlChain · B2B transport software</dd></div>
     <div><dt>Timeline</dt><dd>Jul – Nov 2026</dd></div>
-    <div><dt>Tools</dt><dd>Claude Code, Figma, GitHub Pages, Lyssna</dd></div>
+    <div><dt>Tools</dt><dd>Claude Code, GitHub, Figma, Lyssna</dd></div>
   </dl>
-  <div class="metrics" style="margin-top:28px">
-    <div class="metric"><b>10</b><span>prototype versions in 5 weeks</span></div>
-    <div class="metric"><b>37</b><span>decisions logged, each with a source</span></div>
-    <div class="metric"><b>9</b><span>stories ready for development</span></div>
-  </div>
 </header>
+
+<section id="summary"><div class="wrap">
+  <p class="eyebrow">The big picture in 30 seconds</p>
+  <ol class="exec">
+    <li><div><b>Problem: availability lived in people’s heads.</b><p>Planners at a 50-driver carrier kept it on paper and “sometimes forget one or two drivers”.</p></div></li>
+    <li><div><b>Solution: show who can’t take a trip, and why, where planners assign work.</b><p>Built as a working prototype on the real design system, then tested with a planner.</p></div></li>
+    <li><div><b>Result: 9 stories ready for development, every decision traceable.</b><p>10 versions, 37 numbered decisions, one link for developers, product and testers.</p></div></li>
+  </ol>
+</div></section>
+
+<section id="fit"><div class="wrap">
+  <figure class="exhibit">
+    <p class="ex-n">Exhibit 1</p>
+    <p class="ex-t">What this case shows, against what a UX Engineer is asked to do</p>
+    <div class="fit">
+      <div class="fit-h"><span>The role asks for</span><span>What I did here</span><span>Evidence</span></div>
+      <div><span>Semi-defined problem → tested prototype in code</span><span>A 42-story brief with no acceptance criteria became a working HTML prototype</span><a href="#solution">Exhibit 5</a></div>
+      <div><span>Discovery: interviews, workflow, synthesis</span><span>Planner interviews, processed into traceable insights</span><a href="research-repository.html">Research skill →</a></div>
+      <div><span>Design systems and tokens</span><span>Prototype uses only the system’s real tokens and components</span><a href="prototype-workflow.html">Prototype workflow →</a></div>
+      <div><span>Testable specs: rules, edge cases, criteria</span><span>28 flows and specs for developers; scripted test cases with success criteria</span><a href="prototype-workflow.html#handover">Handover →</a></div>
+      <div><span>Quality and accessibility checks</span><span>Copy checked on every page; 10-heuristic review at publish; status never shown by colour alone</span><a href="ux-checks.html">UX checks →</a></div>
+      <div><span>Work with engineers in GitHub</span><span>Branch, checks, publish; “where prototype and story disagree, the story wins”</span><a href="prototype-workflow.html#branches">Branches →</a></div>
+      <div><span>Make assumptions visible</span><span>Every decision has a status (agreed / not yet) and a source</span><a href="#delivery">Exhibit 7</a></div>
+      <div><span>Complex, regulated B2B domain</span><span>Driver availability, leave and a legal limit on what a planner may see</span><a href="#tested">Exhibit 9</a></div>
+    </div>
+    <p class="ex-s">Source: UX Engineer job description, matched to this project’s artefacts.</p>
+  </figure>
+  <p class="todo check">Gaps to prepare for the interview (not shown on the page): Storybook, a formal WCAG audit, and proposing pull requests to the product code.</p>
+</div></section>
 
 <section id="journey"><div class="wrap">
   <figure class="exhibit">
-    <p class="ex-n">Exhibit 1</p>
+    <p class="ex-n">Exhibit 2</p>
     <p class="ex-t">Each stage of the Double Diamond had a skill doing the repeatable work, so my time went into the judgement calls</p>
     <div class="svg-scroll"><svg viewBox="0 0 1000 300" role="img" aria-labelledby="dd-t dd-d">
       <title id="dd-t">Double Diamond for Resource Availability</title>
@@ -65,69 +89,54 @@
     </svg></div>
     <div class="dd-phases">
       <div class="dd-phase" style="--ph:#6f8fe0">
-        <h4><a href="#discover">Discover</a></h4><p class="q">What does the business ask, and what do planners do today?</p>
-        <ul><li>Read the brief: 42 stories, 45 highlights, 12 questions</li><li>Interview with 2 transport planners in Poland</li><li><span class="skill">/research-analysis</span><br>turns the recording into clean, flagged insights</li></ul>
+        <h4><a href="#problem">Discover</a></h4><p class="q">What does the business ask, and what do planners do today?</p>
+        <ul><li>Read the brief: 42 stories, 45 highlights, 12 questions</li><li>Interview with 2 transport planners in Poland</li><li><a href="research-repository.html"><span class="skill">/research-analysis</span></a><br>turns the recording into clean, flagged insights</li></ul>
       </div>
       <div class="dd-phase" style="--ph:#4a6fd6">
-        <h4><a href="#synthesis">Define</a></h4><p class="q">Which problem do we solve first?</p>
+        <h4><a href="research-repository.html">Define</a></h4><p class="q">Which problem do we solve first?</p>
         <ul><li><span class="skill">BERT clustering</span><br>places 24 insights in the team’s shared themes</li><li>Framing: “a red block with a reason” in the planner</li><li>Phases agreed with the product owner</li></ul>
       </div>
       <div class="dd-phase" style="--ph:#3e93cf">
-        <h4><a href="#prototype">Develop</a></h4><p class="q">What could it look like, in our real components?</p>
-        <ul><li><span class="skill">/prototype</span><br>builds HTML on the compiled design system</li><li><span class="skill">/ux-writing</span><br>checks every page against 39 rules</li><li><span class="skill">/prototype-to-figma</span><br>rebuilds screens from the library</li></ul>
+        <h4><a href="#solution">Develop</a></h4><p class="q">What could it look like, in our real components?</p>
+        <ul><li><a href="prototype-workflow.html"><span class="skill">/prototype</span></a><br>builds HTML on the real design system</li><li><a href="ux-checks.html"><span class="skill">/ux-writing</span></a><br>checks every page’s copy</li><li><a href="prototype-workflow.html#figma"><span class="skill">/prototype-to-figma</span></a><br>rebuilds screens in Figma</li></ul>
       </div>
       <div class="dd-phase" style="--ph:#2b7fb8">
-        <h4><a href="#versions">Deliver</a></h4><p class="q">Can developers build it, and do planners get it?</p>
-        <ul><li><span class="skill">/prototype-commit</span><br>versions + 37 decisions, 3 gates</li><li><span class="skill">/prototype-handover</span><br>28 flows, specs and a release page</li><li>Usability test in Lyssna, 8 tasks</li></ul>
+        <h4><a href="#delivery">Deliver</a></h4><p class="q">Can developers build it, and do planners get it?</p>
+        <ul><li><a href="prototype-workflow.html#branches"><span class="skill">/prototype-commit</span></a><br>versions, checks, publish</li><li><a href="ux-checks.html#review"><span class="skill">/ux-review</span></a><br>10-heuristic check, offered at publish</li><li>Usability test in Lyssna, 8 tasks</li></ul>
       </div>
     </div>
     <p class="ex-s">Source: project handover notes, release notes (v1–v10) and the team’s skill library, CtrlChain, July–November 2026. Skill names are the team’s Claude Code commands.</p>
   </figure>
+  <p class="todo check">I placed BERT clustering under Define. Check that matches how you used it on this project (the Poland session was clustered into the shared dataset).</p>
 </div></section>
 
 <div class="story">
 
-<section id="discover"><div class="wrap">
-  <p class="chapter-tag"><i>1</i> Discover</p>
-  <h2 class="short">The brief said what to build; the planners said why</h2>
+<section id="problem"><div class="wrap">
+  <p class="chapter-tag"><i>1</i> The problem</p>
+  <h2 class="short">The brief listed what to build, but the planners explained what was going wrong</h2>
   <div class="two" style="margin-top:24px">
     <figure class="exhibit" style="margin:0">
-      <p class="ex-n">Exhibit 2 · The brief</p>
+      <p class="ex-n">Exhibit 3 · The brief</p>
       <p class="ex-t">42 user stories, and not one acceptance criterion</p>
-      <div class="tally">
-        <div><b>42</b><span>user stories</span></div>
-        <div><b>45</b><span>gaps I highlighted</span></div>
-        <div><b>12</b><span>questions raised</span></div>
-      </div>
-      <p class="quote-card" style="margin-top:12px">“Via email? Or notification in the system?”<small>One of my 12 comments on the brief</small></p>
+      <div class="tally"><div><b>42</b><span>user stories</span></div><div><b>45</b><span>gaps I marked</span></div><div><b>12</b><span>questions I raised</span></div></div>
       <p class="ex-s">Source: business requirements document, with my highlights and comments.</p>
     </figure>
     <figure class="exhibit" style="margin:0">
-      <p class="ex-n">Exhibit 3 · The planners</p>
-      <p class="ex-t">Availability lived on paper and in people’s heads</p>
-      <p class="quote-card">“Our availability file is on paper.”</p>
-      <p class="quote-card">“We sometimes forget one or two drivers.”</p>
-      <p class="quote-card">“…they end up calling us at 3pm asking ‘Where is my job?’”<small>Two transport planners at a carrier with 50+ drivers, May 2026</small></p>
-      <p class="ex-s">Source: discovery interview, processed with <span class="skill">/research-analysis</span>.</p>
+      <p class="ex-n">Exhibit 4 · The planners</p>
+      <p class="ex-t">Availability lived on paper, and it broke as the fleet grew</p>
+      <p class="quote-card">“Our availability file is on paper. We sometimes forget one or two drivers.”<small>Transport planner, carrier with 50+ drivers</small></p>
+      <p class="ex-s">Source: discovery interview, May 2026.</p>
     </figure>
   </div>
-  <p class="todo">One line: did you use Claude to find the 45 gaps, or mark them by hand?</p>
 </div></section>
 
-<section id="define"><div class="wrap">
-  <p class="chapter-tag"><i>2</i> Define</p>
-  <h2 class="short">The ask was simple: “a red block with a reason”</h2>
-  <p class="lead short">The research skill turned the interview into 24 traceable insights. They pointed to one job: when planning a trip, see who can’t take it, and why.</p>
-  <div class="chiprow"><span class="reason">Sick</span><span class="reason">Holiday</span><span class="reason">Broken equipment</span><span class="reason">Operational delay</span></div>
-  <p class="short" style="margin-top:14px;color:var(--ink-2)">How the skill works is its own story: <a href="research-repository.html">the research repository case →</a></p>
-</div></section>
-
-<section id="prototype"><div class="wrap">
-  <p class="chapter-tag"><i>3</i> Develop</p>
-  <h2 class="short">And here is that red block, in a prototype built on the real design system</h2>
+<section id="solution"><div class="wrap">
+  <p class="chapter-tag"><i>2</i> The solution</p>
+  <h2 class="short">Planners now see who can’t take a trip, and why, right where they assign it</h2>
   <figure class="exhibit">
-    <p class="ex-n">Exhibit 4</p>
-    <p class="ex-t">Planners see every unavailable resource, with its reason, right where they assign trips</p>
+    <p class="ex-n">Exhibit 5</p>
+    <p class="ex-t">Each unavailable resource shows a hatched block with its reason</p>
     <div class="browser">
       <div class="bar-top"><i></i><i></i><i></i><span>resource-availability/prototype/?tab=phase-3&amp;sub=trip-planner</span><b>v10</b></div>
       <div class="scr"><img src="../assets/resource-availability/trip-planner.webp" alt="Trip Planner with hatched unavailability blocks for cleaning, inactive and maintenance" loading="lazy">
@@ -135,22 +144,15 @@
       </div>
     </div>
     <div class="hot-notes">
-      <p><span><b>A reason, not just red.</b> Cleaning, 6 hours.</span></p>
-      <p><span><b>Inactive</b> is shown like any other unavailability.</span></p>
-      <p><span><b>Hatched, not solid</b>, so it reads as “blocked” without colour alone.</span></p>
+      <p><span><b>A reason, not just red:</b> cleaning, 6 hours.</span></p>
+      <p><span><b>Inactive</b> reads like any other absence.</span></p>
+      <p><span><b>Hatched pattern</b>, so it never relies on colour alone.</span></p>
     </div>
-    <p class="ex-s">Source: Resource Availability prototype, Phase 3. Built with <span class="skill">/prototype</span> on the compiled design system: no invented colours, spacing or icons.</p>
+    <p class="ex-s">Source: the Resource Availability prototype, v10. Names, companies, places and branding are replaced with made-up ones.</p>
   </figure>
-  <p class="privacy">All names, companies, places and branding in these screens are replaced with made-up ones. The layout and behaviour are the real prototype.</p>
-</div></section>
-
-<section id="tour"><div class="wrap">
-  <p class="chapter-tag"><i>4</i> Develop</p>
-  <h2 class="short">One link holds every phase, so nobody asks “which prototype?”</h2>
-  <p class="lead short">The prototype has a Stages drawer on the right edge. It lists all eight phases, their status, and opens each flow. Try it:</p>
   <figure class="exhibit" id="tour">
-    <p class="ex-n">Exhibit 5 · Interactive</p>
-    <p class="ex-t">Click a flow to open it, the way developers and the product owner did</p>
+    <p class="ex-n">Exhibit 6 · Try it</p>
+    <p class="ex-t">One link holds all eight phases: click a flow to open its screen</p>
     <div class="tour">
       <div class="stages" aria-label="Phases and flows"></div>
       <div>
@@ -161,53 +163,16 @@
         <p class="tour-cap" aria-live="polite"></p>
       </div>
     </div>
-    <p class="ex-s">Source: the prototype’s Stages drawer (phases.js), rebuilt here with neutral labels. Greyed flows are not designed yet, or have no screen.</p>
+    <p class="ex-s">Source: the prototype’s Stages drawer, rebuilt here with neutral labels. Greyed flows are not designed yet or not shown.</p>
   </figure>
 </div></section>
 
-<section id="writing"><div class="wrap">
-  <p class="chapter-tag"><i>5</i> Develop</p>
-  <h2 class="short">Copy is checked while the screen is built, not after</h2>
+<section id="delivery"><div class="wrap">
+  <p class="chapter-tag"><i>3</i> The delivery</p>
+  <h2 class="short">Every version shipped with its decisions, so developers never had to guess why</h2>
   <figure class="exhibit">
-    <p class="ex-n">Exhibit 6</p>
-    <p class="ex-t">I added the UX writing check into the prototype skill, with a guard so the rules can’t go stale</p>
-    <div class="steps" style="--n:4">
-      <div><h5>Build</h5><p><span class="skill">/prototype</span> builds the page from design-system parts.</p></div>
-      <div><h5>Sweep</h5><p><span class="skill">/ux-writing</span>: 39 rules, 358-term glossary.</p></div>
-      <div><h5>Fix or dismiss</h5><p>Every FAIL fixed. A fine CHECK is recorded once.</p></div>
-      <div><h5>Guard</h5><p>Commit stops if the rules drift from the team’s source.</p></div>
-    </div>
-    <p class="ex-s">Source: prototype and UX writing skills. Steps 2 and 4 are my additions.</p>
-  </figure>
-  <div class="two">
-    <figure class="exhibit" style="margin:0">
-      <p class="ex-n">Exhibit 7 · The result</p>
-      <p class="ex-t">One word for absence: “Unavailable”, everywhere</p>
-      <div class="browser"><div class="bar-top"><i></i><i></i><i></i><span>…/phase-4/manager · Add Event</span><b>v10</b></div>
-        <div class="scr"><img src="../assets/resource-availability/add-event.webp" alt="Add Event drawer with driver, type of event, date range and recurrence" loading="lazy"></div></div>
-      <p class="ex-s">Source: prototype v9, decided at the 29 Oct refinement.</p>
-    </figure>
-    <figure class="exhibit" style="margin:0">
-      <p class="ex-n">Exhibit 8 · Figma</p>
-      <p class="ex-t">Figma frames are rebuilt from the prototype, not drawn from scratch</p>
-      <div class="steps" style="--n:1">
-        <div><h5>HTML prototype</h5><p>The source of truth for behaviour.</p></div>
-        <div><h5><span class="skill">/prototype-to-figma</span></h5><p>Rebuilds each screen from library components bound to tokens.</p></div>
-        <div><h5>Designer check</h5><p>Five checks before a frame counts as done. Missing parts get a “DS gap” card.</p></div>
-      </div>
-      <p class="ex-s">Source: Figma handover notes, 29 Oct 2026.</p>
-    </figure>
-  </div>
-  <p class="todo">Add a Figma screenshot (leave-warning frames) next to Exhibit 8, and name the 5 checks.</p>
-</div></section>
-
-<section id="versions"><div class="wrap">
-  <p class="chapter-tag"><i>6</i> Deliver</p>
-  <h2 class="short">Every version ships with its decisions</h2>
-  <p class="lead short">Ten versions in five weeks. Each one lists what broke, what was added, changed and fixed, and the numbered decisions behind it.</p>
-  <figure class="exhibit">
-    <p class="ex-n">Exhibit 9 · Interactive</p>
-    <p class="ex-t">The biggest version followed the developer refinement: 17 changes and 11 decisions in v9</p>
+    <p class="ex-n">Exhibit 7 · Try it</p>
+    <p class="ex-t">The biggest version came right after refinement with developers: 17 changes in v9</p>
     <div class="legend"><span><i style="background:#f2a600"></i>Breaking</span><span><i style="background:#257de0"></i>Added</span><span><i style="background:#f47230"></i>Changed</span><span><i style="background:#00b894"></i>Fixed</span></div>
     <div class="vchart" id="vchart"><div class="vtip"></div></div>
     <div class="vdetail" id="vdetail" aria-live="polite"></div>
@@ -215,100 +180,11 @@
       <thead><tr><th>Version</th><th>Date</th><th>Breaking</th><th>Added</th><th>Changed</th><th>Fixed</th><th>Decisions</th></tr></thead>
       <tbody><tr><td>v1</td><td>1 Oct</td><td>0</td><td>8</td><td>0</td><td>1</td><td>D1</td></tr><tr><td>v2</td><td>9 Oct</td><td>0</td><td>0</td><td>7</td><td>0</td><td>D2</td></tr><tr><td>v3</td><td>16 Oct</td><td>3</td><td>6</td><td>4</td><td>1</td><td>D3–D7</td></tr><tr><td>v4</td><td>23 Oct</td><td>1</td><td>5</td><td>6</td><td>1</td><td>D8–D14</td></tr><tr><td>v5</td><td>27 Oct</td><td>0</td><td>4</td><td>5</td><td>0</td><td>D15–D16</td></tr><tr><td>v6</td><td>27 Oct</td><td>0</td><td>0</td><td>6</td><td>0</td><td>D17–D18</td></tr><tr><td>v7</td><td>27 Oct</td><td>0</td><td>5</td><td>1</td><td>0</td><td>D19–D21</td></tr><tr><td>v8</td><td>28 Oct</td><td>0</td><td>2</td><td>0</td><td>1</td><td>D22</td></tr><tr><td>v9</td><td>29 Oct</td><td>2</td><td>5</td><td>8</td><td>2</td><td>D23–D33</td></tr><tr><td>v10</td><td>4 Nov</td><td>0</td><td>3</td><td>2</td><td>2</td><td>D34–D37</td></tr></tbody>
     </table></div></details>
-    <p class="ex-s">Source: prototype release notes v1–v10 (1 Oct – 4 Nov 2026). Of 37 decisions, 33 were agreed and 4 still open at handover. Summaries are rewritten in plain words.</p>
+    <p class="ex-s">Source: prototype release notes v1–v10. 33 of 37 decisions agreed, 4 still open at handover.</p>
   </figure>
-</div></section>
-
-<section id="warning"><div class="wrap">
-  <p class="chapter-tag"><i>7</i> Deliver</p>
-  <h2 class="short">What a decision looks like on screen: v10’s leave warning</h2>
-  <div class="two" style="margin-top:22px;max-width:900px">
-    <figure class="exhibit" style="margin:0">
-      <p class="ex-n">Exhibit 10 · Before deciding</p>
-      <p class="ex-t">A warning icon marks requests that clash with planned work</p>
-      <div class="browser"><div class="bar-top"><i></i><i></i><i></i><span>…/phase-4/manager</span><b>v10</b></div>
-        <div class="scr"><img src="../assets/resource-availability/leave-panel.webp" alt="Leave request panel; one card has a warning icon" loading="lazy"><span class="hot" style="left:6%;top:40%">1</span></div></div>
-      <p class="ex-s">Decision D35. Source: prototype v10.</p>
-    </figure>
-    <figure class="exhibit" style="margin:0">
-      <p class="ex-n">Exhibit 11 · Opening it</p>
-      <p class="ex-t">One message, numbers never names, and it never blocks approval</p>
-      <div class="browser"><div class="bar-top"><i></i><i></i><i></i><span>…/phase-4/manager · request</span><b>v10</b></div>
-        <div class="scr"><img src="../assets/resource-availability/leave-drawer.webp" alt="Request drawer with a warning that 3 other drivers are already on leave" loading="lazy"><span class="hot" style="left:3%;top:12%">2</span><span class="hot" style="left:82%;top:16%">3</span><span class="hot" style="left:80%;top:96.5%">4</span></div></div>
-      <p class="ex-s">Decisions D34, D37, D26. Source: prototype v10, decided with the product owner.</p>
-    </figure>
-  </div>
-  <div class="hot-notes" style="grid-template-columns:repeat(4,1fr)">
-    <p><span><b>Flag first.</b> The card warns before anyone opens it.</span></p>
-    <p><span><b>Counts, not names:</b> “3 other drivers are already on leave.”</span></p>
-    <p><span><b>“Driver’s request”</b> badge: who asked for it.</span></p>
-    <p><span><b>Approve stays open.</b> The planner decides, the tool informs.</span></p>
-  </div>
-</div></section>
-
-<section id="handover"><div class="wrap">
-  <p class="chapter-tag"><i>8</i> Deliver</p>
-  <h2 class="short">Developers get one link, four views, and one rule</h2>
   <figure class="exhibit">
-    <p class="ex-n">Exhibit 12</p>
-    <p class="ex-t">If the prototype and the story disagree, the story wins</p>
-    <div class="steps" style="--n:4">
-      <div><h5>Flows</h5><p>28 flows: role, steps, decisions, open questions.</p><span class="out">What does the user do?</span></div>
-      <div><h5>Specs</h5><p>Rules and edge cases, like the leave warning.</p><span class="out">What are the rules?</span></div>
-      <div><h5>Stages drawer</h5><p>What is designed, and what isn’t yet.</p><span class="out">Is this final?</span></div>
-      <div><h5>Release notes</h5><p>What changed in this version, and why.</p><span class="out">What’s new?</span></div>
-    </div>
-    <p class="ex-s">Source: <span class="skill">/prototype-handover</span> output and the 29 Oct refinement, where 9 Phase 4 stories moved to Ready for dev.</p>
-  </figure>
-</div></section>
-
-<section id="branches"><div class="wrap">
-  <p class="chapter-tag"><i>9</i> Deliver</p>
-  <h2 class="short">Designers never typed git: “commit” saves, “publish” goes live</h2>
-  <p class="lead short"><span class="skill">/prototype-commit</span> saves work to a branch and pushes it. Publishing runs three checks, then updates the shared link.</p>
-  <div class="two">
-    <figure class="exhibit" style="margin:0">
-      <p class="ex-n">Exhibit 13</p>
-      <p class="ex-t">Only a checked “publish” reaches the link testers open</p>
-      <div class="svg-scroll"><svg viewBox="0 0 700 190" role="img" aria-labelledby="gf-t">
-      <title id="gf-t">Branch flow: branch from main, commit, run three gates, publish to main, GitHub Pages serves it, tag the version shown to an audience.</title>
-      <line x1="20" y1="40" x2="680" y2="40" stroke="#17181c" stroke-width="2"/>
-      <text x="20" y="24" font-size="13" fill="#6b7280" font-family="Hanken Grotesk, sans-serif">main → GitHub Pages (the shared link)</text>
-      <path d="M80 40 C 110 40, 110 120, 150 120 L 440 120 C 480 120, 480 40, 520 40" fill="none" stroke="#2e6bd1" stroke-width="2"/>
-      <g fill="#fff" stroke="#2e6bd1" stroke-width="2"><circle cx="190" cy="120" r="7"/><circle cx="260" cy="120" r="7"/><circle cx="330" cy="120" r="7"/></g>
-      <rect x="375" y="104" width="70" height="32" rx="8" fill="#fff6d6" stroke="#f0c94a"/>
-      <text x="410" y="125" font-size="12.5" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" fill="#17181c">3 gates</text>
-      <circle cx="80" cy="40" r="7" fill="#17181c"/><circle cx="520" cy="40" r="8" fill="#17181c"/>
-      <path d="M560 26 h88 l10 14 l-10 14 h-88z" fill="#e8f3ec" stroke="#1f7a4d"/>
-      <text x="606" y="45" font-size="12" text-anchor="middle" font-family="ui-monospace, monospace" fill="#17181c">tag</text>
-      <g font-size="12.5" font-family="Hanken Grotesk, sans-serif" fill="#3a3d45" text-anchor="middle">
-        <text x="80" y="66">branch</text>
-        <text x="260" y="150">commit (saves, doesn’t publish)</text>
-        <text x="520" y="66">publish</text>
-        <text x="606" y="78">prototype-date-audience</text>
-      </g>
-      <text x="410" y="178" font-size="12" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" fill="#6b7280">handover build · flow check · naming check, then a browser check</text>
-    </svg></div>
-      <p class="ex-s">Source: team git guidelines, agreed 14 Oct 2026 after an audit of 1,041 commits.</p>
-    </figure>
-    <figure class="exhibit" style="margin:0">
-      <p class="ex-n">Exhibit 14</p>
-      <p class="ex-t">One folder per prototype, one landing page per folder</p>
-<pre class="tree"><b>prototypes/</b>
-└─ <b>resource-availability/</b>   <s># branch: same name</s>
-   ├─ index.html          <s># landing page</s>
-   ├─ <em>prototype/</em>           <s># the one link + Stages</s>
-   ├─ <em>release/</em>             <s># “what’s new” for users</s>
-   ├─ <em>test-cases/</em>          <s># usability scripts</s>
-   ├─ release-notes.json  <s># v1–v10, D1–D37</s>
-   ├─ FLOWS.md · HANDOVER.md
-   └─ internal/alt2 · alt3 <s># design directions</s></pre>
-      <p class="ex-s">Source: prototype repository structure, Nov 2026.</p>
-    </figure>
-  </div>
-  <figure class="exhibit">
-    <p class="ex-n">Exhibit 15</p>
-    <p class="ex-t">At handover, every phase had a status, and only one was waiting on the business</p>
+    <p class="ex-n">Exhibit 8</p>
+    <p class="ex-t">At handover, every phase had a clear status, and only one waited on the business</p>
     <div class="board">
       <div class="col"><h5><span class="ic ok" aria-hidden="true">✓</span>Tested with users</h5><div class="card"><b>Phases 2–3</b><span>Vehicles &amp; drivers, unavailability · Aug 2026</span></div></div>
       <div class="col"><h5><span class="ic dev" aria-hidden="true">→</span>Ready for dev</h5><div class="card"><b>Phase 4</b><span>9 stories · refinement 29 Oct</span></div></div>
@@ -318,62 +194,40 @@
     </div>
     <p class="ex-s">Source: handover notes, 27 Nov 2026.</p>
   </figure>
+  <p class="short" style="color:var(--ink-2)">How versions, branches, Figma and the developer handover work: <a href="prototype-workflow.html">the prototype workflow →</a></p>
 </div></section>
 
-<section id="testing"><div class="wrap">
-  <p class="chapter-tag"><i>10</i> Test</p>
-  <h2 class="short">A tagged version went into Lyssna with eight scripted tasks</h2>
-  <div class="two" style="margin-top:22px">
-    <figure class="exhibit" style="margin:0">
-      <p class="ex-n">Exhibit 16 · The script</p>
-      <p class="ex-t">Each task has an objective, a prompt read aloud, and success criteria</p>
-      <div class="browser"><div class="bar-top"><i></i><i></i><i></i><span>resource-availability/test-cases/</span></div>
-        <div class="scr"><img src="../assets/resource-availability/test-case.webp" alt="Test case TC-07: assign a vehicle while one is unavailable" loading="lazy"></div></div>
-      <p class="ex-s">Source: usability test cases, Phases 2–3 (TC-01 to TC-08).</p>
-    </figure>
-    <figure class="exhibit" style="margin:0">
-      <p class="ex-n">Exhibit 17 · What we saw</p>
-      <p class="ex-t">Familiar patterns worked; visibility didn’t</p>
-      <div class="tally" style="grid-template-columns:1fr">
-        <div><b>✓ 1</b><span>worked: assigning felt easy, because it reused a pattern planners knew</span></div>
-        <div><b>✕ 2</b><span>missed: the hide toggle, and the red/green availability dot</span></div>
-        <div><b>+ 4</b><span>asked for</span><ul><li>group by depot</li><li>show the rental company</li><li>tell sick from holiday</li><li>warn before double-booking (unprompted)</li></ul></div>
-      </div>
-      <p class="ex-s">Source: one 47-minute session with a transport planner in France, Aug 2026, processed with <span class="skill">/research-analysis</span>. One session is a signal, not proof.</p>
-    </figure>
-  </div>
-  <p class="todo check">Did the UK participants take the test? If yes, add them to Exhibit 17.</p>
-</div></section>
-
-<section id="loop"><div class="wrap">
-  <p class="chapter-tag"><i>11</i> Back into design</p>
-  <h2 class="short">Each finding became a decision, and one hit a legal wall</h2>
+<section id="tested"><div class="wrap">
+  <p class="chapter-tag"><i>4</i> Tested and improved</p>
+  <h2 class="short">A planner tested it, and the findings went straight back into the design</h2>
   <figure class="exhibit">
-    <p class="ex-n">Exhibit 18</p>
-    <p class="ex-t">Three findings changed the design; one became a trade-off the business had to own</p>
+    <p class="ex-n">Exhibit 9</p>
+    <p class="ex-t">Three findings changed the design; one ran into a legal limit</p>
     <div class="arrows">
-      <div><p><b>Finding</b>Group vehicles by depot</p><i>→</i><p><b>Change</b>Base depot field and tags (D9, D13)</p></div>
-      <div><p><b>Finding</b>Warn before double-booking</p><i>→</i><p><b>Change</b>“…is unavailable during the trip’s scheduled time.”</p></div>
-      <div><p><b>Finding</b>Who else is away?</p><i>→</i><p><b>Change</b>The leave warning counts colleagues on leave (D34)</p></div>
-      <div><p><b>Finding</b>Tell sick from holiday</p><i>→</i><p class="no"><b>Not done</b>Legal: a health reason doesn’t belong in a planning tool (D7, D21)</p></div>
+      <div><p><b>Planner asked</b>Group vehicles by depot</p><i>→</i><p><b>Changed</b>A base depot field, and tags</p></div>
+      <div><p><b>Planner asked</b>Warn me before I double-book</p><i>→</i><p><b>Changed</b>“…is unavailable during the trip’s scheduled time.”</p></div>
+      <div><p><b>Planner asked</b>Who else is away?</p><i>→</i><p><b>Changed</b>The leave warning counts colleagues already on leave</p></div>
+      <div><p><b>Planner asked</b>Show sick or holiday</p><i>→</i><p class="no"><b>Not done</b>Legal: health reasons don’t belong in a planning tool</p></div>
     </div>
-    <p class="ex-s">Source: decision log v1–v10. Links between findings and decisions are my reading of the log.</p>
+    <p class="ex-s">Source: one usability session in Lyssna (47 min, Aug 2026, 8 scripted tasks) and the decision log. One session is a signal, not proof.</p>
   </figure>
-  <p class="todo check">Confirm each link in Exhibit 18.</p>
+  <p class="todo check">Confirm the 4 finding → change links, and whether the UK sessions happened.</p>
 </div></section>
 
-<section id="reflection"><div class="wrap">
-  <span class="kicker">Reflection</span>
-  <h2 class="short">The skills didn’t design anything. They made every step checkable.</h2>
-  <div class="two" style="margin-top:20px">
-    <div class="sidebar" style="margin:0"><h4>Who built what</h4><p>Teammates built <span class="skill">/prototype</span>, <span class="skill">/prototype-to-figma</span>, the handover skill, versioning and the git guidelines.</p><p><b>Mine:</b> this prototype (the most commits in the repo), the UX writing check and sync guard inside <span class="skill">/prototype</span>, and the research pipeline behind <span class="skill">/research-analysis</span>.</p></div>
-    <div class="sidebar" style="margin:0;border-left-color:var(--blue)"><h4>Next time</h4><p>Test Phase 4 with planners before it’s built, and run more than one session before calling anything a finding.</p></div>
+<section id="deeper"><div class="wrap">
+  <span class="kicker">Go deeper</span>
+  <h2 class="short">The skills behind this project, one page each</h2>
+  <div class="deeper">
+    <a href="research-repository.html"><b>Research skill</b><span>How one interview becomes traceable insights and shared themes.</span><i>/research-analysis</i></a>
+    <a href="prototype-workflow.html"><b>Prototype workflow</b><span>Design system, Figma, versions, branches and the developer handover.</span><i>/prototype · /prototype-commit</i></a>
+    <a href="ux-checks.html"><b>The two UX checks</b><span>Copy on every page, and a heuristic review before publishing.</span><i>/ux-writing · /ux-review</i></a>
   </div>
+  <div class="sidebar"><h4>Who built what</h4><p>Teammates built <span class="skill">/prototype</span>, <span class="skill">/prototype-to-figma</span>, versioning and the git rules. <b>Mine:</b> this prototype (the most commits in the repo), the research skill, and the UX checks inside the prototype workflow.</p></div>
 </div></section>
 </div>
 
 <section><div class="wrap">
-  <a class="next-case" href="research-repository.html"><span>Next case study →</span><h3>The research skill behind it: turning any interview into traceable data</h3></a>
+  <a class="next-case" href="research-repository.html"><span>Next →</span><h3>The research skill behind it: turning any interview into traceable data</h3></a>
 </div></section>
 </main>
 <footer>Nabila Fauziah · <a href="../index.html#contact">Get in touch</a></footer>
