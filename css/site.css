@@ -469,3 +469,4 @@ details.dataview table{margin-top:8px}
 .iaf .a1{background:#f1f8e6;color:#4b6a1e}.iaf .a2{background:#eef4ff;color:#1d4fa3}.iaf .nw{background:#fff3b0;color:#6b5600}
 .iaf .link{font-size:13px;color:var(--muted);margin-top:6px}
 @media (max-width:760px){.iaf{grid-template-columns:1fr}}
+.why{margin:14px 0 0;background:#fffbe8;border:1px solid #f0e2a6;border-radius:10px;padding:10px 14px;font-size:14.5px;color:var(--ink-2)}.why b{color:var(--ink)}
