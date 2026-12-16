@@ -22,17 +22,17 @@
 <main>
 <header class="case-hero wrap">
   <a class="back" href="resource-availability.html">← Resource Availability</a>
-  <h1>How I built the Resource Availability prototype with the team’s tools, and what I added to them</h1>
-  <p class="sub">Our design team shares a set of Claude Code tools for prototyping, built by several team members. This page shows what I made with them on one feature, and the parts I added for everyone. Read the <a href="resource-availability.html">case study</a> first for the big picture.</p>
-  <nav class="toc" aria-label="On this page"><a href="#summary">Summary</a><a href="#split">Mine and the team’s</a><a href="#map">0 · The skill</a><a href="#system">1 · Design system</a><a href="#decisions">2 · Versions</a><a href="#handover">3 · Handover</a><a href="#added">4 · What I added</a></nav>
+  <h1>How I built the prototype, and what I added to the team’s tools</h1>
+  <p class="sub">Our team shares a set of Claude Code skills for prototyping. Team members built most of them. I used them on <a href="resource-availability.html">Resource Availability</a>, and improved a few along the way.</p>
+  <nav class="toc" aria-label="On this page"><a href="#summary">Summary</a><a href="#split">Mine and the team’s</a><a href="#map">0 · The skill</a><a href="#system">1 · Design system</a><a href="#decisions">2 · Decisions</a><a href="#handover">3 · Handover</a><a href="#added">4 · What I added</a></nav>
 </header>
 
 <section id="summary"><div class="wrap">
   <p class="eyebrow">In 30 seconds</p>
   <ol class="exec">
-    <li><div><b>I built the prototype in code, with the real design system.</b><p>Developers see the same components they build with, not a picture.</p></div></li>
-    <li><div><b>I wrote down every decision.</b><p>10 versions and 37 numbered decisions, each saying who agreed it and when.</p></div></li>
-    <li><div><b>I improved the shared tools while I used them.</b><p>Four additions the whole team can use, listed in chapter 4.</p></div></li>
+    <li><div><b>It’s built in code, on the real design system.</b><p>Developers see the parts they build with, not a picture of them.</p></div></li>
+    <li><div><b>Every change is written down.</b><p>10 versions and 37 decisions, each with who agreed it and when.</p></div></li>
+    <li><div><b>I fixed the tools while using them.</b><p>Four additions, now in the shared code for every prototype.</p></div></li>
   </ol>
 </div></section>
 
@@ -44,7 +44,7 @@
       <div class="col team"><h5>Built by team members</h5>
         <ul><li>The prototype skill, which builds pages from the design system</li><li>The Figma skill and the developer handover skill</li><li>Versioning and release notes</li><li>The Stages drawer</li><li>The development log and the git rules</li></ul></div>
       <div class="col mine"><h5>Mine</h5>
-        <ul><li>The Resource Availability prototype, in two design directions (Alt 2 and Alt 3)</li><li>Its release notes: v1–v10 and decisions D1–D37</li><li>Its 28 flows for developers, and the usability test script for planners</li><li>The first log kept per prototype (29 Sep). 22 prototypes now have one.</li><li>Four additions to the shared tools (see chapter 4)</li></ul></div>
+        <ul><li>The Resource Availability prototype, in two design directions (Alt 2 and Alt 3)</li><li>Its release notes: v1–v10 and decisions D1–D37</li><li>Its 28 flows for developers, and the usability test script for planners</li><li>The first per-prototype log (29 Sep). 22 prototypes have one now.</li></ul></div>
     </div>
     <p class="ex-s">Source: the prototype repository’s git history, up to 4 Nov 2026. I made 662 of its commits, more than anyone else.</p>
   </figure>
@@ -53,11 +53,11 @@
 <div class="story">
 <section id="map"><div class="wrap">
   <p class="chapter-tag"><i>0</i> The skill</p>
-  <h2 class="short">How the prototype skill works, from a brief to a published prototype</h2>
-  <p class="lead short">The team wrote most of this skill. The parts marked <b>Mine</b> are what I added. Each box says what happens, and the small line says why.</p>
+  <h2 class="short">How the prototype skill works</h2>
+  <p class="lead short">Most of it is the team’s work. The blue parts are mine.</p>
   <figure class="exhibit">
     <p class="ex-n">The prototype skill</p>
-    <p class="ex-t">Read it left to right: what goes in, what Claude follows, what gets checked, and what comes out</p>
+    <p class="ex-t">From a brief to a published prototype</p>
     <div class="smap">
       <div class="zone z-in">
         <h4>1 · Start</h4><p>Before building, Claude asks where the design comes from</p>
@@ -111,57 +111,34 @@
 
 <section id="system"><div class="wrap">
   <p class="chapter-tag"><i>1</i> Design system</p>
-  <h2 class="short">Every colour, space and icon comes from the design system</h2>
-  <div class="tally" style="margin-top:22px">
-    <div><b>492</b><span>design tokens the prototype can use</span></div>
-    <div><b>252</b><span>icons from the system</span></div>
-    <div><b>DS gap</b><span>a label I show when the system has no part for something</span></div>
-  </div>
+  <h2 class="short">Built from the real design system</h2>
   <figure class="exhibit">
     <p class="ex-n">In the prototype</p>
-    <p class="ex-t">Real components, so developers recognise every part</p>
+    <p class="ex-t">Developers recognise every part, because it’s their part</p>
     <div class="browser" style="max-width:900px"><div class="bar-top"><i></i><i></i><i></i><span>…/phase-4/driver-information</span><b>v10</b></div>
       <div class="scr"><img src="../assets/resource-availability/driver-info.webp" alt="Driver table built from design-system components" loading="lazy"></div></div>
-    <p class="ex-s">Source: prototype v10, built with a team member’s prototype skill on the compiled design system. Names and places are replaced with made-up ones.</p>
+    <p class="ex-s">Source: prototype v10. Names and places are made up.</p>
   </figure>
 </div></section>
 
 <section id="decisions"><div class="wrap">
-  <p class="chapter-tag"><i>2</i> Versions</p>
-  <h2 class="short">Each version tells developers what changed, and why</h2>
-  <ol class="exec" style="margin-top:22px">
-    <li><div><b>A badge on the prototype.</b><p>When I publish a new version, a red number appears on the Stages tab and the Release Notes button. The panel opens on What’s New.</p></div></li>
-    <li><div><b>A release notes page, in a format developers know.</b><p>One section per version, newest first, like GitHub Releases. Changes are grouped as Added, Changed and Prototype fixes.</p></div></li>
-    <li><div><b>The reason behind the changes.</b><p>Each version ends with its numbered decisions: agreed or not, who agreed it, and when.</p></div></li>
-  </ol>
-  <figure class="exhibit">
-    <p class="ex-n">The release notes page</p>
-    <p class="ex-t">All ten versions, with the latest one open</p>
-    <div class="browser"><div class="bar-top"><i></i><i></i><i></i><span>…/resource-availability/release-notes</span><b>v10</b></div>
-      <div class="scr"><img src="../assets/resource-availability/release-notes.webp" alt="Release notes page: a list of versions v1 to v10, and the v10 panel open with its Added changes" loading="lazy"></div></div>
-    <p class="ex-s">Source: the real prototype, v10, 4 Nov 2026. A team member built the release notes page and the badge. I wrote all 10 versions and 37 decisions for this feature.</p>
-  </figure>
-  <figure class="exhibit">
-    <p class="ex-n">Why it changed</p>
-    <p class="ex-t">The end of each version lists the decisions behind it</p>
-    <img src="../assets/resource-availability/release-why.webp" alt="Decisions 34 to 37, each marked Agreed, with who agreed it and the date" loading="lazy">
-    <p class="ex-s">Source: release notes v10. The product owner’s name is replaced with their role.</p>
-  </figure>
-  <p class="lead short" style="margin-top:40px">Here is how those decisions look on screen, for leave requests.</p>
+  <p class="chapter-tag"><i>2</i> Decisions</p>
+  <h2 class="short">One decision, from release notes to screen</h2>
+  <p class="lead short">Each version ends with its decisions (see the <a href="resource-availability.html#versions-page">release notes</a>). Here is what four of them look like when a manager reviews leave.</p>
   <div class="two" style="margin-top:22px;max-width:900px">
     <figure class="exhibit" style="margin:0">
       <p class="ex-n">Before deciding</p>
-      <p class="ex-t">A warning icon shows which leave requests need a closer look</p>
+      <p class="ex-t">An icon flags the requests worth a second look</p>
       <div class="browser"><div class="bar-top"><i></i><i></i><i></i><span>…/phase-4/manager</span><b>v10</b></div>
         <div class="scr"><img src="../assets/resource-availability/leave-panel.webp" alt="Leave request panel; one card has a warning icon" loading="lazy"><span class="hot" style="left:6%;top:40%">1</span></div></div>
       <p class="ex-s">Decision D35. Source: prototype v10.</p>
     </figure>
     <figure class="exhibit" style="margin:0">
       <p class="ex-n">Opening it</p>
-      <p class="ex-t">Opening the request explains the problem in one sentence</p>
+      <p class="ex-t">Inside, one sentence says why</p>
       <div class="browser"><div class="bar-top"><i></i><i></i><i></i><span>…/phase-4/manager · request</span><b>v10</b></div>
         <div class="scr"><img src="../assets/resource-availability/leave-drawer.webp" alt="Request drawer with a warning that 3 other drivers are already on leave" loading="lazy"><span class="hot" style="left:3%;top:12%">2</span><span class="hot" style="left:82%;top:16%">3</span><span class="hot" style="left:80%;top:96.5%">4</span></div></div>
-      <p class="ex-s">Decisions D34, D37, D26. Source: prototype v10, decided with the product owner.</p>
+      <p class="ex-s">Decisions D34, D37, D26, agreed with the product owner.</p>
     </figure>
   </div>
   <div class="hot-notes" style="grid-template-columns:repeat(4,1fr)">
@@ -174,11 +151,11 @@
 
 <section id="handover"><div class="wrap">
   <p class="chapter-tag"><i>3</i> Handover</p>
-  <h2 class="short">Developers get one link, and one rule: if the prototype and the written requirement disagree, the requirement wins</h2>
-  <div class="two" style="margin-top:22px">
+  <h2 class="short">One link for developers, and one rule: if the prototype and the requirement disagree, the requirement wins</h2>
+  <div style="margin-top:22px;max-width:760px">
     <figure class="exhibit" style="margin:0">
       <p class="ex-n">What developers open</p>
-      <p class="ex-t">Four views of the same build</p>
+      <p class="ex-t">Four ways into the same prototype</p>
       <div class="steps" style="--n:2">
         <div><h5>Flows</h5><p>28 flows: role, steps, decisions, open questions.</p></div>
         <div><h5>Specs</h5><p>Rules for special cases, like the leave warning.</p></div>
@@ -187,28 +164,15 @@
       </div>
       <p class="ex-s">The rule was agreed with developers on 29 Oct 2026. See the <a href="resource-availability.html#tour">panel in the real prototype</a>.</p>
     </figure>
-    <figure class="exhibit" style="margin:0">
-      <p class="ex-n">How I organised it</p>
-      <p class="ex-t">One folder, one branch, one landing page</p>
-      <pre class="tree"><b>resource-availability/</b>   <s># branch: same name</s>
-├─ index.html          <s># landing page</s>
-├─ <em>prototype/</em>           <s># the one link + Stages</s>
-├─ <em>release/</em>             <s># what’s new for users</s>
-├─ <em>test-cases/</em>          <s># usability scripts</s>
-├─ release-notes.json  <s># v1–v10, D1–D37</s>
-├─ FLOWS.md            <s># 28 flows</s>
-└─ internal/alt2 · alt3 <s># design directions</s></pre>
-      <p class="ex-s">Source: prototype repository, 4 Nov 2026. I followed the team’s git rules, written by a team member.</p>
-    </figure>
   </div>
 </div></section>
 
 <section id="added"><div class="wrap">
   <p class="chapter-tag"><i>4</i> What I added</p>
-  <h2 class="short">While building, I added four things to the shared tools</h2>
+  <h2 class="short">Four things I added to the shared tools</h2>
   <figure class="exhibit">
-    <p class="ex-n">My additions to the shared tools</p>
-    <p class="ex-t">Each one is in the shared code, so every prototype can use it</p>
+    <p class="ex-n">My additions</p>
+    <p class="ex-t">Each one lives in the shared code, so any prototype gets it</p>
     <div class="fit adds">
       <div class="fit-h"><span>Date</span><span>What I added</span><span>Why</span></div>
       <div><span>23 Sep</span><span>A shared record drawer, so any prototype can open a trip or a driver the same way</span><span>Same pattern everywhere</span></div>

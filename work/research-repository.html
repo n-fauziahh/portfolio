@@ -37,10 +37,10 @@
 <section id="summary"><div class="wrap">
   <p class="eyebrow">In 30 seconds</p>
   <ol class="exec">
-    <li><div><b>Research couldn’t be compared, so it couldn’t add up.</b><p>Every session was captured and cleaned differently. A finding stayed inside the study it came from.</p></div></li>
-    <li><div><b>One skill, three inputs, one format.</b><p>Miro or PDF exports, Obsidian notes and audio all end up as the same structured, versioned data.</p></div></li>
-    <li><div><b>The skill flags, a person decides.</b><p>Five kinds of uncertainty are flagged, never guessed. A session is final only when every flag is resolved.</p></div></li>
-    <li><div><b>Themes are a sorting aid, used honestly.</b><p>381 insights from 22 sessions fall into 10 themes. The clusters are weakly separated, so I present them as a starting point, not as proof.</p></div></li>
+    <li><div><b>Sessions couldn’t be compared.</b><p>Every study was captured and cleaned its own way, so findings stayed stuck where they started.</p></div></li>
+    <li><div><b>One skill, one format.</b><p>Miro or PDF exports, Obsidian notes and audio all come out as the same structured data.</p></div></li>
+    <li><div><b>The skill flags, a person decides.</b><p>Anything uncertain gets one of five flags. A session is final only when a person has resolved them all.</p></div></li>
+    <li><div><b>Themes help you find, not prove.</b><p>381 insights fall into 10 themes, but the groups overlap. So I treat them as a starting point.</p></div></li>
   </ol>
 </div></section>
 
@@ -66,19 +66,19 @@
 <div class="story">
 <section id="problem"><div class="read">
   <p class="chapter-tag"><i>Chapter 1</i> The problem</p>
-  <h2>Research was piling up faster than anyone could compare it</h2>
+  <h2>Research piled up faster than anyone could compare it</h2>
   <p class="lead">Interviews, demos and usability sessions lived in different formats, and every researcher cleaned and tagged them their own way.</p>
-  <p>That meant findings stayed locked inside single sessions. There was no reliable way to see a theme across studies, or to trace an insight back to who said it. A misread sticky note or a loose paraphrase could quietly bend the analysis.</p>
-  <div class="finding"><p>The gap wasn’t analysis. It was the lack of one shared format every session could flow into, and agreed rules for cleaning raw notes.</p></div>
+  <p>Findings stayed inside single sessions, and nobody could trace an insight back to who said it.</p>
+  
   <p class="todo">Add a <b>concrete moment</b> that shows the cost: two people reaching different conclusions from the same data, or a quote nobody could trace.</p>
 </div></section>
 
 <section id="inputs"><div class="read">
   <p class="chapter-tag"><i>Chapter 2</i> Inputs</p>
-  <h2>The skill meets research where it already is, instead of asking people to change how they take notes</h2>
+  <h2>It takes research in whatever form it comes</h2>
   <div class="decision">
     <p class="label">Decision</p>
-    <p>Accept research in whatever form it arrives. A Miro export, an Obsidian note or a raw recording all go into the same pipeline. Audio is transcribed with Whisper (medium model) and split by speaker, so even a recording becomes structured data without anyone retyping it.</p>
+    <p>Don’t make people change how they take notes. A Miro export, an Obsidian note or a recording all go into the same pipeline. Audio is transcribed with Whisper and split by speaker, so nobody retypes anything.</p>
   </div>
   <p>In October I merged the separate interview skills into one, <span class="skill">/research-analysis</span>, that handles four session types. One command, whatever the session was.</p>
   <p class="todo check">Name the <b>4 session types</b> (for example discovery interview, usability test, demo, internal 1:1?).</p>
@@ -88,7 +88,7 @@
 
 <section id="rules"><div class="read">
   <p class="chapter-tag"><i>Chapter 3</i> Rules</p>
-  <h2>Three cleaning rules and five flags keep the data honest</h2>
+  <h2>Three cleaning rules and five flags</h2>
   <ul>
     <li><b>Keep the original next to the clean version.</b> Nothing is paraphrased away.</li>
     <li><b>Fix grammar, never meaning.</b></li>
@@ -110,25 +110,25 @@
     </table></div>
     <p class="ex-s">Source: research-analysis skill readme, v2.15. Across the dataset, 52 jargon and 26 ambiguous segments were reviewed and kept.</p>
   </figure>
-  <div class="finding"><p><b>Garbage in, garbage out:</b> if a source is hard to read, the skill stops and asks.<br><b>Flag, never interpret:</b> when meaning is uncertain, a human decides.</p></div>
+  <div class="finding"><p>If a source is hard to read, the skill stops and asks. If the meaning is unclear, a person decides.</p></div>
 </div>
 <figure class="shot"><img src="../assets/research-repository/02.webp" alt="One insight before and after cleaning" loading="lazy"><figcaption>One insight, before and after: the original wording is always one field away.</figcaption></figure>
 </section>
 
 <section id="review"><div class="read">
   <p class="chapter-tag"><i>Chapter 4</i> Human review</p>
-  <h2>A session is only final when a person has resolved every flag</h2>
+  <h2>Nothing is final until a person resolves every flag</h2>
   <p class="lead">The skill writes a colour-coded review sheet. The researcher answers each flag in one column, and the session is saved as a new version.</p>
   <p>The review also keeps the interviewer out of the data. Of 437 segments in the dataset, 56 were excluded, mostly the interviewer talking. Only what participants said counts as evidence.</p>
-  <p>Real sessions are messy, and the rules hold up. In one usability test recorded on a single microphone, the skill couldn’t separate voices. Speakers were assigned by content instead, six transcription loops were removed, and eight flags were resolved by hand before anything reached the themes.</p>
+  <p>Real sessions are messy. One usability test was recorded on a single microphone, so the skill couldn’t tell voices apart. Speakers were assigned by what they said, and six transcription loops were removed by hand.</p>
 </div>
 <figure class="shot"><img src="../assets/research-repository/03.webp" alt="Review file with flagged insights for researchers" loading="lazy"><figcaption>The review file: flagged insights wait for a researcher’s decision.</figcaption></figure>
 </section>
 
 <section id="themes"><div class="read">
   <p class="chapter-tag"><i>Chapter 5</i> Themes</p>
-  <h2>Planning and fleet problems dominate what carriers tell us, and availability is a clear theme of its own</h2>
-  <p class="lead">Clean insights are embedded with a sentence-transformer model (all-MiniLM-L6-v2) and grouped by meaning, not by the exact words people used.</p>
+  <h2>Planning and fleet problems come up most. Availability is a theme of its own.</h2>
+  <p class="lead">Insights are grouped by meaning, not by the words people happened to use (model: all-MiniLM-L6-v2).</p>
   <figure class="exhibit">
     <p class="ex-n">Themes</p>
     <p class="ex-t">In the transport management research, the biggest theme is manual planning: one in five insights</p>
@@ -147,10 +147,10 @@
     <details class="dataview"><summary>Show as table</summary><div class="table-scroll"><table class="ledger"><thead><tr><th>Theme</th><th>Insights</th><th>Share</th></tr></thead><tbody><tr><td>Manual Planning &amp; Trip Building</td><td>54</td><td>19%</td></tr><tr><td>Fleet, Trailer &amp; Vehicle Management</td><td>49</td><td>18%</td></tr><tr><td>Order Creation &amp; Customer Communication</td><td>45</td><td>16%</td></tr><tr><td>Legacy Systems &amp; Resource Management</td><td>39</td><td>14%</td></tr><tr><td>Driver Communication &amp; Availability</td><td>31</td><td>11%</td></tr><tr><td>Feature Comprehension &amp; UX Feedback</td><td>21</td><td>8%</td></tr><tr><td>Demo Reactions: Order &amp; Planning Screens</td><td>20</td><td>7%</td></tr><tr><td>Operational KPIs &amp; Metrics</td><td>9</td><td>3%</td></tr><tr><td>POD, Documents &amp; Approval Workflows</td><td>5</td><td>2%</td></tr><tr><td>Carrier Sourcing, Rates &amp; Pricing</td><td>5</td><td>2%</td></tr></tbody></table></div></details>
     <p class="ex-s">Source: compiled research view (v2.15, 21 October 2026), transport management project: 13 sessions, 278 active insights. The darker bar is the theme behind the Resource Availability project.</p>
   </figure>
-  <p>The number of themes wasn’t picked by hand. The skill tried 4 to 13 groups and kept the best-scoring one, 10. But I’m careful with that result: the score (silhouette 0.05) shows the groups overlap a lot. So the themes are a sorting aid that helps a team find related quotes fast, and every claim still goes back to the original insight.</p>
+  <p>The skill tried 4 to 13 groups and kept the best, 10. But the score is low (silhouette 0.05): the groups overlap a lot. So themes help a team find related quotes fast, and every claim still goes back to the original insight.</p>
   <div class="decision">
     <p class="label">Decision</p>
-    <p>Since 20 October, new sessions are added to the existing themes instead of re-clustering everything. Themes stay stable, so a link to a theme in a design document still means the same thing next month.</p>
+    <p>Since 20 Oct, a new session joins the existing themes instead of re-clustering everything. So a link to a theme still means the same thing next month.</p>
   </div>
 </div>
 <figure class="shot"><img src="../assets/research-repository/04.webp" alt="381 insights grouped into 10 themes" loading="lazy"><figcaption>All four projects together: 381 insights from 22 sessions, in 10 themes.</figcaption></figure>
@@ -166,26 +166,26 @@
 
 <section id="outcome"><div class="read">
   <span class="kicker">Outcome</span>
-  <h2>One shared, traceable source of truth</h2>
+  <h2>One dataset, and every insight traceable</h2>
   <div class="metrics">
     <div class="metric"><b>22</b><span>sessions across 4 projects in one dataset</span></div>
     <div class="metric"><b>381</b><span>active insights, each traceable to its source</span></div>
     <div class="metric"><b>10</b><span>shared themes</span></div>
   </div>
-  <p style="margin-top:28px">The repository lives in GitHub. A researcher opens it in Claude Code and asks, in plain language, to process a session. The results sync to Obsidian, so any designer can read the synthesis without touching code.</p>
+  <p style="margin-top:28px">The repository lives in GitHub. A researcher asks Claude Code, in plain words, to process a session. The results sync to Obsidian, so any designer can read them without touching code.</p>
   <p class="todo">Add <b>before vs after</b>: how long did synthesis take before, and now? Or how many teammates now use it?</p>
 </div></section>
 
 <section id="reflection"><div class="read">
   <span class="kicker">Reflection</span>
   <h2>Synthesis is only as good as the data under it</h2>
-  <p>The clever part isn’t the model. It’s the boring rules underneath, and being willing to stop and ask when something is unclear. The clusters are only useful because the insights going in are trustworthy.</p>
-  <p><b>What I’d improve next:</b> a stronger theme model, or human-named themes, so the groups separate more clearly than a 0.05 score.</p>
+  <p>The model isn’t the clever part. The rules are: clean carefully, and stop and ask when something is unclear.</p>
+  <p><b>Next:</b> try human-named themes, so the groups separate better than 0.05.</p>
 </div></section>
 </div>
 
 <section><div class="wrap">
-  <a class="next-case" href="designops-ai.html"><span>Next case study →</span><h3>DesignOps for AI: bringing focus to a design team’s Claude Code workflow</h3></a>
+  <a class="next-case" href="designops-ai.html"><span>Next case study →</span><h3>Cleaning up our team’s AI skills</h3></a>
 </div></section>
 </main>
 <footer>Nabila Fauziah · <a href="../index.html#contact">Get in touch</a></footer>

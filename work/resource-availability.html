@@ -23,7 +23,7 @@
 <header class="case-hero wrap">
   <a class="back" href="../index.html#work">← All case studies</a>
   <h1>Planners tracked driver availability from memory. I designed the feature that replaces it.</h1>
-  <p class="sub">How I turned a high-level Business Requirement Document into a working prototype that a planner tested and developers use as their reference.</p>
+  <p class="sub">How a high-level Business Requirement Document became a working prototype that a planner tested and developers build from.</p>
   <dl class="facts">
     <div><dt>My role</dt><dd>Product Designer · owned the feature design</dd></div>
     <div><dt>Company</dt><dd>CtrlChain · B2B transport software</dd></div>
@@ -36,9 +36,9 @@
 <section id="summary"><div class="wrap">
   <p class="eyebrow">The big picture in 30 seconds</p>
   <ol class="exec">
-    <li><div><b>Problem: planners kept driver availability in their heads.</b><p>At a carrier with more than 50 drivers, the daily list was on paper, and drivers were sometimes forgotten.</p></div></li>
-    <li><div><b>Solution: show who can’t take a trip, and why, in the screen where planners assign trips.</b><p>I built it as a working prototype with the real design system, and a planner tested it.</p></div></li>
-    <li><div><b>Result: 10 versions, each with the decisions behind it.</b><p>37 numbered decisions, 33 of them agreed, all in one link for developers and the product owner.</p></div></li>
+    <li><div><b>Problem: planners kept driver availability in their heads.</b><p>At one carrier with 50+ drivers, the list was on paper, and drivers got forgotten.</p></div></li>
+    <li><div><b>Solution: show who can’t take a trip, right where planners assign trips.</b><p>I built it as a working prototype on the real design system, and a planner tested it.</p></div></li>
+    <li><div><b>Result: 10 versions and 37 decisions, behind one link.</b><p>Developers and the product owner see what changed, and why.</p></div></li>
   </ol>
 </div></section>
 
@@ -46,7 +46,7 @@
 <section id="journey"><div class="wrap">
   <figure class="exhibit">
     <p class="ex-n">The journey</p>
-    <p class="ex-t">What I did in each stage, and which Claude Code skills helped</p>
+    <p class="ex-t">What I did at each stage, and the skills that helped</p>
     <div class="svg-scroll"><svg viewBox="0 0 1000 300" role="img" aria-labelledby="dd-t dd-d">
       <title id="dd-t">Double Diamond for Resource Availability</title>
       <desc id="dd-d">Two diamonds. Discover and Define form the first, ending in a framed problem. Develop and Deliver form the second, ending in design versions ready for development. A loop arrow runs from Deliver back to Develop for usability testing.</desc>
@@ -84,10 +84,10 @@
       </div>
       <div class="dd-phase" style="--ph:#2b7fb8">
         <h4><a href="#delivery">Deliver</a></h4><p class="q">Can developers build it, and do planners get it?</p>
-        <ul><li><a href="prototype-workflow.html#handover"><span class="skill">/prototype-commit</span></a><br>versions, checks, publish</li><li>Usability test in Lyssna, 8 tasks</li></ul>
+        <ul><li><a href="prototype-workflow.html#handover"><span class="skill">/prototype-commit</span></a><br>writes the version and publishes</li><li>Usability test in Lyssna, 8 tasks</li></ul>
       </div>
     </div>
-    <p class="ex-s">Source: my research notes, the phase list, release notes (v1–v10) and the team’s skill library, CtrlChain, May–November 2026. Skill names are the team’s Claude Code commands: <span class="skill">/research-analysis</span> and <span class="skill">/ux-writing</span> are mine, the prototype skills were built by team members.</p>
+    <p class="ex-s">Source: my research notes and the release notes, May–Nov 2026. <span class="skill">/research-analysis</span> and <span class="skill">/ux-writing</span> are mine. The prototype skills are the team’s.</p>
   </figure>
   <p class="todo check">I placed BERT clustering under Define. Check that matches how you used it on this project (the Poland session was clustered into the shared dataset).</p>
 </div></section>
@@ -99,7 +99,7 @@
   <h2 class="short">The Business Requirement Document listed 42 requirements. I highlighted the 19 that need design, and asked 12 questions</h2>
   <figure class="exhibit" style="margin-top:24px">
     <p class="ex-n">The Business Requirement Document</p>
-    <p class="ex-t">Before drawing anything, I read every requirement and asked my questions in the document</p>
+    <p class="ex-t">Before drawing anything, I read it line by line and left my questions as comments</p>
     <div class="brief-grid">
       <div class="doc" aria-label="How one story looks in the Business Requirement Document">
         <p class="dh">Business requirements · Planner stories</p>
@@ -168,15 +168,15 @@
 </div>
 <div class="legend smap-key"><span><i class="k gap"></i>Needs design: I highlighted it (19)</span><span><i class="k cm"></i>My comment or question (12)</span><span><i class="k"></i>Not highlighted</span></div></div>
     </div>
-    <p class="ex-s">Source: the Business Requirement Document (42 requirements in 7 groups, one sentence each), with my 45 highlights on the requirements that need design, and 12 comments. Requirement text is shortened here. Hover a requirement to read it.</p>
+    <p class="ex-s">Source: the Business Requirement Document, with my 45 highlights and 12 comments. Text is shortened. Hover a requirement to read it.</p>
   </figure>
     <figure class="exhibit" style="max-width:640px">
       <p class="ex-n">In their words</p>
       <p class="ex-t">Planners told me availability lived on paper and in their memory</p>
       <p class="quote-card">“Our availability file is on paper.” … “We sometimes forget one or two drivers and they end up with no work that day.”<small>Transport planner, carrier with 50+ drivers</small></p>
-      <p class="ex-s">Source: my discovery interview with two planners, 28 May 2026. Two quotes from the same interview.</p>
+      <p class="ex-s">Source: my interview with two planners, 28 May 2026.</p>
     </figure>
-  <p class="short" style="color:var(--ink-2)">How I read the Business Requirement Document, and every question I asked: <a href="brd-to-ia.html">from Business Requirement Document to menu structure →</a></p>
+  <p class="short" style="color:var(--ink-2)"><a href="brd-to-ia.html">How I read the document, and the questions I asked →</a></p>
 </div></section>
 
 <section id="solution"><div class="wrap">
@@ -201,16 +201,16 @@
       </div>
       <div class="col"><p class="root">Carrier TMS menu</p>
         <div class="node">Trip Planner</div>
-        <ul><li><b>Shows who can’t take a trip, and why</b> <span class="src a1">Alt 1: availability where planners work</span></li></ul>
+        <ul><li><b>Shows who can’t take a trip</b> <span class="src a1">Alt 1: availability where planners work</span></li></ul>
         <p class="link">Reads availability from Resource Management, so planners don’t switch menus to see it.</p>
       </div>
     </div>
     <p class="why"><b>Why a mix:</b> management asked that every resource, team members included, be managed in one place.</p>
-    <p class="ex-s">Source: my initial research report and Figma (May 2026), and the final structure in the v10 prototype. <a href="brd-to-ia.html#ia">See why →</a></p>
+    <p class="ex-s">Source: my research report and Figma (May 2026), and the v10 prototype. <a href="brd-to-ia.html#ia">See why →</a></p>
   </figure>
   <figure class="exhibit">
     <p class="ex-n">The screen</p>
-    <p class="ex-t">A driver, truck or trailer that is away shows a striped block on the planning board</p>
+    <p class="ex-t">Anyone who’s away shows up as a striped block on the planning board</p>
     <div class="browser">
       <div class="bar-top"><i></i><i></i><i></i><span>resource-availability/prototype/?tab=phase-3&amp;sub=trip-planner</span><b>v10</b></div>
       <div class="scr"><img src="../assets/resource-availability/trip-planner.webp" alt="Trip Planner with hatched unavailability blocks for cleaning, inactive and maintenance" loading="lazy">
@@ -222,21 +222,21 @@
       <p><span><b>Inactive</b> reads like any other absence.</span></p>
       <p><span><b>Stripes, not only colour</b>, so it is clear without colour too.</span></p>
     </div>
-    <p class="ex-s">Source: the Resource Availability prototype, v10. Names, companies, places and branding are replaced with made-up ones.</p>
+    <p class="ex-s">Source: prototype v10. Names, companies and places are made up.</p>
   </figure>
   <figure class="exhibit" id="tour">
-    <p class="ex-n">Try it · The real prototype</p>
-    <p class="ex-t">Developers get one link. The panel on the right lists the eight phases and opens each screen.</p>
+    <p class="ex-n">The real prototype</p>
+    <p class="ex-t">One link for developers. The panel on the right walks through all eight phases.</p>
     <div class="browser">
       <div class="bar-top"><i></i><i></i><i></i><span>Resource Availability · Trip Planner</span><b>v10</b></div>
       <img src="../assets/resource-availability/stages-drawer.webp" alt="The Resource Availability prototype on the Trip Planner screen, with the Stages drawer open on the right. The drawer shows What’s New for version 10, then each phase with its status and flows." loading="lazy">
     </div>
     <ul class="callouts">
-      <li><b>What’s New</b> shows the latest version. Click it to open its release notes (below).</li>
-      <li><b>Each phase has a status</b>: Design done, In design, Upcoming or Tech only.</li>
-      <li><b>Each flow is a link</b> that opens the same screen for everyone, so feedback points to one place.</li>
+      <li><b>What’s New</b> opens the latest release notes.</li>
+      <li><b>Each phase has a status</b>, from Design done to Upcoming.</li>
+      <li><b>Each flow is a link</b>, so everyone gives feedback on the same screen.</li>
     </ul>
-    <p class="ex-s">Source: the Resource Availability prototype, v10, 4 Nov 2026. Names, companies, places and branding are replaced with made-up ones. A team member built the drawer. The phases, flows and version notes in it are mine.</p>
+    <p class="ex-s">Source: prototype v10, 4 Nov 2026. Names are made up. A team member built the drawer. What’s in it is mine.</p>
   </figure>
   <figure class="exhibit" id="how-built">
     <p class="ex-n">How I build it</p>
@@ -254,7 +254,7 @@
         <li class="ship"><div class="do"><b>Then I type /prototype-commit</b>Claude asks: “Add these changes to a new version?” On Yes, it drafts the version from the changes. I approve it, and it publishes.</div><div class="pwhy"><i>Why</i>Developers see a red badge on What’s New, and read what changed and why.</div><div class="out"><code>release-notes.json</code><br>one link on GitHub Pages</div></li>
       </ol>
     </div>
-    <p class="ex-s">Source: the /prototype and /prototype-commit skills, and the Resource Availability files in the team repo, up to 4 Nov 2026. Team members wrote both skills. Mine: the copy check in step 5 and the shared starters in step 4. The four files in the last column are mine for this feature. <a href="prototype-workflow.html#map">See the full skill →</a></p>
+    <p class="ex-s">Source: the team’s prototype skills, up to 4 Nov 2026. Team members wrote both. Mine: the copy check (step 5), the shared starters (step 4), and the four files. <a href="prototype-workflow.html#map">See the full skill →</a></p>
   </figure>
 </div></section>
 
@@ -271,28 +271,28 @@
       <div><p><b>Asked for</b>Grouping vehicles by depot, and a warning when a truck is already on another trip</p></div>
       <div><p><b>Asked for</b>Showing sick leave and holiday apart</p><i>→</i><p class="no"><b>Not done</b>Legal does not allow a reason for a driver’s absence</p></div>
     </div>
-    <p class="ex-s">Source: usability session in Lyssna with one planner, 20 Aug 2026, using my 8-task test script. Quotes are from the cleaned transcript. One session is a signal, not proof.</p>
+    <p class="ex-s">Source: one usability session in Lyssna, 20 Aug 2026, with my 8-task script. One session is a signal, not proof.</p>
   </figure>
 </div></section>
 
 <section id="delivery"><div class="wrap">
   <p class="chapter-tag"><i>4</i> The delivery</p>
-  <h2 class="short">Every version came with its decisions, so developers could see why things changed</h2>
+  <h2 class="short">Every version says what changed, and why</h2>
   <figure class="exhibit" id="versions-page">
-    <p class="ex-n">Try it · One click further</p>
-    <p class="ex-t">Clicking “Versioning · v10” opens the release notes for that version</p>
+    <p class="ex-n">The release notes</p>
+    <p class="ex-t">What opens when you click “Versioning · v10”</p>
     <div class="browser"><div class="bar-top"><i></i><i></i><i></i><span>Resource Availability · Release Notes</span><b>v10</b></div>
       <img src="../assets/resource-availability/release-notes.webp" alt="Release notes page: versions v1 to v10 on the left, and v10 open with its summary and the changes it added" loading="lazy"></div>
     <ul class="callouts">
-      <li><b>Every version, newest first</b>, with a one-line summary and the date it was published.</li>
-      <li><b>Changes are grouped</b> the way developers expect: breaking changes, Added, Changed, and Prototype fixes marked “Nothing to build”.</li>
-      <li><b>A line on top</b> tells developers which phases are ready to build and which are not yet.</li>
+      <li><b>Newest first</b>, each with a one-line summary and a date.</li>
+      <li><b>Grouped the way developers expect</b>: Breaking, Added, Changed, and fixes marked “Nothing to build”.</li>
+      <li><b>A line on top</b> says which phases are ready to build.</li>
     </ul>
     <img src="../assets/resource-availability/release-why.webp" alt="Why it changed: decisions 34 to 37, each marked Agreed, with who agreed it and the date" loading="lazy" style="margin-top:22px">
-    <p class="ex-s">The bottom of each version: “Why it changed”, one numbered decision per change, with its status, who agreed it and when. Source: prototype release notes, v10, 4 Nov 2026. The product owner’s name is replaced with their role. A team member built the release notes page. The versions and decisions in it are mine.</p>
+    <p class="ex-s">At the bottom, “Why it changed”: one decision per change, with who agreed it and when. Source: release notes v10, 4 Nov 2026. A team member built the page. The versions and decisions are mine.</p>
   </figure>
   <figure class="exhibit">
-    <p class="ex-n">Try it · Version history</p>
+    <p class="ex-n">Version history</p>
     <p class="ex-t">The biggest version, v9, came right after a session with developers: 17 changes</p>
     <div class="legend"><span><i style="background:#f2a600"></i>Breaking</span><span><i style="background:#257de0"></i>Added</span><span><i style="background:#f47230"></i>Changed</span><span><i style="background:#00b894"></i>Fixed</span></div>
     <div class="vchart" id="vchart"><div class="vtip"></div></div>
@@ -320,7 +320,7 @@
 
 <section id="fit"><div class="wrap">
   <p class="eyebrow">What this case shows</p>
-  <h2 class="short">I turn a high-level Business Requirement Document into a working prototype that users test and developers can build from</h2>
+  <h2 class="short">From a document to a prototype that users test and developers build from</h2>
   <figure class="exhibit">
     <div class="fit">
       <div class="fit-h"><span>What I do</span><span>How it showed up here</span><span>Evidence</span></div>
