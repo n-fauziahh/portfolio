@@ -80,23 +80,10 @@
     <div class="metrics">
       <div class="metric"><b>35</b><span>skills in the shared library</span></div>
       <div class="metric"><b>6</b><span>skills in the prototype repo, none of them in the index</span></div>
-      <div class="metric"><b>4</b><span>skills the docs promised that nobody could install</span></div>
-      <div class="metric"><b>2</b><span>skills pointing to a skill that didn’t exist</span></div>
+      <div class="metric"><b>6</b><span>skills that were missing or broken</span></div>
+      <div class="metric"><b>5</b><span>generic plugin skills Claude could pick instead of ours</span></div>
     </div>
-    <p class="ex-s">Source: skills audit, 30 Sep 2026.</p>
-  </figure>
-  <figure class="exhibit">
-    <p class="ex-n">Twin skills</p>
-    <p class="ex-t">Five of our skills had a generic twin, and Claude could pick the generic one, which knows nothing about logistics</p>
-    <div class="fit twins">
-      <div class="fit-h"><span>Our skill</span><span>Generic plugin skill doing the same job</span></div>
-      <div><span class="skill">/ux-critique</span><span><span class="skill">design:design-critique</span></span></div>
-      <div><span class="skill">/ux-writing</span><span><span class="skill">design:ux-copy</span></span></div>
-      <div><span class="skill">/research-synthesis</span><span><span class="skill">design:research-synthesis</span> and one more</span></div>
-      <div><span class="skill">/handoff-engineering-spec</span><span><span class="skill">product-management:write-spec</span> and one more</span></div>
-      <div><span class="skill">/ds-architecture</span><span><span class="skill">design:design-system</span></span></div>
-    </div>
-    <p class="ex-s">Source: skills audit, section 5. Claude chooses a skill by its description, so two skills for one job is a real risk.</p>
+    <p class="ex-s">Source: skills audit, 30 Sep 2026. Missing: 4 skills the docs promised but nobody could install. Broken: 2 skills pointing to a skill that didn’t exist.</p>
   </figure>
   <figure class="exhibit">
     <p class="ex-n">The map</p>
@@ -109,10 +96,6 @@
 <section id="workshop"><div class="wrap">
   <p class="chapter-tag"><i>2</i> The team vote</p>
   <h2 class="short">We let the team vote, and the question marks told us the most</h2>
-  <div class="decision">
-    <p class="label">Decision</p>
-    <p>Cleaning up was our job, but we didn’t want to decide alone. Everyone uses these skills every day, and a cleanup only lasts if the people who use it agree.</p>
-  </div>
   <figure class="exhibit">
     <p class="ex-n">The vote</p>
     <p class="ex-t">Each designer stamped every skill: keep, merge, delete, or “?” for “I don’t know what this does”</p>
@@ -127,7 +110,6 @@
     <p class="ex-s">Source: workshop notes, 9 Oct 2026.</p>
   </figure>
   <div class="finding"><p>14 skills had at least one designer who couldn’t say what they did. So the problem was partly the names, not only the number of skills.</p></div>
-  <p class="short">Why so many deletes: many skills were written before the prototype skill existed. Their work now happens inside the prototype.</p>
 </div></section>
 
 <section id="cleanup"><div class="wrap">
@@ -142,7 +124,6 @@
       <div><span>Two copy skills</span><span>One <span class="skill">/ux-writing</span> skill that writes and reviews copy, merged on 20 Oct. 16 notes linked to it</span><span>L</span></div>
       <div><span>Two review skills</span><span>One <span class="skill">/ux-review</span> skill, merged by a team member on 19 Nov</span><span>M</span></div>
       <div><span>Two persona skills</span><span>One persona skill with two modes: react to one screen, or walk a whole flow</span><span>S</span></div>
-      <div><span>One metrics skill</span><span>Planned as two: set success metrics at the start, then measure after release. Not built yet</span><span>M + L</span></div>
     </div>
     <p class="ex-s">Source: workshop next steps and skills audit. Sizes: S is an hour or two, M is half a day to a day, L is two days or more.</p>
   </figure>
@@ -155,10 +136,9 @@
   <div class="metrics">
     <div class="metric"><b>35 → 23</b><span>skills in the shared library</span></div>
     <div class="metric"><b>3 days</b><span>from the vote to the first 8 skills removed</span></div>
-    <div class="metric"><b>14</b><span>skills that at least one designer couldn’t explain</span></div>
+    <div class="metric"><b>4</b><span>pairs of skills merged into one each</span></div>
   </div>
   <p class="ex-s">How we got to 23: 35 skills, minus 8 deleted, minus 4 pairs merged into one each (35 − 8 − 4 = 23). Source: the skills folder of the shared library, 24 Nov 2026. The new after-release metrics skill is not built yet, so it is not counted.</p>
-  <p class="short" style="margin-top:24px">The copy rules now run inside the prototype skill, so designers get them on every prototype without calling a separate skill.</p>
 </div></section>
 
 <section id="fit"><div class="wrap">
@@ -169,9 +149,7 @@
       <div class="fit-h"><span>What I do</span><span>How it showed up here</span><span>Evidence</span></div>
       <div><span>Look before I change anything</span><span>An audit of every skill against the team’s own index</span><a href="#problem">The audit</a></div>
       <div><span>Let the people who use it decide</span><span>A workshop where every designer voted on every skill</span><a href="#workshop">Team vote</a></div>
-      <div><span>Treat confusion as data</span><span>14 skills got a “?” stamp, which showed the names were part of the problem</span><a href="#workshop">Team vote</a></div>
       <div><span>Change shared tools with care</span><span>Each merge was sized S, M or L before anyone started</span><a href="#cleanup">Cleanup</a></div>
-      <div><span>Check a claim before I build on it</span><span>Checked whether Claude Code finds skills inside folders, before anyone reorganised them</span><a href="#cleanup">Cleanup</a></div>
       <div><span>Put quality checks where the work happens</span><span>My copy check moved into the prototype skill</span><a href="ux-checks.html">UX checks</a></div>
     </div>
     <p class="ex-s">Source: the team’s skills audit (30 Sep 2026), workshop notes (9 Oct 2026) and the prototype skill’s git history.</p>
