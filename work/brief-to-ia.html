@@ -31,7 +31,7 @@
   <ol class="exec">
     <li><div><b>The brief said what to build, not how to know it works.</b><p>42 one-sentence stories, no acceptance criteria, and no solution design section.</p></div></li>
     <li><div><b>I marked every gap and asked about it in the document.</b><p>19 stories highlighted, 12 questions, mostly about where a feature lives and who does it.</p></div></li>
-    <li><div><b>Then I drew two menu structures and listed what we had to learn to choose.</b><p>11 questions that research had to answer before we could choose.</p></div></li>
+    <li><div><b>Then I drew two menu structures, and the final one combined them.</b><p>The final menu took the place from one and the grouping from the other.</p></div></li>
   </ol>
 </div></section>
 
@@ -147,7 +147,7 @@
 
 <section id="ia"><div class="wrap">
   <p class="chapter-tag"><i>3</i> Information architecture</p>
-  <h2 class="short">The real question was who sets availability, so I drew one structure for each answer</h2>
+  <h2 class="short">I drew one structure for each way of working, and the final menu combined them</h2>
   <figure class="exhibit" style="margin-top:22px">
     <p class="ex-n">Exhibit 4</p>
     <p class="ex-t">Two ways to fit availability into the menu</p>
@@ -161,11 +161,32 @@
     </div>
     <p class="ex-s">Source: my initial research report and its Figma diagrams, May 2026. Dashed boxes are open questions. Click a diagram to open it full size.</p>
   </figure>
-  <p class="todo check">Which IA did the team choose, and why? The v10 screens keep Resource Management in the Enterprise menu and show availability in the Trip Planner, which is closest to Alternative 1.</p>
+  <figure class="exhibit">
+    <p class="ex-n">Exhibit 5</p>
+    <p class="ex-t">The final structure: one Resource Management menu, built on the old fleet structure</p>
+    <div class="iaf" role="img" aria-label="Final structure: Resource Management inside the Enterprise menu, holding drivers, vehicles and trailers, and their availability; the Trip Planner shows availability.">
+        <div class="col"><p class="root">Enterprise menu</p>
+          <div class="node new">Resource Management <span class="src nw">Renamed</span></div>
+          <ul>
+            <li><b>Drivers</b> (was the User menu) <span class="src a2">Alt 2: one place</span></li>
+            <li><b>Vehicles and trailers</b> (was the Fleet menu) <span class="src a1">Alt 1: old fleet structure</span></li>
+            <li><b>Availability events</b>: leave, maintenance, cleaning <span class="src a2">Alt 2: events with the resource</span></li>
+          </ul>
+        </div>
+        <div class="col"><p class="root">Carrier TMS menu</p>
+          <div class="node">Trip Planner</div>
+          <ul><li><b>Shows who can’t take a trip, and why</b> <span class="src a1">Alt 1: availability where planners work</span></li></ul>
+          <p class="link">Reads availability from Resource Management; planners don’t switch menus to see it.</p>
+        </div>
+      </div>
+    <p class="ex-s">Source: the Figma file and the v10 prototype. Tags show which alternative each part comes from.</p>
+  </figure>
+  <p class="todo">Add one line on why the team mixed them (for example: who plans and who manages resources in small vs large carriers).</p>
+
 
   <div class="two">
     <figure class="exhibit" style="margin:0">
-      <p class="ex-n">Exhibit 5</p>
+      <p class="ex-n">Exhibit 6</p>
       <p class="ex-t">11 questions to answer before choosing</p>
       <table class="htable">
         <tr><th>Topic</th><th>What we had to learn</th></tr>
@@ -188,7 +209,7 @@
   <p class="chapter-tag"><i>4</i> From story to screen</p>
   <h2 class="short">Each screen in the prototype answers named stories from the brief</h2>
   <figure class="exhibit" style="margin-top:22px">
-    <p class="ex-n">Exhibit 6</p>
+    <p class="ex-n">Exhibit 7</p>
     <p class="ex-t">Four examples: the story codes on top, the screen that answers them below</p>
     <div class="s2s">
       <figure><img src="../assets/resource-availability/trip-planner.webp" alt="Trip Planner with hatched unavailable blocks" loading="lazy"><figcaption><span class="codes"><span class="st"><b>P2</b></span><span class="st"><b>P3</b></span><span class="st gap"><b>A1</b></span></span><b>Trip Planner</b>Unavailable trucks show a hatched block with the reason and duration.</figcaption></figure>

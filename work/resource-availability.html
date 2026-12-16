@@ -196,15 +196,29 @@
     </figure>
     <figure class="exhibit">
       <p class="ex-n">Exhibit 5 · Where it lives</p>
-      <p class="ex-t">Before any screen, I drew two places the feature could live in the menu</p>
+      <p class="ex-t">I drew two places the feature could live; the final menu combined the best of both</p>
       <div class="ia">
         <figure><a href="../assets/resource-availability/ia-alt1.webp" target="_blank" rel="noopener" title="Open full size"><img src="../assets/resource-availability/ia-alt1.webp" alt="Information architecture alternative 1: availability set inside the Trip Planner and the fleet lists" loading="lazy"></a><span class="tag">Alternative 1</span><p>Keep fleet admin where it is; add availability events inside the Trip Planner.</p></figure>
         <figure><a href="../assets/resource-availability/ia-alt2.webp" target="_blank" rel="noopener" title="Open full size"><img src="../assets/resource-availability/ia-alt2.webp" alt="Information architecture alternative 2: a new Resource Availability menu next to the Trip Planner" loading="lazy"></a><span class="tag">Alternative 2</span><p>A new Resource Availability menu next to the Trip Planner.</p></figure>
       </div>
-      <p class="ex-s">Source: my initial research report and Figma, May 2026. <a href="brief-to-ia.html#ia">Compare them →</a></p>
+      <p class="tag" style="margin:16px 0 8px">Final · built in v10</p>
+      <div class="iaf" role="img" aria-label="Final structure: Resource Management inside the Enterprise menu, holding drivers, vehicles and trailers, and their availability; the Trip Planner shows availability.">
+        <div class="col"><p class="root">Enterprise menu</p>
+          <div class="node new">Resource Management <span class="src nw">Renamed</span></div>
+          <ul>
+            <li><b>Drivers</b> (was the User menu) <span class="src a2">Alt 2: one place</span></li>
+            <li><b>Vehicles and trailers</b> (was the Fleet menu) <span class="src a1">Alt 1: old fleet structure</span></li>
+            <li><b>Availability events</b>: leave, maintenance, cleaning <span class="src a2">Alt 2: events with the resource</span></li>
+          </ul>
+        </div>
+        <div class="col"><p class="root">Carrier TMS menu</p>
+          <div class="node">Trip Planner</div>
+          <ul><li><b>Shows who can’t take a trip, and why</b> <span class="src a1">Alt 1: availability where planners work</span></li></ul>
+          <p class="link">Reads availability from Resource Management; planners don’t switch menus to see it.</p>
+        </div>
+      </div>
+      <p class="ex-s">Source: my initial research report and Figma (May 2026), and the final structure in the v10 prototype. <a href="brief-to-ia.html#ia">See why →</a></p>
     </figure>
-  
-  <p class="todo check">Which IA did the team choose, and why? The v10 screens keep Resource Management in the Enterprise menu and show availability in the Trip Planner, which is closest to Alternative 1.</p>
   <p class="short" style="color:var(--ink-2)">How I read the brief, every question I asked, and how stories became screens: <a href="brief-to-ia.html">from brief to IA →</a></p>
 </div></section>
 
