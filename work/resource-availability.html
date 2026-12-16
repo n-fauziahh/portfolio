@@ -30,7 +30,7 @@
     <div><dt>Timeline</dt><dd>May – Nov 2026</dd></div>
     <div><dt>Tools</dt><dd>Claude Code, GitHub, Figma, Lyssna (testing), Microsoft Clarity (analytics), BERT (theme clustering)</dd></div>
   </dl>
-  <nav class="toc" aria-label="On this page"><a href="#summary">Summary</a><a href="#fit">What I do</a><a href="#journey">The journey</a><a href="#problem">1 · Problem</a><a href="#solution">2 · Solution</a><a href="#delivery">3 · Delivery</a><a href="#tested">4 · Tested</a><a href="#deeper">Go deeper</a></nav>
+  <nav class="toc" aria-label="On this page"><a href="#summary">Summary</a><a href="#journey">The journey</a><a href="#problem">1 · Problem</a><a href="#solution">2 · Solution</a><a href="#tested">3 · Tested</a><a href="#delivery">4 · Delivery</a><a href="#fit">What it shows</a><a href="#deeper">Go deeper</a></nav>
 </header>
 
 <section id="summary"><div class="wrap">
@@ -38,28 +38,10 @@
   <ol class="exec">
     <li><div><b>Problem: planners kept driver availability in their heads.</b><p>At a carrier with more than 50 drivers, the daily list was on paper, and drivers were sometimes forgotten.</p></div></li>
     <li><div><b>Solution: show who can’t take a trip, and why, in the screen where planners assign trips.</b><p>I built it as a working prototype with the real design system, and a planner tested it.</p></div></li>
-    <li><div><b>Result: 10 versions, each with the decisions behind it.</b><p>37 numbered decisions, 33 of them agreed, all in one link for developers, product and testers.</p></div></li>
+    <li><div><b>Result: 10 versions, each with the decisions behind it.</b><p>37 numbered decisions, 33 of them agreed, all in one link for developers and the product owner.</p></div></li>
   </ol>
 </div></section>
 
-<section id="fit"><div class="wrap">
-  <p class="eyebrow">What I do</p>
-  <h2 class="short">I turn a high-level Business Requirement Document into a working prototype that users test and developers can build from</h2>
-  <figure class="exhibit">
-    <div class="fit">
-      <div class="fit-h"><span>What I do</span><span>How it showed up here</span><span>Evidence</span></div>
-      <div><span>Turn a broad problem into a prototype people can try</span><span>The Business Requirement Document became a working HTML prototype</span><a href="#solution">The screen</a></div>
-      <div><span>Find out how people really work</span><span>Interviews with planners in Poland, turned into 24 insights</span><a href="research-repository.html">Research skill</a></div>
-      <div><span>Build on the design system, not next to it</span><span>The prototype is built from the design system’s real components</span><a href="prototype-workflow.html">How I built it</a></div>
-      <div><span>Write flows and specs developers can build from</span><span>28 written flows for developers, and a usability test script for planners</span><a href="prototype-workflow.html#handover">Handover</a></div>
-      <div><span>Check the words before anyone else sees them</span><span>Every page’s copy checked with my UX writing check</span><a href="ux-checks.html">UX writing check</a></div>
-      <div><span>Work with engineers in their tools</span><span>The prototype lives in git, with branches and checks, like their code</span><a href="prototype-workflow.html#handover">Handover</a></div>
-      <div><span>Keep decisions visible</span><span>Every decision says if it is agreed, who agreed it and when</span><a href="#delivery">Version history</a></div>
-      <div><span>Make complex work simple, within legal limits</span><span>Planners see that a driver is away, but never why, because Legal does not allow it</span><a href="#tested">Test session</a></div>
-    </div>
-    <p class="ex-s">Source: this project’s prototype, research notes and handover.</p>
-  </figure>
-</div></section>
 
 <section id="journey"><div class="wrap">
   <figure class="exhibit">
@@ -98,7 +80,7 @@
       </div>
       <div class="dd-phase" style="--ph:#3e93cf">
         <h4><a href="#solution">Develop</a></h4><p class="q">What could it look like, in our real components?</p>
-        <ul><li><a href="prototype-workflow.html"><span class="skill">/prototype</span></a><br>builds HTML on the real design system</li><li><a href="ux-checks.html"><span class="skill">/ux-writing</span></a><br>checks every page’s copy</li><li><a href="prototype-workflow.html"><span class="skill">/prototype-to-figma</span></a><br>rebuilds screens in Figma</li></ul>
+        <ul><li><a href="prototype-workflow.html"><span class="skill">/prototype</span></a><br>builds HTML on the real design system</li><li><a href="ux-checks.html"><span class="skill">/ux-writing</span></a><br>checks the copy against the team’s rules</li><li><a href="prototype-workflow.html"><span class="skill">/prototype-to-figma</span></a><br>keeps the Figma frames in step</li></ul>
       </div>
       <div class="dd-phase" style="--ph:#2b7fb8">
         <h4><a href="#delivery">Deliver</a></h4><p class="q">Can developers build it, and do planners get it?</p>
@@ -107,7 +89,6 @@
     </div>
     <p class="ex-s">Source: my research notes, the phase list, release notes (v1–v10) and the team’s skill library, CtrlChain, May–November 2026. Skill names are the team’s Claude Code commands: <span class="skill">/research-analysis</span> and <span class="skill">/ux-writing</span> are mine, the prototype skills were built by team members.</p>
   </figure>
-  <p class="short" style="color:var(--ink-2);margin-top:28px">I built the prototype with the team’s <span class="skill">/prototype</span> skill in Claude Code. It asks where the design comes from, uses only parts and labels the team agreed on, checks the page before anyone sees it, and writes down the flows. I added the step that checks the sentences on each page. <a href="prototype-workflow.html#map">See how the skill works →</a></p>
   <p class="todo check">I placed BERT clustering under Define. Check that matches how you used it on this project (the Poland session was clustered into the shared dataset).</p>
 </div></section>
 
@@ -195,38 +176,38 @@
       <p class="quote-card">“Our availability file is on paper.” … “We sometimes forget one or two drivers and they end up with no work that day.”<small>Transport planner, carrier with 50+ drivers</small></p>
       <p class="ex-s">Source: my discovery interview with two planners, 28 May 2026. Two quotes from the same interview.</p>
     </figure>
-    <figure class="exhibit">
-      <p class="ex-n">Where it lives</p>
-      <p class="ex-t">I drew two places the feature could live. The final menu combines parts of both.</p>
-      <div class="ia">
-        <figure><a href="../assets/resource-availability/ia-alt1.webp" target="_blank" rel="noopener" title="Open full size"><img src="../assets/resource-availability/ia-alt1.webp" alt="Information architecture alternative 1: availability set inside the Trip Planner and the fleet lists" loading="lazy"></a><span class="tag">Alternative 1</span><p>Availability is set inside the Trip Planner. Fleet admin stays where it is.</p></figure>
-        <figure><a href="../assets/resource-availability/ia-alt2.webp" target="_blank" rel="noopener" title="Open full size"><img src="../assets/resource-availability/ia-alt2.webp" alt="Information architecture alternative 2: a new Resource Availability menu next to the Trip Planner" loading="lazy"></a><span class="tag">Alternative 2</span><p>A new Resource Availability menu next to the Trip Planner.</p></figure>
-      </div>
-      <p class="tag" style="margin:16px 0 8px">Final · built in v10</p>
-      <div class="iaf" role="img" aria-label="Final structure: Resource Management inside the Enterprise menu, holding drivers, vehicles and trailers, and their availability; the Trip Planner shows availability.">
-        <div class="col"><p class="root">Enterprise menu</p>
-          <div class="node new">Resource Management <span class="src nw">Renamed</span></div>
-          <ul>
-            <li><b>Drivers</b> (was the User menu) <span class="src a2">Alt 2: one place</span></li>
-            <li><b>Vehicles and trailers</b> (was the Fleet menu) <span class="src a1">Alt 1: old fleet structure</span></li>
-            <li><b>Availability events</b>: leave, maintenance, cleaning <span class="src a2">Alt 2: events with the resource</span></li>
-          </ul>
-        </div>
-        <div class="col"><p class="root">Carrier TMS menu</p>
-          <div class="node">Trip Planner</div>
-          <ul><li><b>Shows who can’t take a trip, and why</b> <span class="src a1">Alt 1: availability where planners work</span></li></ul>
-          <p class="link">Reads availability from Resource Management, so planners don’t switch menus to see it.</p>
-        </div>
-      </div>
-      <p class="why"><b>Why a mix:</b> management asked that every resource, team members included, be managed in one place.</p>
-      <p class="ex-s">Source: my initial research report and Figma (May 2026), and the final structure in the v10 prototype. <a href="brd-to-ia.html#ia">See why →</a></p>
-    </figure>
-  <p class="short" style="color:var(--ink-2)">How I read the Business Requirement Document, every question I asked, and how requirements became screens: <a href="brd-to-ia.html">from Business Requirement Document to menu structure →</a></p>
+  <p class="short" style="color:var(--ink-2)">How I read the Business Requirement Document, and every question I asked: <a href="brd-to-ia.html">from Business Requirement Document to menu structure →</a></p>
 </div></section>
 
 <section id="solution"><div class="wrap">
   <p class="chapter-tag"><i>2</i> The solution</p>
   <h2 class="short">Planners see who can’t take a trip, right where they assign it</h2>
+  <figure class="exhibit">
+    <p class="ex-n">Where it lives</p>
+    <p class="ex-t">I drew two places the feature could live. The final menu combines parts of both.</p>
+    <div class="ia">
+      <figure><a href="../assets/resource-availability/ia-alt1.webp" target="_blank" rel="noopener" title="Open full size"><img src="../assets/resource-availability/ia-alt1.webp" alt="Information architecture alternative 1: availability set inside the Trip Planner and the fleet lists" loading="lazy"></a><span class="tag">Alternative 1</span><p>Availability is set inside the Trip Planner. Fleet admin stays where it is.</p></figure>
+      <figure><a href="../assets/resource-availability/ia-alt2.webp" target="_blank" rel="noopener" title="Open full size"><img src="../assets/resource-availability/ia-alt2.webp" alt="Information architecture alternative 2: a new Resource Availability menu next to the Trip Planner" loading="lazy"></a><span class="tag">Alternative 2</span><p>A new Resource Availability menu next to the Trip Planner.</p></figure>
+    </div>
+    <p class="tag" style="margin:16px 0 8px">Final · built in v10</p>
+    <div class="iaf" role="img" aria-label="Final structure: Resource Management inside the Enterprise menu, holding drivers, vehicles and trailers, and their availability; the Trip Planner shows availability.">
+      <div class="col"><p class="root">Enterprise menu</p>
+        <div class="node new">Resource Management <span class="src nw">Renamed</span></div>
+        <ul>
+          <li><b>Drivers</b> (was the User menu) <span class="src a2">Alt 2: one place</span></li>
+          <li><b>Vehicles and trailers</b> (was the Fleet menu) <span class="src a1">Alt 1: old fleet structure</span></li>
+          <li><b>Availability events</b>: leave, maintenance, cleaning <span class="src a2">Alt 2: events with the resource</span></li>
+        </ul>
+      </div>
+      <div class="col"><p class="root">Carrier TMS menu</p>
+        <div class="node">Trip Planner</div>
+        <ul><li><b>Shows who can’t take a trip, and why</b> <span class="src a1">Alt 1: availability where planners work</span></li></ul>
+        <p class="link">Reads availability from Resource Management, so planners don’t switch menus to see it.</p>
+      </div>
+    </div>
+    <p class="why"><b>Why a mix:</b> management asked that every resource, team members included, be managed in one place.</p>
+    <p class="ex-s">Source: my initial research report and Figma (May 2026), and the final structure in the v10 prototype. <a href="brd-to-ia.html#ia">See why →</a></p>
+  </figure>
   <figure class="exhibit">
     <p class="ex-n">The screen</p>
     <p class="ex-t">A driver, truck or trailer that is away shows a striped block on the planning board</p>
@@ -252,7 +233,7 @@
     </div>
     <ul class="callouts">
       <li><b>What’s New</b> shows the latest version. Click it to open its release notes (below).</li>
-      <li><b>Each phase has a status</b>: Tech only, Design done, In design, Ready for dev.</li>
+      <li><b>Each phase has a status</b>: Design done, In design, Upcoming or Tech only.</li>
       <li><b>Each flow is a link</b> that opens the same screen for everyone, so feedback points to one place.</li>
     </ul>
     <p class="ex-s">Source: the Resource Availability prototype, v10, 4 Nov 2026. Names, companies, places and branding are replaced with made-up ones. A team member built the drawer. The phases, flows and version notes in it are mine.</p>
@@ -283,8 +264,25 @@
   </figure>
 </div></section>
 
+<section id="tested"><div class="wrap">
+  <p class="chapter-tag"><i>3</i> Tested</p>
+  <h2 class="short">A planner in France tried phases 2 and 3, and told me what worked and what was missing</h2>
+  <figure class="exhibit">
+    <p class="ex-n">What she said</p>
+    <p class="ex-t">Easy to understand, with three requests for later</p>
+    <div class="arrows">
+      <div><p><b>Worked</b>“Very easy to understand. It keeps the same visual language as the rest of the TMS.”</p></div>
+      <div><p><b>Worked</b>Adding an absence felt familiar: “It’s the same system as when we do a trailer drop-off and pick-up.”</p></div>
+      <div><p><b>Missed</b>The green and red availability dot when assigning, until it was pointed out</p></div>
+      <div><p><b>Asked for</b>Grouping vehicles by depot, and a warning when a truck is already on another trip</p></div>
+      <div><p><b>Asked for</b>Showing sick leave and holiday apart</p><i>→</i><p class="no"><b>Not done</b>Legal does not allow a reason for a driver’s absence</p></div>
+    </div>
+    <p class="ex-s">Source: usability session in Lyssna with one planner, 20 Aug 2026, using my 8-task test script. Quotes are from the cleaned transcript. One session is a signal, not proof.</p>
+  </figure>
+</div></section>
+
 <section id="delivery"><div class="wrap">
-  <p class="chapter-tag"><i>3</i> The delivery</p>
+  <p class="chapter-tag"><i>4</i> The delivery</p>
   <h2 class="short">Every version came with its decisions, so developers could see why things changed</h2>
   <figure class="exhibit" id="versions-page">
     <p class="ex-n">Try it · One click further</p>
@@ -323,24 +321,23 @@
     </div>
     <p class="ex-s">Source: the phase list in the prototype, 4 Nov 2026.</p>
   </figure>
-  <p class="short" style="color:var(--ink-2)">Each phase in the prototype also has a row for event tracking and success metrics in Microsoft Clarity, so measuring is planned before release.</p>
-    <p class="short" style="color:var(--ink-2)">Developers read each version on the prototype’s own release notes page, with a badge when something is new. <a href="prototype-workflow.html#decisions">See how it works →</a></p>
 </div></section>
 
-<section id="tested"><div class="wrap">
-  <p class="chapter-tag"><i>4</i> Tested</p>
-  <h2 class="short">A planner in France tried phases 2 and 3, and told me what worked and what was missing</h2>
+
+<section id="fit"><div class="wrap">
+  <p class="eyebrow">What this case shows</p>
+  <h2 class="short">I turn a high-level Business Requirement Document into a working prototype that users test and developers can build from</h2>
   <figure class="exhibit">
-    <p class="ex-n">What she said</p>
-    <p class="ex-t">Easy to understand, with three requests for later</p>
-    <div class="arrows">
-      <div><p><b>Worked</b>“Very easy to understand. It keeps the same visual language as the rest of the TMS.”</p></div>
-      <div><p><b>Worked</b>Adding an absence felt familiar: “It’s the same system as when we do a trailer drop-off and pick-up.”</p></div>
-      <div><p><b>Missed</b>The green and red availability dot when assigning, until it was pointed out</p></div>
-      <div><p><b>Asked for</b>Grouping vehicles by depot, and a warning when a truck is already on another trip</p></div>
-      <div><p><b>Asked for</b>Showing sick leave and holiday apart</p><i>→</i><p class="no"><b>Not done</b>Legal does not allow a reason for a driver’s absence</p></div>
+    <div class="fit">
+      <div class="fit-h"><span>What I do</span><span>How it showed up here</span><span>Evidence</span></div>
+      <div><span>Turn a broad problem into a prototype people can try</span><span>The Business Requirement Document became a working HTML prototype</span><a href="#solution">The screen</a></div>
+      <div><span>Find out how people really work</span><span>Interviews with planners in Poland, turned into 24 insights</span><a href="research-repository.html">Research skill</a></div>
+      <div><span>Build on the design system, not next to it</span><span>The prototype is built from the design system’s real components</span><a href="prototype-workflow.html">How I built it</a></div>
+      <div><span>Write flows and specs developers can build from</span><span>28 written flows for developers, and a usability test script for planners</span><a href="prototype-workflow.html#handover">Handover</a></div>
+                  <div><span>Keep decisions visible</span><span>Every decision says if it is agreed, who agreed it and when</span><a href="#delivery">Version history</a></div>
+      <div><span>Make complex work simple, within legal limits</span><span>Planners see that a driver is away, but never why, because Legal does not allow it</span><a href="#tested">Test session</a></div>
     </div>
-    <p class="ex-s">Source: usability session in Lyssna with one planner, 20 Aug 2026, using my 8-task test script. Quotes are from the cleaned transcript. One session is a signal, not proof.</p>
+    <p class="ex-s">Source: this project’s prototype, research notes and release notes.</p>
   </figure>
 </div></section>
 
@@ -351,9 +348,9 @@
     <a href="brd-to-ia.html"><b>From Business Requirement Document to menu structure</b><span>How I read a Business Requirement Document, my 12 questions, and two menu structures.</span><i>Discover · Define</i></a>
     <a href="research-repository.html"><b>Research skill</b><span>How one interview becomes traceable insights and shared themes.</span><i>/research-analysis</i></a>
     <a href="prototype-workflow.html"><b>How I built the prototype</b><span>The team’s prototype tools, and what I made with them on this feature.</span><i>Resource Availability</i></a>
-    <a href="ux-checks.html"><b>The UX writing check</b><span>Every word on every page, checked against the team’s rules and glossary.</span><i>/ux-writing</i></a>
+    <a href="ux-checks.html"><b>The UX writing check</b><span>How the copy is checked against the team’s rules and glossary.</span><i>/ux-writing</i></a>
   </div>
-  <div class="sidebar"><h4>Who built what</h4><p>Team members built the prototype skill, the Figma skill, versioning, the Stages drawer and the git rules. <b>Mine:</b> this prototype (the most commits in the repo), the research skill and the UX writing check.</p></div>
+  <div class="sidebar"><h4>Who built what</h4><p>Team members built the prototype skill, the Figma skill, versioning, the Stages drawer and the git rules. <b>Mine:</b> this prototype’s design, phases, flows and versions, the research skill and the UX writing check.</p></div>
 </div></section>
 </div>
 
