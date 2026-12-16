@@ -652,3 +652,11 @@ section{padding:clamp(56px,8vw,104px) 0}
 .pt-hit:focus-visible{outline:2px solid #1d4fa3;outline-offset:1px}
 .pt-hit[aria-pressed="true"]{background:transparent;cursor:default}
 @media (max-width:700px){.pt-screen{min-width:720px}}
+.pt-tog{position:absolute;border:0;background:transparent;cursor:pointer;padding:0;border-radius:8px}
+.pt-tog:hover{background:rgba(120,160,40,.16)}
+.pt-tog:focus-visible{outline:2px solid #1d4fa3;outline-offset:1px}
+.pt-x{left:95.3%;top:2.1%;width:2.9%;height:4.6%}
+.pt-tab-open{left:56.67%;top:42.2%;width:3.33%;height:15.6%}
+.pt-tab-closed{left:96.67%;top:42.2%;width:3.33%;height:15.6%;display:none}
+.pt-screen.closed .pt-drawer,.pt-screen.closed .pt-x,.pt-screen.closed .pt-tab-open{display:none}
+.pt-screen.closed .pt-tab-closed{display:block}

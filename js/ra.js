@@ -18,9 +18,23 @@
       inner.appendChild(b);
     });
     var hits = inner.querySelectorAll('.pt-hit');
+    var screen = tour.querySelector('.pt-screen'), cur = 3, isOpen = true;
+    function hot(cls, label, fn) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'pt-tog ' + cls; b.setAttribute('aria-label', label);
+      b.addEventListener('click', fn); screen.appendChild(b); return b;
+    }
+    hot('pt-x', 'Close the Stages drawer', function () { setOpen(false); });
+    hot('pt-tab-open', 'Close the Stages drawer', function () { setOpen(false); });
+    hot('pt-tab-closed', 'Open the Stages drawer', function () { setOpen(true); });
+    function setOpen(o) {
+      isOpen = o;
+      screen.classList.toggle('closed', !o);
+      bg.src = D + (o ? 'bg' : 'cl') + cur + '.webp';
+    }
     function pick(i, first) {
-      var f = FLOWS[i];
-      bg.src = D + 'bg' + i + '.webp'; dr.src = D + 'dr' + i + '.webp';
+      var f = FLOWS[i]; cur = i;
+      bg.src = D + (isOpen ? 'bg' : 'cl') + i + '.webp'; dr.src = D + 'dr' + i + '.webp';
       bg.alt = 'Prototype screen: ' + f.name + ', ' + f.phase;
       url.textContent = f.url;
       cap.innerHTML = '<b>' + f.name + '</b> · ' + f.phase + ' · ' + f.status;
