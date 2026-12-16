@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>From BRD to IA | Nabila Fauziah</title>
-<meta name="description" content="How I read a 42-story business requirement document (BRD), the 12 questions I raised, and the two information architectures I drew before designing screens.">
+<title>From Business Requirement Document to menu structure | Nabila Fauziah</title>
+<meta name="description" content="How I read a Business Requirement Document, the 12 questions I raised, and the two information architectures I drew before designing screens.">
 <link rel="icon" href="../assets/brand/logo-nf.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,15 +22,15 @@
 <main>
 <header class="case-hero wrap">
   <a class="back" href="resource-availability.html">← Resource Availability</a>
-  <h1>From BRD to IA: what I did with a 42-story business requirement document (BRD) before drawing a single screen</h1>
+  <h1>What I did with a Business Requirement Document before drawing a single screen</h1>
   <p class="sub">A detail page for the Discover and Define stages. Read the <a href="resource-availability.html">case study</a> first for the big picture.</p>
-  <nav class="toc" aria-label="On this page"><a href="#summary">Summary</a><a href="#brief">1 · The BRD</a><a href="#questions">2 · My questions</a><a href="#ia">3 · Information architecture</a><a href="#screens">4 · Story to screen</a></nav>
+  <nav class="toc" aria-label="On this page"><a href="#summary">Summary</a><a href="#brief">1 · The Business Requirement Document</a><a href="#questions">2 · My questions</a><a href="#ia">3 · Information architecture</a><a href="#screens">4 · Story to screen</a></nav>
 </header>
 
 <section id="summary"><div class="wrap">
   <p class="eyebrow">In 30 seconds</p>
   <ol class="exec">
-    <li><div><b>The BRD said what to build, not how to know it works.</b><p>42 one-sentence stories, no acceptance criteria, and no solution design section.</p></div></li>
+    <li><div><b>The Business Requirement Document said what to build, not how to know it works.</b><p>42 one-sentence stories, no acceptance criteria, and no solution design section.</p></div></li>
     <li><div><b>I marked every gap and asked about it in the document.</b><p>19 stories highlighted, 12 questions, mostly about where a feature lives and who does it.</p></div></li>
     <li><div><b>Then I drew two menu structures, and the final one combined them.</b><p>The final menu took the place from one and the grouping from the other.</p></div></li>
   </ol>
@@ -38,8 +38,8 @@
 
 <div class="story">
 <section id="brief"><div class="wrap">
-  <p class="chapter-tag"><i>1</i> The BRD</p>
-  <h2 class="short">The BRD was complete as a list, but not as a specification</h2>
+  <p class="chapter-tag"><i>1</i> The Business Requirement Document</p>
+  <h2 class="short">The Business Requirement Document was complete as a list, but not as a specification</h2>
   <figure class="exhibit" style="margin-top:22px">
     <p class="ex-n">Exhibit 1</p>
     <p class="ex-t">What the document held, what it lacked, and what I flagged</p>
@@ -57,7 +57,7 @@
         <div style="grid-column:1/-1"><b>2</b><span>defects in the document itself: one story’s text repeats another, and one heading is missing from the navigation</span></div>
       </div>
     </div>
-    <p class="ex-s">Source: the business requirements document, with my annotations.</p>
+    <p class="ex-s">Source: the Business Requirement Document, with my annotations.</p>
   </figure>
 
   <figure class="exhibit">
@@ -122,7 +122,7 @@
 </div></div>
 </div>
 <div class="legend smap-key"><span><i class="k gap"></i>Highlighted: no design answer yet (19)</span><span><i class="k cm"></i>My comment or question (12)</span><span><i class="k"></i>Clear enough to design</span></div>
-    <p class="ex-s">Source: the business requirements document. Story titles are shortened.</p>
+    <p class="ex-s">Source: the Business Requirement Document. Story titles are shortened.</p>
   </figure>
 </div></section>
 
@@ -142,7 +142,7 @@
       <div class="theme"><h5>Does it clash with what exists? <small>3</small></h5>
         <q>“Operators right now is assigned on trip level → mass assign operator. And they can also assign operator per planning unit in the trip planner. Does this function collide? Need to check.”<small>OP2 · availability affects assignment</small></q><q>“Adding filter for unavailability events?”<small>P12 · past availability</small></q><q>“Again, should we add filter?”<small>A4 · past asset availability</small></q></div>
     </div>
-    <p class="ex-s">Source: my comments in the business requirements document. Grouping is mine.</p>
+    <p class="ex-s">Source: my comments in the Business Requirement Document. Grouping is mine.</p>
   </figure>
 </div></section>
 
@@ -201,14 +201,14 @@
     </figure>
     <div>
       <div class="sidebar" style="margin-top:0"><h4>A competitor benchmark shaped the questions</h4><p>In Loadsmart’s Carrier TMS, drivers, trucks and orders share one scheduler, and trucks are never deleted, only made inactive. That made me separate “inactive” from “unavailable for planning” before designing.</p></div>
-      <div class="sidebar" style="border-left-color:var(--blue)"><h4>What I changed afterwards</h4><p>I drafted a one-page BRD template with six items (problem, goal, users, business value, known limits, a contact), so the next BRD starts with what this one lacked. It is still a proposal to the business team.</p></div>
+      <div class="sidebar" style="border-left-color:var(--blue)"><h4>What I changed afterwards</h4><p>I drafted a one-page Business Requirement Document template with six items (problem, goal, users, business value, known limits, a contact), so the next Business Requirement Document starts with what this one lacked. It is still a proposal to the business team.</p></div>
     </div>
   </div>
 </div></section>
 
 <section id="screens"><div class="wrap">
   <p class="chapter-tag"><i>4</i> From story to screen</p>
-  <h2 class="short">Each screen in the prototype answers named stories from the BRD</h2>
+  <h2 class="short">Each screen in the prototype answers named stories from the Business Requirement Document</h2>
   <figure class="exhibit" style="margin-top:22px">
     <p class="ex-n">Exhibit 7</p>
     <p class="ex-t">Four examples: the story codes on top, the screen that answers them below</p>
@@ -218,7 +218,7 @@
       <figure><img src="../assets/resource-availability/add-event.webp" alt="Add event form with date, time and repeat" loading="lazy"><figcaption><span class="codes"><span class="st"><b>P4</b></span></span><b>Add event</b>Part-day and repeating absence, with a start and end time.</figcaption></figure>
       <figure><img src="../assets/resource-availability/team-availability.webp" alt="Team availability for office staff" loading="lazy"><figcaption><span class="codes"><span class="st cm"><b>OPDM1</b></span></span><b>Team availability</b>Managers see who in the office team is away.</figcaption></figure>
     </div>
-    <p class="ex-s">Source: prototype v10 and the business requirements document. Names and places are replaced with fictional ones.</p>
+    <p class="ex-s">Source: prototype v10 and the Business Requirement Document. Names and places are replaced with fictional ones.</p>
   </figure>
   <p class="todo check">Confirm these four story-to-screen links.</p>
 </div></section>
