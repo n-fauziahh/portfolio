@@ -28,7 +28,7 @@
     <div><dt>My role</dt><dd>Product Designer · owned 6 of 8 phases</dd></div>
     <div><dt>Company</dt><dd>CtrlChain · B2B transport software</dd></div>
     <div><dt>Timeline</dt><dd>Jul – Nov 2026</dd></div>
-    <div><dt>Tools</dt><dd>Claude Code, GitHub, Figma, Lyssna</dd></div>
+    <div><dt>Tools</dt><dd>Claude Code, GitHub, Figma, Lyssna (testing), Microsoft Clarity (analytics), BERT (theme clustering)</dd></div>
   </dl>
   <nav class="toc" aria-label="On this page"><a href="#summary">Summary</a><a href="#fit">Job fit</a><a href="#journey">The journey</a><a href="#problem">1 · Problem</a><a href="#solution">2 · Solution</a><a href="#delivery">3 · Delivery</a><a href="#tested">4 · Tested</a><a href="#deeper">Go deeper</a></nav>
 </header>
@@ -44,18 +44,18 @@
 
 <section id="fit"><div class="wrap">
   <figure class="exhibit">
-    <p class="ex-n">Exhibit 1 · The role, checked</p>
-    <p class="ex-t">What this case shows, against what a UX Engineer is asked to do</p>
+    <p class="ex-n">Role fit</p>
+    <p class="ex-t">My title is product designer, but this project already covers most of what a UX Engineer does</p>
     <div class="fit">
       <div class="fit-h"><span>The role asks for</span><span>What I did here</span><span>Evidence</span></div>
-      <div><span>Semi-defined problem → tested prototype in code</span><span>A 42-story brief with no acceptance criteria became a working HTML prototype</span><a href="#solution">Exhibit 6</a></div>
+      <div><span>Semi-defined problem → tested prototype in code</span><span>A 42-story brief with no acceptance criteria became a working HTML prototype</span><a href="#solution">The screen ↓</a></div>
       <div><span>Discovery: interviews, workflow, synthesis</span><span>Planner interviews, processed into traceable insights</span><a href="research-repository.html">Research skill →</a></div>
       <div><span>Design systems and tokens</span><span>Prototype uses only the system’s real tokens and components</span><a href="prototype-workflow.html">Prototype workflow →</a></div>
       <div><span>Testable specs: rules, edge cases, criteria</span><span>28 flows and specs for developers; scripted test cases with success criteria</span><a href="prototype-workflow.html#handover">Handover →</a></div>
       <div><span>Quality and accessibility checks</span><span>Copy checked on every page; 10-heuristic review at publish; status never shown by colour alone</span><a href="ux-checks.html">UX checks →</a></div>
       <div><span>Work with engineers in GitHub</span><span>Branch, checks, publish; “where prototype and story disagree, the story wins”</span><a href="prototype-workflow.html#branches">Branches →</a></div>
-      <div><span>Make assumptions visible</span><span>Every decision has a status (agreed / not yet) and a source</span><a href="#delivery">Exhibit 8</a></div>
-      <div><span>Complex, regulated B2B domain</span><span>Driver availability, leave and a legal limit on what a planner may see</span><a href="#tested">Exhibit 10</a></div>
+      <div><span>Make assumptions visible</span><span>Every decision has a status (agreed / not yet) and a source</span><a href="#delivery">Version history ↓</a></div>
+      <div><span>Complex, regulated B2B domain</span><span>Driver availability, leave and a legal limit on what a planner may see</span><a href="#tested">Test findings ↓</a></div>
     </div>
     <p class="ex-s">Source: UX Engineer job description, matched to this project’s artefacts.</p>
   </figure>
@@ -64,7 +64,7 @@
 
 <section id="journey"><div class="wrap">
   <figure class="exhibit">
-    <p class="ex-n">Exhibit 2</p>
+    <p class="ex-n">The journey</p>
     <p class="ex-t">Each stage of the Double Diamond had a skill doing the repeatable work, so my time went into the judgement calls</p>
     <div class="svg-scroll"><svg viewBox="0 0 1000 300" role="img" aria-labelledby="dd-t dd-d">
       <title id="dd-t">Double Diamond for Resource Availability</title>
@@ -117,7 +117,7 @@
   <p class="chapter-tag"><i>1</i> The problem</p>
   <h2 class="short">The brief listed 42 things to build, but almost half had no answer yet</h2>
   <figure class="exhibit" style="margin-top:24px">
-    <p class="ex-n">Exhibit 3 · The brief</p>
+    <p class="ex-n">The brief</p>
     <p class="ex-t">I marked 19 of the 42 stories as “no design answer yet” and asked 12 questions before drawing anything</p>
     <div class="brief-grid">
       <div class="doc" aria-label="How one story looks in the brief">
@@ -190,13 +190,13 @@
     <p class="ex-s">Source: the business requirements document (42 stories in 7 groups, one sentence each), with my 45 highlights and 12 comments. Story text is shortened here; the comment is word for word. Hover a story to read it.</p>
   </figure>
     <figure class="exhibit" style="max-width:640px">
-      <p class="ex-n">Exhibit 4 · The planners</p>
+      <p class="ex-n">In their words</p>
       <p class="ex-t">Availability lived on paper, and it broke as the fleet grew</p>
       <p class="quote-card">“Our availability file is on paper. We sometimes forget one or two drivers.”<small>Transport planner, carrier with 50+ drivers</small></p>
       <p class="ex-s">Source: discovery interview, May 2026.</p>
     </figure>
     <figure class="exhibit">
-      <p class="ex-n">Exhibit 5 · Where it lives</p>
+      <p class="ex-n">Where it lives</p>
       <p class="ex-t">I drew two places the feature could live; the final menu combined the best of both</p>
       <div class="ia">
         <figure><a href="../assets/resource-availability/ia-alt1.webp" target="_blank" rel="noopener" title="Open full size"><img src="../assets/resource-availability/ia-alt1.webp" alt="Information architecture alternative 1: availability set inside the Trip Planner and the fleet lists" loading="lazy"></a><span class="tag">Alternative 1</span><p>Keep fleet admin where it is; add availability events inside the Trip Planner.</p></figure>
@@ -228,7 +228,7 @@
   <p class="chapter-tag"><i>2</i> The solution</p>
   <h2 class="short">Planners now see who can’t take a trip, and why, right where they assign it</h2>
   <figure class="exhibit">
-    <p class="ex-n">Exhibit 6</p>
+    <p class="ex-n">The screen</p>
     <p class="ex-t">Each unavailable resource shows a hatched block with its reason</p>
     <div class="browser">
       <div class="bar-top"><i></i><i></i><i></i><span>resource-availability/prototype/?tab=phase-3&amp;sub=trip-planner</span><b>v10</b></div>
@@ -244,7 +244,7 @@
     <p class="ex-s">Source: the Resource Availability prototype, v10. Names, companies, places and branding are replaced with made-up ones.</p>
   </figure>
   <figure class="exhibit" id="tour">
-    <p class="ex-n">Exhibit 7 · Try it</p>
+    <p class="ex-n">Try it · Prototype tour</p>
     <p class="ex-t">One link holds all eight phases: click a flow to open its screen</p>
     <div class="tour">
       <div class="stages" aria-label="Phases and flows"></div>
@@ -264,7 +264,7 @@
   <p class="chapter-tag"><i>3</i> The delivery</p>
   <h2 class="short">Every version shipped with its decisions, so developers never had to guess why</h2>
   <figure class="exhibit">
-    <p class="ex-n">Exhibit 8 · Try it</p>
+    <p class="ex-n">Try it · Version history</p>
     <p class="ex-t">The biggest version came right after refinement with developers: 17 changes in v9</p>
     <div class="legend"><span><i style="background:#f2a600"></i>Breaking</span><span><i style="background:#257de0"></i>Added</span><span><i style="background:#f47230"></i>Changed</span><span><i style="background:#00b894"></i>Fixed</span></div>
     <div class="vchart" id="vchart"><div class="vtip"></div></div>
@@ -276,7 +276,7 @@
     <p class="ex-s">Source: prototype release notes v1–v10. 33 of 37 decisions agreed, 4 still open at handover.</p>
   </figure>
   <figure class="exhibit">
-    <p class="ex-n">Exhibit 9</p>
+    <p class="ex-n">Handover status</p>
     <p class="ex-t">At handover, every phase had a clear status, and only one waited on the business</p>
     <div class="board">
       <div class="col"><h5><span class="ic ok" aria-hidden="true">✓</span>Tested with users</h5><div class="card"><b>Phases 2–3</b><span>Vehicles &amp; drivers, unavailability · Aug 2026</span></div></div>
@@ -287,6 +287,8 @@
     </div>
     <p class="ex-s">Source: handover notes, 27 Nov 2026.</p>
   </figure>
+  <p class="short" style="color:var(--ink-2)">After release, each phase is measured the same way: the prototype gives every phase an “Event Tracking, Clarity &amp; Success Metrics” section, which feeds a Microsoft Clarity dashboard with a funnel, one success metric and guardrails.</p>
+  <p class="todo check">Add the actual metrics per phase here once you confirm them (the prototype only has the section title so far).</p>
   <p class="short" style="color:var(--ink-2)">How versions, branches, Figma and the developer handover work: <a href="prototype-workflow.html">the prototype workflow →</a></p>
 </div></section>
 
@@ -294,7 +296,7 @@
   <p class="chapter-tag"><i>4</i> Tested and improved</p>
   <h2 class="short">A planner tested it, and the findings went straight back into the design</h2>
   <figure class="exhibit">
-    <p class="ex-n">Exhibit 10</p>
+    <p class="ex-n">Test findings</p>
     <p class="ex-t">Three findings changed the design; one ran into a legal limit</p>
     <div class="arrows">
       <div><p><b>Planner asked</b>Group vehicles by depot</p><i>→</i><p><b>Changed</b>A base depot field, and tags</p></div>
