@@ -1,19 +1,6 @@
 {
-  // Drafting notes on/off (remembered in this browser). Turn them off before you present.
-  const btn = document.querySelector('.notes-toggle');
-  const key = 'portfolio-hide-notes';
-  const apply = hide => {
-    document.body.classList.toggle('hide-notes', hide);
-    if (btn) btn.textContent = hide ? 'Notes off' : 'Notes on';
-  };
-  let hidden = false;
-  try { hidden = localStorage.getItem(key) === '1'; } catch (e) {}
-  if (new URLSearchParams(location.search).has('present')) hidden = true;
-  apply(hidden);
-  btn?.addEventListener('click', () => {
-    hidden = !hidden; apply(hidden);
-    try { localStorage.setItem(key, hidden ? '1' : '0'); } catch (e) {}
-  });
+  // Drafting notes are hidden. Add ?notes to the URL to see them while editing.
+  document.body.classList.toggle('hide-notes', !new URLSearchParams(location.search).has('notes'));
 
   // Nav border + reading progress
   const nav = document.querySelector('.nav');
