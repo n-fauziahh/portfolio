@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DesignOps for AI | Nabila Fauziah</title>
+<title>Cleaning up our AI skills | Nabila Fauziah</title>
 <link rel="icon" href="../assets/brand/logo-nf.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,142 +14,185 @@
 <div class="progress"></div>
 <header class="nav"><div class="wrap">
   <a class="logo" href="../index.html" aria-label="Home"><img src="../assets/brand/logo-nf.png" alt=""></a>
-  <ul><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#about">About</a></li><li><a class="pill" href="../index.html#contact">Contact</a></li></ul>
+  <ul><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#process">How I work</a></li><li><a class="pill" href="../index.html#contact">Contact</a></li></ul>
   <button class="notes-toggle" type="button">Notes on</button>
 </div></header>
 
 <main>
 <header class="case-hero wrap">
   <a class="back" href="../index.html#work">← All work</a>
-  <h1>35 skills and no map: bringing focus to a design team’s AI workflow</h1>
-  <p class="sub">How I helped CtrlChain’s design team audit its Claude Code skills, decide together what to keep, and merge the overlaps, so every design job has one clear skill.</p>
+  <h1>Our design team had 35 AI skills and no map. We cleaned them up together, so each job has one skill.</h1>
+  <p class="sub">How a fellow designer and I audited the team’s Claude Code skills, let every designer vote on them, and then merged and removed them without breaking anything.</p>
   <dl class="facts">
-    <div><dt>My role</dt><dd>Product Designer, co-led with a fellow product designer</dd></div>
-    <div><dt>Company</dt><dd>CtrlChain · Logistics &amp; Supply Chain</dd></div>
-    <div><dt>Year</dt><dd>2026</dd></div>
-    <div><dt>Tools</dt><dd>Claude Code, Obsidian, FigJam, Azure DevOps</dd></div>
+    <div><dt>My role</dt><dd>Product Designer · co-led with a fellow product designer</dd></div>
+    <div><dt>Company</dt><dd>CtrlChain · B2B transport software</dd></div>
+    <div><dt>Timeline</dt><dd>30 Sep – 4 Nov 2026</dd></div>
+    <div><dt>Tools</dt><dd>Claude Code, GitHub, Obsidian, FigJam</dd></div>
   </dl>
-  <p class="todo">Add <b>Timeline</b> (how many weeks?) and <b>Team</b> (how many designers took part?). Senior readers use these two facts to judge the scale of the work.</p>
-  <nav class="toc" aria-label="On this page"><a href="#summary">Summary</a><a href="#context">Context</a><a href="#problem">Problem</a><a href="#audit">Audit</a><a href="#workshop">Workshop</a><a href="#merge">Merges</a><a href="#templates">Templates</a><a href="#outcome">Outcome</a><a href="#reflection">Reflection</a></nav>
-  <figure class="cover-img"><img src="../assets/brand/thumb-ai-skills.webp" alt="Skills in the team vault reduced from 35 to 24"></figure>
+  <nav class="toc" aria-label="On this page"><a href="#summary">Summary</a><a href="#fit">What I do</a><a href="#journey">The journey</a><a href="#problem">1 · Problem</a><a href="#workshop">2 · Team vote</a><a href="#cleanup">3 · Cleanup</a><a href="#result">4 · Result</a><a href="#deeper">Go deeper</a></nav>
 </header>
 
 <section id="summary"><div class="wrap">
-  <p class="eyebrow">In 30 seconds</p>
-  <div class="tldr">
-    <div><h3>The problem</h3><p>Designers built AI skills faster than anyone could track them. The shared vault held 35, several did the same job, and at least one designer couldn’t explain 14 of them.</p></div>
-    <div><h3>What I did</h3><p>Audited every skill and mapped it to the Double Diamond, ran a workshop where the team voted on each one, then carried out the merges myself.</p></div>
-    <div><h3>The outcome</h3><p>35 skills became 24 (31% fewer), each design job got one clear skill, and requirements now reach design with an owner, a version and an approver.</p></div>
-  </div>
+  <p class="eyebrow">The big picture in 30 seconds</p>
+  <ol class="exec">
+    <li><div><b>Problem: the skills grew faster than anyone could track them.</b><p>35 skills in the shared library, several doing the same job, and generic plugin skills that Claude could pick instead of ours.</p></div></li>
+    <li><div><b>Solution: audit first, then let the team decide.</b><p>We listed every skill, mapped it to the Double Diamond, and ran a workshop where every designer voted keep, merge or delete.</p></div></li>
+    <li><div><b>Result: one clear skill for each design job.</b><p>35 skills became 24, the first 8 were removed three days after the vote, and the copy and review checks now run inside the prototype skill.</p></div></li>
+  </ol>
+</div></section>
+
+<section id="fit"><div class="wrap">
+  <figure class="exhibit">
+    <p class="ex-n">What I do</p>
+    <p class="ex-t">I treat the team’s own tools as a product: find out how people use them, fix what gets in their way, and check the fix works</p>
+    <div class="fit">
+      <div class="fit-h"><span>What I do</span><span>How it showed up here</span><span>Evidence</span></div>
+      <div><span>Look before I change anything</span><span>An audit of every skill against the team’s own index</span><a href="#problem">The audit ↓</a></div>
+      <div><span>Let the people who use it decide</span><span>A workshop where every designer voted on every skill</span><a href="#workshop">Team vote ↓</a></div>
+      <div><span>Treat confusion as data</span><span>14 skills got a “?” stamp, which led to a naming rule</span><a href="#workshop">Team vote ↓</a></div>
+      <div><span>Change shared tools without breaking them</span><span>Each merge updated every note that pointed to the old skill</span><a href="#cleanup">Cleanup ↓</a></div>
+      <div><span>Check a claim before I build on it</span><span>Tested whether skills can sit in folders before reorganising them</span><a href="#cleanup">Cleanup ↓</a></div>
+      <div><span>Put quality checks where the work happens</span><span>Copy and usability checks moved into the prototype skill</span><a href="ux-checks.html">UX checks →</a></div>
+    </div>
+    <p class="ex-s">Source: the team’s skills audit (30 Sep 2026), workshop notes (9 Oct 2026) and the prototype skill’s git history.</p>
+  </figure>
+</div></section>
+
+<section id="journey"><div class="wrap">
+  <figure class="exhibit">
+    <p class="ex-n">The journey</p>
+    <p class="ex-t">Five weeks from “what do we have?” to a smaller library that the whole team agreed on</p>
+    <div class="dd-phases">
+      <div class="dd-phase" style="--ph:#6f8fe0">
+        <h4>Discover · 30 Sep</h4><p class="q">What skills do we actually have?</p>
+        <ul><li>Listed every skill: 35 in the library, 6 in the prototype repo</li><li>Compared them with the team’s skills index</li><li>Found 5 generic plugin skills that do the same job as ours</li></ul>
+      </div>
+      <div class="dd-phase" style="--ph:#4a6fd6">
+        <h4>Define · 1 Oct</h4><p class="q">Where does each skill fit in our process?</p>
+        <ul><li>Mapped every skill onto the Double Diamond</li><li>Marked three steps with no skill at all</li><li>Drew where each skill lives and what depends on it</li></ul>
+      </div>
+      <div class="dd-phase" style="--ph:#3e93cf">
+        <h4>Develop · 9 Oct</h4><p class="q">What should we keep?</p>
+        <ul><li>Workshop with all designers</li><li>Each skill stamped keep, merge, delete or “?”</li><li>Every next step sized S, M or L</li></ul>
+      </div>
+      <div class="dd-phase" style="--ph:#2b7fb8">
+        <h4>Deliver · 12 Oct – 4 Nov</h4><p class="q">How do we change it without breaking it?</p>
+        <ul><li>8 skills removed on 12 Oct</li><li>Copy and research skills merged on 20 Oct</li><li>UX writing check built into <span class="skill">/prototype</span> on 4 Nov</li></ul>
+      </div>
+    </div>
+    <p class="ex-s">Source: skills audit, development flow and workshop notes in the team’s design library, CtrlChain, Sep–Nov 2026.</p>
+  </figure>
 </div></section>
 
 <div class="story">
-<section id="context"><div class="read">
-  <span class="kicker">Context</span>
-  <h2>AI was in every part of our design process</h2>
-  <p class="lead">At CtrlChain, every designer built their own Claude Code skills: for research, copy, prototyping and handoff.</p>
-  <p>That was great for speed. Within a few months, though, we had 35 skills in our shared vault, more in other repositories, and no shared map of what any of them did.</p>
-  <p>At the same time, research, meeting notes, requirements and prototypes were arriving faster than anyone could read them, in different tools. Requirements documents came in very different shapes, so there was no dependable place to see what we were designing against.</p>
-  <p class="todo">Add the <b>trigger</b>: what made the team decide to act now? A missed requirement, a wrong skill running, a new designer who got lost? One real moment makes the story much stronger than a general description.</p>
+
+<section id="problem"><div class="wrap">
+  <p class="chapter-tag"><i>1</i> The problem</p>
+  <h2 class="short">Everyone built skills, but nobody had the full list</h2>
+  <p class="short">Every designer on the team wrote their own Claude Code skills: for research, copy, prototyping and handover. That made us fast. But after a few months nobody could say which skill to use for which job.</p>
+  <figure class="exhibit" style="margin-top:24px">
+    <p class="ex-n">The audit</p>
+    <p class="ex-t">The audit found skills that were missing, broken or doubled</p>
+    <div class="metrics">
+      <div class="metric"><b>35</b><span>skills in the shared library</span></div>
+      <div class="metric"><b>6</b><span>skills in the prototype repo, none of them in the index</span></div>
+      <div class="metric"><b>4</b><span>skills the docs promised that nobody could install</span></div>
+      <div class="metric"><b>2</b><span>skills pointing to a skill that didn’t exist</span></div>
+    </div>
+    <p class="ex-s">Source: skills audit, 30 Sep 2026.</p>
+  </figure>
+  <figure class="exhibit">
+    <p class="ex-n">Twin skills</p>
+    <p class="ex-t">Five of our skills had a generic twin, so Claude could pick the one without our logistics context</p>
+    <div class="fit twins">
+      <div class="fit-h"><span>Our skill</span><span>Generic plugin skill doing the same job</span></div>
+      <div><span class="skill">/ux-critique</span><span><span class="skill">design:design-critique</span></span></div>
+      <div><span class="skill">/ux-writing</span><span><span class="skill">design:ux-copy</span></span></div>
+      <div><span class="skill">/research-synthesis</span><span><span class="skill">design:research-synthesis</span> and one more</span></div>
+      <div><span class="skill">/handoff-engineering-spec</span><span><span class="skill">product-management:write-spec</span> and one more</span></div>
+      <div><span class="skill">/ds-architecture</span><span><span class="skill">design:design-system</span></span></div>
+    </div>
+    <p class="ex-s">Source: skills audit, section 5. Claude chooses a skill by its description, so two skills for one job is a real risk.</p>
+  </figure>
+  <figure class="exhibit">
+    <p class="ex-n">The map</p>
+    <p class="ex-t">Mapped onto the Double Diamond, the skills crowded together in some steps and were missing in others</p>
+    <img src="../assets/ai-skills/03.webp" alt="Each skill placed on a Double Diamond phase, showing crowded areas and gaps" loading="lazy">
+    <p class="ex-s">Source: team FigJam board, 1 Oct 2026. Gaps found: checking a design against the brief, planning test sessions, and a persona test based on our interview data.</p>
+  </figure>
 </div></section>
 
-<section id="problem"><div class="read">
-  <span class="kicker">The real problem</span>
-  <h2>AI made the work wider, not clearer</h2>
-  <p>With a fellow product designer, I compared how our process looked before AI and how it looked once we used AI every day. The four phases of the Double Diamond were still there, but their shape had changed:</p>
-  <ul>
-    <li><b>The start got chaotic.</b> AI pulls in requirements, work items, meetings and research all at once.</li>
-    <li><b>The middle got much wider.</b> Prototypes became cheap, so we explored many more directions.</li>
-    <li><b>The end never closed.</b> Testing no longer stopped at delivery.</li>
-  </ul>
-  <div class="finding"><p>Framing the problem had become the most important human step, and our messy tools were making it harder.</p></div>
-</div>
-<figure class="shot"><img src="../assets/ai-skills/02.webp" alt="The classic Double Diamond compared with the design process once AI is used" loading="lazy"><figcaption>Before AI vs. with AI: same four phases, a very different shape.</figcaption></figure>
-</section>
-
-<section id="audit"><div class="read">
-  <span class="kicker">Moment 1 · The audit</span>
-  <h2>First, find out what we actually have</h2>
-  <p>We listed every Claude Code skill the team used: 35 in the shared vault and more in our prototype repository. The audit found four kinds of trouble:</p>
-  <ul>
-    <li>Skills missing from our index.</li>
-    <li>Skills described in our documentation that nobody could install.</li>
-    <li>Skills pointing to other skills that no longer existed.</li>
-    <li>Plugin skills so similar to ours that Claude could pick the generic one, without our logistics context.</li>
-  </ul>
-  <p>We then mapped every skill onto the Double Diamond, next to each phase’s goal and what CtrlChain needs on top of it, such as checking technical impact early or testing with personas. The map showed where skills were crowded together, and where we had none at all.</p>
-</div>
-<figure class="shot"><img src="../assets/ai-skills/03.webp" alt="AI objectives mapped to each Double Diamond phase" loading="lazy"><figcaption>Every skill mapped to a design phase, showing crowded areas and gaps.</figcaption></figure>
-</section>
-
-<section id="workshop"><div class="read">
-  <span class="kicker">Moment 2 · The workshop</span>
-  <h2>Let the team decide, not me</h2>
+<section id="workshop"><div class="wrap">
+  <p class="chapter-tag"><i>2</i> The team vote</p>
+  <h2 class="short">We let the team vote, and the question marks became the main finding</h2>
   <div class="decision">
     <p class="label">Decision</p>
-    <p>Cleaning up the skills was my part of the plan, but I didn’t want to do it alone. We made it a team decision.</p>
-    <p><b>Why:</b> everyone uses the shared vault every day. A cleanup only lasts if the people who use the tool agree with it.</p>
+    <p>Cleaning up was our job, but we didn’t want to decide alone. Everyone uses these skills every day, and a cleanup only lasts if the people who use it agree.</p>
   </div>
-  <p class="todo">Add the <b>trade-off</b>: what did a team vote cost you? (For example: slower than deciding yourself, or harder to cut a skill someone loved.) Naming the cost shows senior-level judgement.</p>
-  <p>My fellow designer and I ran a Friday workshop. Every designer placed the skills on the Double Diamond and stamped each one: <b>keep</b>, <b>merge</b>, <b>delete</b>, or <b>?</b> for “I don’t know what this does”. We opened with a Chindogu warm-up, sketching a useless invention that keeps your shoes dry in the rain, so everyone was thinking playfully before a critical exercise.</p>
-  <div class="finding"><p>The question marks became a finding of their own: 14 skills had at least one designer who couldn’t explain them. Naming mattered as much as the skills themselves.</p></div>
-  <p>By the end of the session the team agreed to delete eight skills, merge four pairs, and split our metrics skill into two jobs: defining success before the work starts, and measuring what shipped after delivery.</p>
-  <p class="todo check">The numbers don’t add up yet. The workshop agreed to <b>merge four pairs</b>, but the outcome says <b>six skills became three</b> (three pairs). 35 − 8 deleted − 3 merged + 1 split = 25, not 24. With four merges: 35 − 8 − 4 + 1 = 24. Please check which is right, because a sharp reader may do this math.</p>
-</div>
-<figure class="shot"><img src="../assets/ai-skills/04.webp" alt="Workshop results: skills to keep, merge and delete" loading="lazy"><figcaption>What the team decided in the workshop.</figcaption></figure>
-</section>
-
-<section id="merge"><div class="read">
-  <span class="kicker">Moment 3 · The merges</span>
-  <h2>One job, one skill</h2>
-  <p>I carried out the merges myself. Each one needed care, because other work depended on it:</p>
-  <ul>
-    <li><b>Two interview skills became one research analysis skill.</b> It names every transcript consistently and labels each session as a discovery interview, usability test, stakeholder meeting or demo, without breaking the <a href="research-repository.html">research data pipeline</a> it feeds.</li>
-    <li><b>Two persona skills became one, with two modes:</b> a structured review, and a simulation of what a person would actually do.</li>
-    <li><b>Two copy skills became one UX writing skill</b> that both writes and reviews interface copy against the team’s rules.</li>
-  </ul>
-  <p>Every change also meant updating each note that linked to the old skill, so nobody would follow a link to a skill that no longer existed.</p>
+  <figure class="exhibit">
+    <p class="ex-n">The vote</p>
+    <p class="ex-t">Each designer stamped every skill: keep, merge, delete, or “?” for “I don’t know what this does”</p>
+    <div class="fit votes">
+      <div class="fit-h"><span>Phase</span><span>What the team decided</span></div>
+      <div><span>Discover</span><span>4 deleted · 2 merged into 1 · 1 updated · 2 kept</span></div>
+      <div><span>Define</span><span>2 merged into 1 · 1 kept</span></div>
+      <div><span>Develop</span><span>5 deleted · 2 merged into 1 · 2 built into <span class="skill">/prototype</span> · 3 kept · 2 for the design system owner</span></div>
+      <div><span>Deliver</span><span>1 kept · 1 new skill to build · 6 not reached in time</span></div>
+    </div>
+    <img src="../assets/ai-skills/04.webp" alt="Workshop board with skills sorted into keep, merge and delete" loading="lazy" style="margin-top:18px">
+    <p class="ex-s">Source: workshop notes, 9 Oct 2026. Agenda: a 15-minute warm-up, 25 minutes mapping, 15 minutes grouping, then decisions.</p>
+  </figure>
+  <div class="finding"><p>14 skills had at least one designer who couldn’t say what they did. So the problem was partly the names, not only the number of skills.</p></div>
+  <p class="short">Why so many deletes: many skills were built before the prototype skill existed. Their work now happens inside the prototype, on the real design system.</p>
 </div></section>
 
-<section id="templates"><div class="read">
-  <span class="kicker">Moment 4 · From framework to templates</span>
-  <h2>Fixing the habits, not only the tools</h2>
-  <p>The cleanup fixed the tools, but not the habits around them. My fellow designer framed those habits as <b>Fog to Focus</b>: on its own, AI makes design scattered, foggy and endless. Three shifts make it wide, sharp and continuous.</p>
-  <ul>
-    <li><b>Gather with intent.</b> One shared place for every input, output and decision.</li>
-    <li><b>Decide out loud.</b> A named owner for every output and a named decider at every checkpoint. AI output stays a draft until a person confirms it.</li>
-    <li><b>Define done, keep learning.</b> Success criteria before building, and measurement after release.</li>
-  </ul>
-  <p>My part was making the second shift real. I designed a <b>one-page brief</b> that business teams fill in to share their vision: the problem, goal, users, business value, known limits and a contact. I also defined <b>nine sections</b> every requirements document should have, from sign-off and revisions to a glossary and the current and expected process flow.</p>
-  <p>I piloted them on a live project. A requirements document that was strong on content but missing an owner, a version, an approver and shared terms became one the whole team could build from.</p>
-</div>
-<figure class="shot"><img src="../assets/ai-skills/05.webp" alt="Fog to Focus framework with three shifts" loading="lazy"><figcaption>Fog to Focus: three shifts, and the templates that put the second one into practice.</figcaption></figure>
-</section>
+<section id="cleanup"><div class="wrap">
+  <p class="chapter-tag"><i>3</i> The cleanup</p>
+  <h2 class="short">One job, one skill, and no broken links</h2>
+  <figure class="exhibit">
+    <p class="ex-n">Before and after</p>
+    <p class="ex-t">Every merge kept what the old skills did, and every note that linked to them was updated in the same change</p>
+    <div class="fit merges">
+      <div class="fit-h"><span>Before</span><span>After</span><span>Size</span></div>
+      <div><span>Two interview skills</span><span>One <span class="skill">/research-analysis</span> skill that names and labels every session, without breaking the research data pipeline it feeds</span><span>L</span></div>
+      <div><span>Two copy skills</span><span>One <span class="skill">/ux-writing</span> skill that writes and reviews copy. The most linked skill: 16 notes pointed to it</span><span>L</span></div>
+      <div><span>Two review skills</span><span>Built into <span class="skill">/prototype</span> as its review step</span><span>M</span></div>
+      <div><span>Two persona skills</span><span>One persona skill with two modes: react to one screen, or walk a whole flow</span><span>S</span></div>
+      <div><span>One metrics skill</span><span>Split in two: set success metrics at the start, measure after release</span><span>M + L</span></div>
+    </div>
+    <p class="ex-s">Source: workshop next steps and skills audit. Sizes: S is an hour or two, M is half a day to a day, L is two days or more.</p>
+  </figure>
+  <div class="sidebar"><h4>Checked, not assumed</h4><p>The team wanted to sort skills into category folders. Before building it, we checked: Claude Code only finds skills one folder deep, so folders would have hidden every skill inside them. The grouping went into a name prefix instead. Checked 21 Oct 2026.</p></div>
+</div></section>
 
-<section id="outcome"><div class="read">
-  <span class="kicker">Outcome</span>
-  <h2>A smaller, clearer toolbox and a shared language</h2>
+<section id="result"><div class="wrap">
+  <p class="chapter-tag"><i>4</i> The result</p>
+  <h2 class="short">A smaller library, and checks that run without anyone remembering them</h2>
   <div class="metrics">
-    <div class="metric"><b>31%</b><span>fewer skills in the team vault, from 35 to 24</span></div>
-    <div class="metric"><b>14</b><span>skills at least one designer could not explain</span></div>
-    <div class="metric"><b>1</b><span>clear skill for each design job</span></div>
+    <div class="metric"><b>35 → 24</b><span>skills in the shared library</span></div>
+    <div class="metric"><b>3 days</b><span>from the vote to the first 8 skills removed</span></div>
+    <div class="metric"><b>14</b><span>unclear skills found, which led to a naming rule</span></div>
   </div>
-  <p style="margin-top:28px">Eight skills that our prototyping workflow had overtaken were removed. Research analysis, persona checks and UX writing each now have one skill. The per-epic project board that started this work is still in discovery. I handed it over to the team with the audit, the workshop decisions and the templates, so it builds on a cleaner foundation.</p>
-  <p class="todo">Add <b>evidence that it worked</b>: what changed after the cleanup? For example, a designer quote, fewer “which skill do I use?” questions, a requirements document that came in complete, or time saved. Even one qualitative signal is enough.</p>
+  <p class="todo check">Please confirm the final count of 24. The workshop notes list 8 deletes and 3 merged pairs (35 − 8 − 3 = 24), but the persona merge and the metrics split may not be finished.</p>
+  <p class="short" style="margin-top:24px">The copy check and the usability review now run inside the prototype skill, so designers get them on every prototype without calling a separate skill.</p>
+  <blockquote>“Focusing is about saying no.”<cite>Steve Jobs, Apple Worldwide Developers Conference, 1997</cite></blockquote>
 </div></section>
 
-<section id="reflection"><div class="read">
-  <span class="kicker">Reflection</span>
-  <h2>The most valuable thing I added was a subtraction</h2>
-  <p>AI doesn’t make a design team focused on its own. It makes it faster and wider, and without intent that speed turns into fog: more inputs than anyone can read, outputs that sound like decisions, and work that never quite finishes.</p>
-  <p>I also learned that cleaning up a shared tool is a team decision, not a solo task. Treating “I don’t know what this does” as data gave us decisions the whole team stood behind.</p>
-  <p class="todo">Add <b>what you would do differently</b> or <b>what comes next</b>. Senior readers look for this: it shows you can judge your own work.</p>
-  <blockquote>“Focusing is about saying no.”<cite>Steve Jobs, Apple Worldwide Developers Conference, 1997</cite></blockquote>
+<section id="deeper"><div class="wrap">
+  <span class="kicker">Go deeper</span>
+  <h2 class="short">The skills that came out of this cleanup, one page each</h2>
+  <div class="deeper">
+    <a href="research-repository.html"><b>Research skill</b><span>The merged interview skill, and the pipeline it feeds.</span><i>/research-analysis</i></a>
+    <a href="ux-checks.html"><b>The two UX checks</b><span>The merged copy skill and the review step inside the prototype.</span><i>/ux-writing · /ux-review</i></a>
+    <a href="prototype-workflow.html"><b>Prototype workflow</b><span>The hub skill that the checks were built into.</span><i>/prototype · /prototype-commit</i></a>
+  </div>
+  <div class="sidebar"><h4>Who did what</h4><p>A fellow product designer and I ran the audit and the workshop together. <b>Mine:</b> the research and copy skills, both merges, and building the UX writing check into the prototype skill.</p></div>
+  <p class="todo check">Confirm the split of work with your teammate, and whether to name him (Faisal) on the page. I kept him unnamed, as on the rest of the site.</p>
 </div></section>
 </div>
 
 <section><div class="wrap">
-  <a class="next-case" href="inspire-app.html"><span>Next case study →</span><h3>Redesigning a sales homepage around how financial advisors think</h3></a>
+  <a class="next-case" href="resource-availability.html"><span>Next →</span><h3>Resource Availability: from a 42-story brief to a tested prototype</h3></a>
 </div></section>
 </main>
 <footer>Nabila Fauziah · <a href="../index.html#contact">Get in touch</a></footer>

@@ -503,3 +503,47 @@ html.has-pnav { scroll-padding-top: 136px; }
 .pnav-panel a i { width: 10px; height: 10px; border-radius: 50%; background: #d7dbe2; }
 .pnav-panel a.done i { background: #9bb6e6; }
 .pnav-panel a.on i { background: var(--blue); box-shadow: 0 0 0 4px #d6e4fb; }
+
+/* ---------- Homepage v2: intro, steps, featured cases ---------- */
+.intro{padding-top:clamp(64px,10vw,130px);padding-bottom:24px}
+.intro h1{font-size:clamp(36px,5vw,60px);font-weight:400;max-width:900px;margin:0 0 24px;letter-spacing:-.03em}
+.intro .lead{font-size:clamp(19px,1.8vw,22px);max-width:760px}
+.career{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
+.career b{display:block;font:500 18px var(--display);color:var(--ink)}
+.career span{font-size:15px;color:var(--muted)}
+.process-strip{padding-top:40px}
+.process-strip h2{margin-bottom:28px}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:st}
+.steps li{counter-increment:st;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.steps li::before{content:counter(st);display:inline-grid;place-items:center;width:28px;height:28px;border-radius:999px;background:var(--glow-2);color:var(--blue);font:600 14px var(--display);margin-bottom:10px}
+.steps b{display:block;font:500 19px var(--display);color:var(--ink);margin-bottom:4px}
+.steps span{font-size:15.5px;color:var(--ink-2);line-height:1.5}
+.feature{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(24px,4vw,48px);align-items:center;background:var(--card);border-radius:28px;padding:clamp(22px,3.5vw,44px);text-decoration:none;color:inherit;transition:transform .25s,box-shadow .25s}
+.feature:hover{transform:translateY(-3px);box-shadow:0 24px 60px rgba(46,107,209,.12)}
+.feature h3{font-size:clamp(23px,2.4vw,30px);margin:0 0 20px}
+.feature .hook{font-size:17px;color:var(--muted);margin-bottom:12px}
+.feature img{border-radius:18px;box-shadow:0 20px 50px rgba(46,107,209,.12);background:#fff}
+.ach{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ach li{background:linear-gradient(135deg,#fff 40%,var(--glow) 160%);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.ach b{display:block;font:300 clamp(28px,3vw,38px)/1 var(--display);letter-spacing:-.02em;color:var(--ink)}
+.ach span{display:block;margin-top:6px;font-size:14px;line-height:1.4;color:var(--ink-2)}
+.feature .also{font-size:15.5px;margin-top:14px}
+.feature .cta{display:inline-block;margin-top:20px;padding:10px 22px;border-radius:999px;background:var(--btn);color:#fff;font-size:15px}
+.case2-head,.minis-head{margin-top:clamp(64px,8vw,104px)}
+.earlier{margin-top:clamp(56px,7vw,88px);border-top:1px solid var(--line);padding-top:24px}
+.earlier h3{font-size:18px;font-weight:500;color:var(--muted);margin-bottom:10px}
+.earlier ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:4px 32px}
+.earlier li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
+.earlier li span{color:var(--muted);font-size:14px;white-space:nowrap}
+@media (max-width:900px){.feature{grid-template-columns:1fr}.feature img{order:-1}.steps{grid-template-columns:1fr 1fr}.earlier ul{grid-template-columns:1fr}}
+@media (max-width:560px){.career,.steps{grid-template-columns:1fr}.ach{grid-template-columns:1fr 1fr}}
+.fit.twins>div,.fit.votes>div{grid-template-columns:1fr 1.6fr}
+.fit.votes>div>span:first-child{font-weight:600;color:var(--ink)}
+.fit.merges>div{grid-template-columns:1fr 2fr 70px}
+.fit.merges>div>span:last-child{font-family:var(--display);font-weight:600;color:var(--blue)}
+.fit.twins>div>span:first-child::before,.fit.votes>div>span:first-child::before,.fit.merges>div>span:first-child::before{content:none}
+.fit .skill{overflow-wrap:anywhere}
+@media (max-width:560px){.fit.twins>div,.fit.votes>div{grid-template-columns:1fr}.fit.merges>div{grid-template-columns:1fr 50px}.fit.merges>div>span:nth-child(2){grid-column:1/-1;grid-row:2}}
+.process-strip+#work{padding-top:24px}
+.fit.twins>div>span:first-child{justify-self:start}
+@media (max-width:560px){.earlier li{flex-direction:column;gap:2px}.earlier li span{white-space:normal}}
