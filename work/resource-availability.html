@@ -50,10 +50,10 @@
       <div class="fit-h"><span>What I do</span><span>How it showed up here</span><span>Evidence</span></div>
       <div><span>Turn a vague problem into a tested prototype in code</span><span>A 42-story BRD with no acceptance criteria became a working HTML prototype</span><a href="#solution">The screen ↓</a></div>
       <div><span>Find out how people really work: interviews, workflows, synthesis</span><span>Planner interviews, processed into traceable insights</span><a href="research-repository.html">Research skill →</a></div>
-      <div><span>Build on the design system, not next to it</span><span>Prototype uses only the system’s real tokens and components</span><a href="prototype-workflow.html">Prototype workflow →</a></div>
+      <div><span>Build on the design system, not next to it</span><span>Prototype uses only the system’s real tokens and components</span><a href="prototype-workflow.html">How I built it →</a></div>
       <div><span>Write specs that developers and testers can check</span><span>28 flows and specs for developers; scripted test cases with success criteria</span><a href="prototype-workflow.html#handover">Handover →</a></div>
-      <div><span>Check quality and accessibility before it reaches anyone else</span><span>Copy checked on every page; 10-heuristic review at publish; status never shown by colour alone</span><a href="ux-checks.html">UX checks →</a></div>
-      <div><span>Work with engineers in their tools</span><span>Branch, checks, publish; “where prototype and story disagree, the story wins”</span><a href="prototype-workflow.html#branches">Branches →</a></div>
+      <div><span>Check quality and accessibility before it reaches anyone else</span><span>Copy checked on every page; status never shown by colour alone</span><a href="ux-checks.html">UX checks →</a></div>
+      <div><span>Work with engineers in their tools</span><span>Branch, checks, publish; “where prototype and story disagree, the story wins”</span><a href="prototype-workflow.html#handover">Handover →</a></div>
       <div><span>Keep assumptions visible</span><span>Every decision has a status (agreed / not yet) and a source</span><a href="#delivery">Version history ↓</a></div>
       <div><span>Make complex, regulated B2B work simple to use</span><span>Driver availability, leave and a legal limit on what a planner may see</span><a href="#tested">Test findings ↓</a></div>
     </div>
@@ -99,14 +99,14 @@
       </div>
       <div class="dd-phase" style="--ph:#3e93cf">
         <h4><a href="#solution">Develop</a></h4><p class="q">What could it look like, in our real components?</p>
-        <ul><li><a href="prototype-workflow.html"><span class="skill">/prototype</span></a><br>builds HTML on the real design system</li><li><a href="ux-checks.html"><span class="skill">/ux-writing</span></a><br>checks every page’s copy</li><li><a href="prototype-workflow.html#figma"><span class="skill">/prototype-to-figma</span></a><br>rebuilds screens in Figma</li></ul>
+        <ul><li><a href="prototype-workflow.html"><span class="skill">/prototype</span></a><br>builds HTML on the real design system</li><li><a href="ux-checks.html"><span class="skill">/ux-writing</span></a><br>checks every page’s copy</li><li><a href="prototype-workflow.html"><span class="skill">/prototype-to-figma</span></a><br>rebuilds screens in Figma</li></ul>
       </div>
       <div class="dd-phase" style="--ph:#2b7fb8">
         <h4><a href="#delivery">Deliver</a></h4><p class="q">Can developers build it, and do planners get it?</p>
-        <ul><li><a href="prototype-workflow.html#branches"><span class="skill">/prototype-commit</span></a><br>versions, checks, publish</li><li><a href="ux-checks.html#review"><span class="skill">/ux-review</span></a><br>10-heuristic check, offered at publish</li><li>Usability test in Lyssna, 8 tasks</li></ul>
+        <ul><li><a href="prototype-workflow.html#handover"><span class="skill">/prototype-commit</span></a><br>versions, checks, publish</li><li>Usability test in Lyssna, 8 tasks</li></ul>
       </div>
     </div>
-    <p class="ex-s">Source: project handover notes, release notes (v1–v10) and the team’s skill library, CtrlChain, July–November 2026. Skill names are the team’s Claude Code commands.</p>
+    <p class="ex-s">Source: project handover notes, release notes (v1–v10) and the team’s skill library, CtrlChain, July–November 2026. Skill names are the team’s Claude Code commands: <span class="skill">/research-analysis</span> and <span class="skill">/ux-writing</span> are mine, the prototype skills were built by team members.</p>
   </figure>
   <p class="todo check">I placed BERT clustering under Define. Check that matches how you used it on this project (the Poland session was clustered into the shared dataset).</p>
 </div></section>
@@ -244,19 +244,18 @@
     <p class="ex-s">Source: the Resource Availability prototype, v10. Names, companies, places and branding are replaced with made-up ones.</p>
   </figure>
   <figure class="exhibit" id="tour">
-    <p class="ex-n">Try it · Prototype tour</p>
-    <p class="ex-t">One link holds all eight phases: click a flow to open its screen</p>
-    <div class="tour">
-      <div class="stages" aria-label="Phases and flows"></div>
-      <div>
-        <div class="browser">
-          <div class="bar-top"><i></i><i></i><i></i><span></span><b>v10</b></div>
-          <div class="scr"><img src="../assets/resource-availability/trip-planner.webp" alt=""></div>
-        </div>
-        <p class="tour-cap" aria-live="polite"></p>
-      </div>
+    <p class="ex-n">Try it · The real prototype</p>
+    <p class="ex-t">One link for developers: the Stages drawer lists all eight phases and opens each flow, with the latest version on top</p>
+    <div class="browser">
+      <div class="bar-top"><i></i><i></i><i></i><span>Resource Availability · Trip Planner</span><b>v10</b></div>
+      <img src="../assets/resource-availability/stages-drawer.webp" alt="The Resource Availability prototype on the Trip Planner screen, with the Stages drawer open on the right. The drawer shows What’s New for version 10, then each phase with its status and flows." loading="lazy">
     </div>
-    <p class="ex-s">Source: the prototype’s Stages drawer, rebuilt here with neutral labels. Greyed flows are not designed yet or not shown.</p>
+    <ul class="callouts">
+      <li><b>What’s New</b> shows the latest version and what changed, so nobody has to ask.</li>
+      <li><b>Each phase has a status</b>: Tech only, Design done, In design, Ready for dev.</li>
+      <li><b>Each flow is a link</b> that opens the same screen for everyone, so feedback points to one place.</li>
+    </ul>
+    <p class="ex-s">Source: the Resource Availability prototype, v10, 4 Nov 2026. Names, companies, places and branding are replaced with made-up ones. The drawer is a team member’s component; the phases, flows and version notes in it are from my work on this feature.</p>
   </figure>
 </div></section>
 
@@ -283,7 +282,7 @@
       <div class="col"><h5><span class="ic dev" aria-hidden="true">→</span>Ready for dev</h5><div class="card"><b>Phase 4</b><span>9 stories · refinement 29 Oct</span></div></div>
       <div class="col"><h5><span class="ic done" aria-hidden="true">●</span>Design done</h5><div class="card"><b>Phases 2, 3, 8</b><span>Frozen in Alt 2</span></div></div>
       <div class="col"><h5><span class="ic warn" aria-hidden="true">!</span>Blocked</h5><div class="card"><b>Phase 5</b><span>Driving hours · business rules not ready</span></div></div>
-      <div class="col"><h5><span class="ic hand" aria-hidden="true">↗</span>Handed over</h5><div class="card"><b>Phases 6–7</b><span>To a teammate, in Alt 3</span></div><div class="card"><b>Phase 1</b><span>Technical only, no UI</span></div></div>
+      <div class="col"><h5><span class="ic hand" aria-hidden="true">↗</span>Handed over</h5><div class="card"><b>Phases 6–7</b><span>To a team member, in Alt 3</span></div><div class="card"><b>Phase 1</b><span>Technical only, no UI</span></div></div>
     </div>
     <p class="ex-s">Source: handover notes, 27 Nov 2026.</p>
   </figure>
@@ -315,15 +314,15 @@
   <div class="deeper four">
     <a href="brd-to-ia.html"><b>From BRD to IA</b><span>How I read a 42-story BRD, my 12 questions, and two menu structures.</span><i>Discover · Define</i></a>
     <a href="research-repository.html"><b>Research skill</b><span>How one interview becomes traceable insights and shared themes.</span><i>/research-analysis</i></a>
-    <a href="prototype-workflow.html"><b>Prototype workflow</b><span>Design system, Figma, versions, branches and the developer handover.</span><i>/prototype · /prototype-commit</i></a>
-    <a href="ux-checks.html"><b>The two UX checks</b><span>Copy on every page, and a heuristic review before publishing.</span><i>/ux-writing · /ux-review</i></a>
+    <a href="prototype-workflow.html"><b>How I built the prototype</b><span>The team’s prototype tools, and what I made with them on this feature.</span><i>Resource Availability</i></a>
+    <a href="ux-checks.html"><b>The UX writing check</b><span>Every word on every page, checked against the team’s rules and glossary.</span><i>/ux-writing</i></a>
   </div>
-  <div class="sidebar"><h4>Who built what</h4><p>Teammates built <span class="skill">/prototype</span>, <span class="skill">/prototype-to-figma</span>, versioning and the git rules. <b>Mine:</b> this prototype (the most commits in the repo), the research skill, and the UX checks inside the prototype workflow.</p></div>
+  <div class="sidebar"><h4>Who built what</h4><p>Team members built the prototype skill, the Figma skill, versioning, the Stages drawer and the git rules. <b>Mine:</b> this prototype (the most commits in the repo), the research skill and the UX writing check.</p></div>
 </div></section>
 </div>
 
 <section><div class="wrap">
-  <a class="next-case" href="research-repository.html"><span>Next →</span><h3>The research skill behind it: turning any interview into traceable data</h3></a>
+  <a class="next-case" href="designops-ai.html"><span>Next case study →</span><h3>Cleaning up our team’s AI skills: 35 skills, no map, one clear skill for each job</h3></a>
 </div></section>
 </main>
 <footer>Nabila Fauziah · <a href="../index.html#contact">Get in touch</a></footer>

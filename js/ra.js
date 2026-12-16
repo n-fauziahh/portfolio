@@ -27,7 +27,7 @@
   ];
 
   var tour = document.getElementById('tour');
-  if (tour) {
+  if (tour && tour.querySelector('.stages')) {
     var list = tour.querySelector('.stages');
     var img = tour.querySelector('.scr img');
     var url = tour.querySelector('.bar-top span');
