@@ -30,34 +30,34 @@
 <section id="summary"><div class="wrap">
   <p class="eyebrow">In 30 seconds</p>
   <ol class="exec">
-    <li><div><b>I built the prototype in working code, on the real design system.</b><p>Developers see the components they will build with, not a picture.</p></div></li>
-    <li><div><b>I wrote down every decision.</b><p>10 versions and 37 numbered decisions, each with a status and a source.</p></div></li>
-    <li><div><b>I added to the shared tools while I used them.</b><p>A record drawer, rows for flows not designed yet, breaking changes in What’s New, and the UX writing check.</p></div></li>
+    <li><div><b>I built the prototype in code, with the real design system.</b><p>Developers see the same components they build with, not a picture.</p></div></li>
+    <li><div><b>I wrote down every decision.</b><p>10 versions and 37 numbered decisions, each saying who agreed it and when.</p></div></li>
+    <li><div><b>I improved the shared tools while I used them.</b><p>Four additions the whole team can use, listed in chapter 4.</p></div></li>
   </ol>
 </div></section>
 
 <section id="split"><div class="wrap">
   <figure class="exhibit">
     <p class="ex-n">Mine and the team’s</p>
-    <p class="ex-t">Team members built the tools; I built the feature with them, and the most commits in the repository came from this work</p>
+    <p class="ex-t">Team members built the tools. I built the feature with them.</p>
     <div class="split">
       <div class="col team"><h5>Built by team members</h5>
         <ul><li>The prototype skill, which builds pages from the design system</li><li>The Figma skill and the developer handover skill</li><li>Versioning and release notes</li><li>The Stages drawer</li><li>The development log and the git rules</li></ul></div>
       <div class="col mine"><h5>Mine</h5>
-        <ul><li>The Resource Availability prototype: every phase, across 3 design directions</li><li>Its release notes: v1–v10 and decisions D1–D37</li><li>Its flows for developers, and usability test scripts for planners</li><li>The team’s first prototype logs</li><li>Four additions to the shared tools (see chapter 4)</li></ul></div>
+        <ul><li>The Resource Availability prototype, in two design directions (Alt 2 and Alt 3)</li><li>Its release notes: v1–v10 and decisions D1–D37</li><li>Its 28 flows for developers, and the usability test script for planners</li><li>The first log kept per prototype (29 Sep). 22 prototypes now have one.</li><li>Four additions to the shared tools (see chapter 4)</li></ul></div>
     </div>
-    <p class="ex-s">Source: the prototype repository’s git history, summarised in my notes of 29 Oct 2026. Across the whole repository, I had the most commits: 618.</p>
+    <p class="ex-s">Source: the prototype repository’s git history, up to 4 Nov 2026. I made 662 of its commits, more than anyone else.</p>
   </figure>
 </div></section>
 
 <div class="story">
 <section id="system"><div class="wrap">
   <p class="chapter-tag"><i>1</i> Design system</p>
-  <h2 class="short">The prototype may not invent a single colour, spacing or icon</h2>
+  <h2 class="short">Every colour, space and icon comes from the design system</h2>
   <div class="tally" style="margin-top:22px">
     <div><b>492</b><span>design tokens the prototype can use</span></div>
     <div><b>252</b><span>icons from the system</span></div>
-    <div><b>DS gap</b><span>label shown when a part is missing; sent to the design system team, not patched locally</span></div>
+    <div><b>DS gap</b><span>a label I show when the system has no part for something</span></div>
   </div>
   <figure class="exhibit">
     <p class="ex-n">In the prototype</p>
@@ -70,64 +70,64 @@
 
 <section id="decisions"><div class="wrap">
   <p class="chapter-tag"><i>2</i> Versions</p>
-  <h2 class="short">Developers never have to ask what changed: every version tells them, and why</h2>
+  <h2 class="short">Each version tells developers what changed, and why</h2>
   <ol class="exec" style="margin-top:22px">
-    <li><div><b>A badge on the prototype.</b><p>When I publish a new version, the Stages tab and the Release Notes button show an unread count, and the drawer opens on What’s New. A developer sees the change the moment they open the link.</p></div></li>
-    <li><div><b>A release notes page, in a format developers know.</b><p>One panel per version, newest first, shaped like GitHub Releases: breaking changes first, then Added, Changed, and Prototype fixes marked “Nothing to build”.</p></div></li>
-    <li><div><b>The reason behind every change.</b><p>Each change points to a numbered decision with its status (agreed, or not yet), who agreed it and when.</p></div></li>
+    <li><div><b>A badge on the prototype.</b><p>When I publish a new version, a red number appears on the Stages tab and the Release Notes button. The panel opens on What’s New.</p></div></li>
+    <li><div><b>A release notes page, in a format developers know.</b><p>One section per version, newest first, like GitHub Releases. Changes are grouped as Added, Changed and Prototype fixes.</p></div></li>
+    <li><div><b>The reason behind the changes.</b><p>Each version ends with its numbered decisions: agreed or not, who agreed it, and when.</p></div></li>
   </ol>
   <figure class="exhibit">
     <p class="ex-n">The release notes page</p>
-    <p class="ex-t">Ten versions, the latest open, with one line on top that tells developers what is ready to build</p>
+    <p class="ex-t">All ten versions, with the latest one open</p>
     <div class="browser"><div class="bar-top"><i></i><i></i><i></i><span>…/resource-availability/release-notes</span><b>v10</b></div>
       <div class="scr"><img src="../assets/resource-availability/release-notes.webp" alt="Release notes page: a list of versions v1 to v10, and the v10 panel open with its Added changes" loading="lazy"></div></div>
-    <p class="ex-s">Source: the real prototype, v10, 4 Nov 2026. A team member built the release notes page and the badge; I wrote all 10 versions and 37 decisions for this feature.</p>
+    <p class="ex-s">Source: the real prototype, v10, 4 Nov 2026. A team member built the release notes page and the badge. I wrote all 10 versions and 37 decisions for this feature.</p>
   </figure>
   <figure class="exhibit">
     <p class="ex-n">Why it changed</p>
-    <p class="ex-t">The bottom of each version lists its decisions, so nobody has to dig through chat to find out why</p>
+    <p class="ex-t">The end of each version lists the decisions behind it</p>
     <img src="../assets/resource-availability/release-why.webp" alt="Decisions 34 to 37, each marked Agreed, with who agreed it and the date" loading="lazy">
     <p class="ex-s">Source: release notes v10. The product owner’s name is replaced with their role.</p>
   </figure>
-  <p class="lead short" style="margin-top:40px">Here is one of those decisions, from the release notes to the screen: the leave warning.</p>
+  <p class="lead short" style="margin-top:40px">Here is how those decisions look on screen, for leave requests.</p>
   <div class="two" style="margin-top:22px;max-width:900px">
     <figure class="exhibit" style="margin:0">
       <p class="ex-n">Before deciding</p>
-      <p class="ex-t">A warning icon marks requests that clash with planned work</p>
+      <p class="ex-t">A warning icon shows which leave requests need a closer look</p>
       <div class="browser"><div class="bar-top"><i></i><i></i><i></i><span>…/phase-4/manager</span><b>v10</b></div>
         <div class="scr"><img src="../assets/resource-availability/leave-panel.webp" alt="Leave request panel; one card has a warning icon" loading="lazy"><span class="hot" style="left:6%;top:40%">1</span></div></div>
       <p class="ex-s">Decision D35. Source: prototype v10.</p>
     </figure>
     <figure class="exhibit" style="margin:0">
       <p class="ex-n">Opening it</p>
-      <p class="ex-t">One message, numbers never names, and it never blocks approval</p>
+      <p class="ex-t">Opening the request explains the problem in one sentence</p>
       <div class="browser"><div class="bar-top"><i></i><i></i><i></i><span>…/phase-4/manager · request</span><b>v10</b></div>
         <div class="scr"><img src="../assets/resource-availability/leave-drawer.webp" alt="Request drawer with a warning that 3 other drivers are already on leave" loading="lazy"><span class="hot" style="left:3%;top:12%">2</span><span class="hot" style="left:82%;top:16%">3</span><span class="hot" style="left:80%;top:96.5%">4</span></div></div>
       <p class="ex-s">Decisions D34, D37, D26. Source: prototype v10, decided with the product owner.</p>
     </figure>
   </div>
   <div class="hot-notes" style="grid-template-columns:repeat(4,1fr)">
-    <p><span><b>Flag first.</b> The card warns before anyone opens it.</span></p>
-    <p><span><b>Counts, not names:</b> “3 other drivers are already on leave.”</span></p>
-    <p><span><b>“Driver’s request”</b> badge: who asked for it.</span></p>
-    <p><span><b>Approve stays open.</b> The planner decides, the tool informs.</span></p>
+    <p><span><b>Icon on the card.</b> The manager sees the warning before opening it (D35).</span></p>
+    <p><span><b>A number, not names:</b> “3 other drivers are already on leave” (D34).</span></p>
+    <p><span><b>“Driver’s request”</b> shows who asked for the leave.</span></p>
+    <p><span><b>Approve still works.</b> The warning informs, the manager decides (D26).</span></p>
   </div>
 </div></section>
 
 <section id="handover"><div class="wrap">
   <p class="chapter-tag"><i>3</i> Handover</p>
-  <h2 class="short">Developers get one link, and one rule: if the prototype and the story disagree, the story wins</h2>
+  <h2 class="short">Developers get one link, and one rule: if the prototype and the written requirement disagree, the requirement wins</h2>
   <div class="two" style="margin-top:22px">
     <figure class="exhibit" style="margin:0">
       <p class="ex-n">What developers open</p>
       <p class="ex-t">Four views of the same build</p>
       <div class="steps" style="--n:2">
         <div><h5>Flows</h5><p>28 flows: role, steps, decisions, open questions.</p></div>
-        <div><h5>Specs</h5><p>Rules and edge cases, like the leave warning.</p></div>
+        <div><h5>Specs</h5><p>Rules for special cases, like the leave warning.</p></div>
         <div><h5>Stages drawer</h5><p>What is designed, and what isn’t yet.</p></div>
         <div><h5>Release notes</h5><p>What changed, and why.</p></div>
       </div>
-      <p class="ex-s">The rule was agreed at refinement with developers on 29 Oct 2026. See the <a href="resource-availability.html#tour">Stages drawer in the real prototype</a>.</p>
+      <p class="ex-s">The rule was agreed with developers on 29 Oct 2026. See the <a href="resource-availability.html#tour">panel in the real prototype</a>.</p>
     </figure>
     <figure class="exhibit" style="margin:0">
       <p class="ex-n">How I organised it</p>
@@ -138,25 +138,25 @@
 ├─ <em>release/</em>             <s># what’s new for users</s>
 ├─ <em>test-cases/</em>          <s># usability scripts</s>
 ├─ release-notes.json  <s># v1–v10, D1–D37</s>
-├─ FLOWS.md · HANDOVER.md
+├─ FLOWS.md            <s># 28 flows</s>
 └─ internal/alt2 · alt3 <s># design directions</s></pre>
-      <p class="ex-s">Source: prototype repository, Nov 2026. I followed the team’s git rules, written by a team member.</p>
+      <p class="ex-s">Source: prototype repository, 4 Nov 2026. I followed the team’s git rules, written by a team member.</p>
     </figure>
   </div>
 </div></section>
 
 <section id="added"><div class="wrap">
   <p class="chapter-tag"><i>4</i> What I added</p>
-  <h2 class="short">While building, I fixed what got in my way, for the whole team</h2>
+  <h2 class="short">While building, I added four things to the shared tools</h2>
   <figure class="exhibit">
     <p class="ex-n">My additions to the shared tools</p>
-    <p class="ex-t">Four changes, each one now used by every prototype</p>
+    <p class="ex-t">Each one is in the shared code, so every prototype can use it</p>
     <div class="fit adds">
       <div class="fit-h"><span>Date</span><span>What I added</span><span>Why</span></div>
       <div><span>23 Sep</span><span>A shared record drawer, so any prototype can open a trip or a driver the same way</span><span>Same pattern everywhere</span></div>
-      <div><span>27 Oct</span><span>Rows for flows not designed yet in the Stages drawer, and a caption per phase with its owner</span><span>Show what isn’t final</span></div>
+      <div><span>27 Oct</span><span>Rows in the Stages panel for flows not designed yet, and a short note per phase</span><span>Show what isn’t final</span></div>
       <div><span>3 Nov</span><span>What’s New can list the latest breaking changes</span><span>Developers see risk first</span></div>
-      <div><span>4 Nov</span><span>The <a href="ux-checks.html">UX writing check</a> runs inside the prototype skill, and the commit step checks its rules are up to date</span><span>Copy checked on every page</span></div>
+      <div><span>4 Nov</span><span>The design team’s <a href="ux-checks.html">UX writing rules</a>, added to the prototype skill</span><span>Copy checked on every page</span></div>
     </div>
     <p class="ex-s">Source: the prototype repository’s git history, 23 Sep – 4 Nov 2026.</p>
   </figure>

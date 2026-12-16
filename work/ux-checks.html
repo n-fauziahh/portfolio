@@ -22,7 +22,7 @@
 <main>
 <header class="case-hero wrap">
   <a class="back" href="resource-availability.html">← Resource Availability</a>
-  <h1>The UX writing check: every word in a prototype is checked against the team’s rules before anyone else reads it</h1>
+  <h1>The UX writing check: the team’s writing rules, checked on every prototype page</h1>
   <p class="sub">I built <span class="skill">/ux-writing</span> and connected it to our team’s prototype workflow, so copy is checked on every page while the prototype is built. This page explains what it checks, when it runs, and what it leaves to the designer.</p>
   <nav class="toc" aria-label="On this page"><a href="#summary">Summary</a><a href="#pattern">How it is set up</a><a href="#writing">How it checks</a><a href="#result">The result</a></nav>
 </header>
@@ -30,23 +30,23 @@
 <section id="summary"><div class="wrap">
   <p class="eyebrow">In 30 seconds</p>
   <ol class="exec">
-    <li><div><b>It checks every word against 39 rules and a 358-term glossary.</b><p>It runs on every page while the prototype is built.</p></div></li>
-    <li><div><b>It suggests; it never changes the design on its own.</b><p>A hard-rule failure is fixed before the version is saved. Everything else is for the designer to judge.</p></div></li>
-    <li><div><b>The rules live in one place.</b><p>A sync guard stops a commit if the copy of the rules in the prototype is out of date.</p></div></li>
+    <li><div><b>It checks the words on a page against 39 writing rules and the 358-term company glossary.</b><p>Since 4 Nov 2026 it runs inside the prototype skill, on every page it builds.</p></div></li>
+    <li><div><b>It suggests, and waits for a yes.</b><p>It shows the new wording and never rewrites someone’s prototype on its own.</p></div></li>
+    <li><div><b>I tested it on all 29 team prototypes first.</b><p>That showed six kinds of false alarms, which I fixed in the checker before it went live.</p></div></li>
   </ol>
 </div></section>
 
 <section id="pattern"><div class="wrap">
   <figure class="exhibit">
     <p class="ex-n">How it is set up</p>
-    <p class="ex-t">One source of rules, copied into the prototype, and guarded at every commit</p>
+    <p class="ex-t">The rules are written once, copied into the prototype tools, and checked at every commit</p>
     <div class="steps" style="--n:4">
-      <div><h5>Source of truth</h5><p>Rules live in the team’s knowledge vault.</p><span class="out">edited in one place</span></div>
+      <div><h5>One source</h5><p>The rules live in the team’s knowledge base.</p><span class="out">edited in one place</span></div>
       <div><h5>Generated copy</h5><p>A script copies the rules into the prototype repo.</p><span class="out">same rules everywhere</span></div>
-      <div><h5>Run</h5><p>While the prototype is built, on every page.</p><span class="out">findings, not edits</span></div>
-      <div><h5>Sync guard</h5><p>A commit is refused while the copy is behind the source.</p><span class="out">no stale rules</span></div>
+      <div><h5>Run</h5><p>On every page the prototype skill builds.</p><span class="out">findings, not edits</span></div>
+      <div><h5>Up-to-date check</h5><p>A commit stops if the copied rules are older than the source.</p><span class="out">no stale rules</span></div>
     </div>
-    <p class="ex-s">Source: the <span class="skill">/ux-writing</span> skill files; connected to the prototype workflow on 4 Nov 2026.</p>
+    <p class="ex-s">Source: the <span class="skill">/ux-writing</span> skill files, and my commit of 4 Nov 2026 that added it to the prototype skill.</p>
   </figure>
   <div class="sidebar"><h4>Built on later by a team member</h4><p>A team member later used the same setup for a usability review that is offered when a prototype is published. That review is their work, so it isn’t described here.</p></div>
 </div></section>
@@ -54,41 +54,42 @@
 <div class="story">
 <section id="writing"><div class="wrap">
   <p class="chapter-tag"><i>1</i> How it checks</p>
-  <h2 class="short">Copy is checked by scripts first, then by judgement, and never invented</h2>
+  <h2 class="short">Scripts check the words first, then a person decides</h2>
   <div class="two" style="margin-top:22px">
     <figure class="exhibit" style="margin:0">
       <p class="ex-n">Two modes</p>
       <p class="ex-t">Write new copy, or review copy that exists</p>
       <table class="htable">
         <tr><th>Mode</th><th>What it needs</th><th>What it does</th></tr>
-        <tr><td>Create</td><td>Where the text lives, who reads it, what happened, what to do next, tone</td><td>Writes copy that follows the rules. If a behaviour isn’t defined, it asks instead of guessing.</td></tr>
-        <tr><td>Review</td><td>A page or a component</td><td>Runs 3 scripts, then applies the rules in a fixed order.</td></tr>
+        <tr><td>Create</td><td>Where the text lives, who reads it, what happened, what to do next, tone</td><td>Writes copy that follows the rules. If it is unclear what the product does, it asks instead of guessing.</td></tr>
+        <tr><td>Review</td><td>A page or a component</td><td>Runs 3 scripts, then goes through the rules in a fixed order.</td></tr>
       </table>
-      <p class="ex-s">Tone options: neutral-operational, reassuring, blocking.</p>
+      <p class="ex-s">Tone options: neutral (default), reassuring, or blocking.</p>
     </figure>
     <figure class="exhibit" style="margin:0">
       <p class="ex-n">Three outcomes</p>
-      <p class="ex-t">Every finding is a fail to fix, or a check for the designer to judge</p>
+      <p class="ex-t">Each finding is a clear mistake, or a question for the designer</p>
       <div class="sev">
-        <div class="c"><b>Fail</b><span>Breaks a hard rule. Fixed before the version is saved.</span></div>
-        <div class="m"><b>Check</b><span>Might be wrong. The designer decides.</span></div>
-        <div class="n"><b>Dismissed</b><span>Judged fine and logged, so it isn’t raised again.</span></div>
+        <div class="c"><b>Fail</b><span>Clearly breaks a rule.</span></div>
+        <div class="m"><b>Check</b><span>Might be fine. The designer decides.</span></div>
+        <div class="n"><b>Dismissed</b><span>Judged fine and saved in a list, so it isn’t raised again.</span></div>
       </div>
-      <p class="ex-s">Hard rules come first. Example: every claim must trace to a source.</p>
+      <p class="ex-s">Example of a rule: if the copy says what the product does, that must match the specs or glossary.</p>
     </figure>
   </div>
 </div></section>
 
 <section id="result"><div class="wrap">
   <p class="chapter-tag"><i>2</i> The result</p>
-  <h2 class="short">Short, glossary-consistent labels a planner reads at a glance</h2>
+  <h2 class="short">One idea, one word, on every screen</h2>
   <figure class="exhibit">
     <p class="ex-n">In the prototype</p>
-    <p class="ex-t">The Add event form after the check: one word per idea, the same word on every screen</p>
+    <p class="ex-t">The Add event form in Resource Availability, v10</p>
     <div class="browser" style="max-width:900px"><div class="bar-top"><i></i><i></i><i></i><span>…/phase-3/add-event</span><b>v10</b></div>
       <div class="scr"><img src="../assets/resource-availability/add-event.webp" alt="Add event form with short, consistent labels" loading="lazy"></div></div>
     <p class="ex-s">Source: prototype v10. Names and places are replaced with made-up ones.</p>
   </figure>
+  <p class="short" style="margin-top:24px">The same day, I renamed “time off” to “Leave Request” across the whole feature, so planners see one name for one thing. Source: my commits of 4 Nov 2026.</p>
 </div></section>
 </div>
 

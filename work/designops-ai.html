@@ -21,8 +21,8 @@
 <main>
 <header class="case-hero wrap">
   <a class="back" href="../index.html#work">← All case studies</a>
-  <h1>Our design team had 35 AI skills and no map. We cleaned them up together, so each job has one skill.</h1>
-  <p class="sub">How a team member and I audited the team’s Claude Code skills, let every designer vote on them, and then merged and removed them without breaking anything.</p>
+  <h1>Our design team had 35 AI skills and no map. We cleaned them up together, from 35 to 23.</h1>
+  <p class="sub">How a team member and I audited the team’s Claude Code skills, let every designer vote on them, and then merged and removed them.</p>
   <dl class="facts">
     <div><dt>My role</dt><dd>Product Designer · co-led with a team member</dd></div>
     <div><dt>Company</dt><dd>CtrlChain · B2B transport software</dd></div>
@@ -35,23 +35,23 @@
 <section id="summary"><div class="wrap">
   <p class="eyebrow">The big picture in 30 seconds</p>
   <ol class="exec">
-    <li><div><b>Problem: the skills grew faster than anyone could track them.</b><p>35 skills in the shared library, several doing the same job, and generic plugin skills that Claude could pick instead of ours.</p></div></li>
-    <li><div><b>Solution: audit first, then let the team decide.</b><p>We listed every skill, mapped it to the Double Diamond, and ran a workshop where every designer voted keep, merge or delete.</p></div></li>
-    <li><div><b>Result: one clear skill for each design job.</b><p>35 skills became 23, the first 8 were removed three days after the vote, and the copy check now runs inside the prototype skill.</p></div></li>
+    <li><div><b>Problem: nobody knew which skill to use for which job.</b><p>35 skills in the shared library, some doing the same job, and 5 generic plugin skills that Claude could pick instead of ours.</p></div></li>
+    <li><div><b>Solution: list everything first, then let the team decide.</b><p>We listed every skill, then ran a workshop where every designer voted keep, merge or delete.</p></div></li>
+    <li><div><b>Result: 35 skills became 23.</b><p>The first 8 were removed three days after the vote, and my copy check now runs inside the prototype skill.</p></div></li>
   </ol>
 </div></section>
 
 <section id="fit"><div class="wrap">
   <p class="eyebrow">What I do</p>
-  <h2 class="short">I treat the team’s own tools as a product: find out how people use them, fix what gets in their way, and check the fix works</h2>
+  <h2 class="short">I treat the team’s own tools like a product: I find out how people use them, and fix what gets in their way</h2>
   <figure class="exhibit">
     <div class="fit">
       <div class="fit-h"><span>What I do</span><span>How it showed up here</span><span>Evidence</span></div>
       <div><span>Look before I change anything</span><span>An audit of every skill against the team’s own index</span><a href="#problem">The audit</a></div>
       <div><span>Let the people who use it decide</span><span>A workshop where every designer voted on every skill</span><a href="#workshop">Team vote</a></div>
-      <div><span>Treat confusion as data</span><span>14 skills got a “?” stamp, which led to a naming rule</span><a href="#workshop">Team vote</a></div>
-      <div><span>Change shared tools without breaking them</span><span>Each merge updated every note that pointed to the old skill</span><a href="#cleanup">Cleanup</a></div>
-      <div><span>Check a claim before I build on it</span><span>Tested whether skills can sit in folders before reorganising them</span><a href="#cleanup">Cleanup</a></div>
+      <div><span>Treat confusion as data</span><span>14 skills got a “?” stamp, which showed the names were part of the problem</span><a href="#workshop">Team vote</a></div>
+      <div><span>Change shared tools without breaking them</span><span>Each merge was sized by how many notes link to the old skill</span><a href="#cleanup">Cleanup</a></div>
+      <div><span>Check a claim before I build on it</span><span>Checked whether Claude Code finds skills inside folders, before anyone reorganised them</span><a href="#cleanup">Cleanup</a></div>
       <div><span>Put quality checks where the work happens</span><span>My copy check moved into the prototype skill</span><a href="ux-checks.html">UX checks</a></div>
     </div>
     <p class="ex-s">Source: the team’s skills audit (30 Sep 2026), workshop notes (9 Oct 2026) and the prototype skill’s git history.</p>
@@ -61,7 +61,7 @@
 <section id="journey"><div class="wrap">
   <figure class="exhibit">
     <p class="ex-n">The journey</p>
-    <p class="ex-t">Five weeks from “what do we have?” to a smaller library that the whole team agreed on</p>
+    <p class="ex-t">Five weeks from “what do we have?” to a smaller library the team agreed on</p>
     <div class="dd-phases">
       <div class="dd-phase" style="--ph:#6f8fe0">
         <h4>Discover · 30 Sep</h4><p class="q">What skills do we actually have?</p>
@@ -69,11 +69,11 @@
       </div>
       <div class="dd-phase" style="--ph:#4a6fd6">
         <h4>Define · 1 Oct</h4><p class="q">Where does each skill fit in our process?</p>
-        <ul><li>Mapped every skill onto the Double Diamond</li><li>Marked three steps with no skill at all</li><li>Drew where each skill lives and what depends on it</li></ul>
+        <ul><li>Drew the team’s delivery flow, with the skill for each stage</li><li>Marked three steps with no skill at all</li></ul>
       </div>
       <div class="dd-phase" style="--ph:#3e93cf">
         <h4>Develop · 9 Oct</h4><p class="q">What should we keep?</p>
-        <ul><li>Workshop with all designers</li><li>Each skill stamped keep, merge, delete or “?”</li><li>Every next step sized S, M or L</li></ul>
+        <ul><li>Workshop with all designers, mapping every skill onto the Double Diamond</li><li>Each skill stamped keep, merge, delete or “?”</li><li>Every next step sized S, M or L</li></ul>
       </div>
       <div class="dd-phase" style="--ph:#2b7fb8">
         <h4>Deliver · 12 Oct – 4 Nov</h4><p class="q">How do we change it without breaking it?</p>
@@ -89,10 +89,10 @@
 <section id="problem"><div class="wrap">
   <p class="chapter-tag"><i>1</i> The problem</p>
   <h2 class="short">Everyone built skills, but nobody had the full list</h2>
-  <p class="short">Every designer on the team wrote their own Claude Code skills: for research, copy, prototyping and handover. That made us fast. But after a few months nobody could say which skill to use for which job.</p>
+  <p class="short">Designers on the team wrote their own Claude Code skills for research, copy, prototyping and handover. After a few months, nobody could say which skill to use for which job.</p>
   <figure class="exhibit" style="margin-top:24px">
     <p class="ex-n">The audit</p>
-    <p class="ex-t">The audit found skills that were missing, broken or doubled</p>
+    <p class="ex-t">The list showed skills that were missing, broken or doubled</p>
     <div class="metrics">
       <div class="metric"><b>35</b><span>skills in the shared library</span></div>
       <div class="metric"><b>6</b><span>skills in the prototype repo, none of them in the index</span></div>
@@ -103,7 +103,7 @@
   </figure>
   <figure class="exhibit">
     <p class="ex-n">Twin skills</p>
-    <p class="ex-t">Five of our skills had a generic twin, so Claude could pick the one without our logistics context</p>
+    <p class="ex-t">Five of our skills had a generic twin, and Claude could pick the generic one, which knows nothing about logistics</p>
     <div class="fit twins">
       <div class="fit-h"><span>Our skill</span><span>Generic plugin skill doing the same job</span></div>
       <div><span class="skill">/ux-critique</span><span><span class="skill">design:design-critique</span></span></div>
@@ -116,7 +116,7 @@
   </figure>
   <figure class="exhibit">
     <p class="ex-n">The map</p>
-    <p class="ex-t">Mapped onto the Double Diamond, the skills crowded together in some steps and were missing in others</p>
+    <p class="ex-t">Some steps had many skills, and three had none</p>
     <img src="../assets/ai-skills/03.webp" alt="Each skill placed on a Double Diamond phase, showing crowded areas and gaps" loading="lazy">
     <p class="ex-s">Source: team FigJam board, 1 Oct 2026. Gaps found: checking a design against the Business Requirement Document, planning test sessions, and a persona test based on our interview data.</p>
   </figure>
@@ -124,7 +124,7 @@
 
 <section id="workshop"><div class="wrap">
   <p class="chapter-tag"><i>2</i> The team vote</p>
-  <h2 class="short">We let the team vote, and the question marks became the main finding</h2>
+  <h2 class="short">We let the team vote, and the question marks told us the most</h2>
   <div class="decision">
     <p class="label">Decision</p>
     <p>Cleaning up was our job, but we didn’t want to decide alone. Everyone uses these skills every day, and a cleanup only lasts if the people who use it agree.</p>
@@ -143,39 +143,38 @@
     <p class="ex-s">Source: workshop notes, 9 Oct 2026. Agenda: a 15-minute warm-up, 25 minutes mapping, 15 minutes grouping, then decisions.</p>
   </figure>
   <div class="finding"><p>14 skills had at least one designer who couldn’t say what they did. So the problem was partly the names, not only the number of skills.</p></div>
-  <p class="short">Why so many deletes: many skills were built before the prototype skill existed. Their work now happens inside the prototype, on the real design system.</p>
+  <p class="short">Why so many deletes: many skills were written before the prototype skill existed. Their work now happens inside the prototype.</p>
 </div></section>
 
 <section id="cleanup"><div class="wrap">
   <p class="chapter-tag"><i>3</i> The cleanup</p>
-  <h2 class="short">One job, one skill, and no broken links</h2>
+  <h2 class="short">Two skills for one job became one skill</h2>
   <figure class="exhibit">
     <p class="ex-n">Before and after</p>
-    <p class="ex-t">Every merge kept what the old skills did, and every note that linked to them was updated in the same change</p>
+    <p class="ex-t">Each merge kept what both old skills did</p>
     <div class="fit merges">
       <div class="fit-h"><span>Before</span><span>After</span><span>Size</span></div>
-      <div><span>Two interview skills</span><span>One <span class="skill">/research-analysis</span> skill that names and labels every session, without breaking the research data pipeline it feeds</span><span>L</span></div>
-      <div><span>Two copy skills</span><span>One <span class="skill">/ux-writing</span> skill that writes and reviews copy. The most linked skill: 16 notes pointed to it</span><span>L</span></div>
+      <div><span>Two interview skills</span><span>One <span class="skill">/research-analysis</span> skill for any research session, merged on 20 Oct</span><span>L</span></div>
+      <div><span>Two copy skills</span><span>One <span class="skill">/ux-writing</span> skill that writes and reviews copy, merged on 20 Oct. 16 notes linked to it</span><span>L</span></div>
       <div><span>Two review skills</span><span>One <span class="skill">/ux-review</span> skill, merged by a team member on 19 Nov</span><span>M</span></div>
       <div><span>Two persona skills</span><span>One persona skill with two modes: react to one screen, or walk a whole flow</span><span>S</span></div>
       <div><span>One metrics skill</span><span>Planned as two: set success metrics at the start, then measure after release. Not built yet</span><span>M + L</span></div>
     </div>
     <p class="ex-s">Source: workshop next steps and skills audit. Sizes: S is an hour or two, M is half a day to a day, L is two days or more.</p>
   </figure>
-  <div class="sidebar"><h4>Checked, not assumed</h4><p>The team wanted to sort skills into category folders. Before building it, we checked: Claude Code only finds skills one folder deep, so folders would have hidden every skill inside them. The grouping went into a name prefix instead. Checked 21 Oct 2026.</p></div>
+  <div class="sidebar"><h4>Checked, not assumed</h4><p>The team wanted to sort skills into folders. We checked first: Claude Code only finds skills one folder deep, so folders would hide them. The grouping goes into the skill name instead. Checked 21 Oct 2026.</p></div>
 </div></section>
 
 <section id="result"><div class="wrap">
   <p class="chapter-tag"><i>4</i> The result</p>
-  <h2 class="short">A smaller library, and checks that run without anyone remembering them</h2>
+  <h2 class="short">A smaller library, and a copy check that runs on its own</h2>
   <div class="metrics">
     <div class="metric"><b>35 → 23</b><span>skills in the shared library</span></div>
     <div class="metric"><b>3 days</b><span>from the vote to the first 8 skills removed</span></div>
-    <div class="metric"><b>14</b><span>unclear skills found, which led to a naming rule</span></div>
+    <div class="metric"><b>14</b><span>skills that at least one designer couldn’t explain</span></div>
   </div>
   <p class="ex-s">How we got to 23: 35 skills, minus 8 deleted, minus 4 pairs merged into one each (35 − 8 − 4 = 23). Source: the skills folder of the shared library, 24 Nov 2026. The new after-release metrics skill is not built yet, so it is not counted.</p>
-  <p class="short" style="margin-top:24px">The copy check now runs inside the prototype skill, so designers get it on every prototype without calling a separate skill.</p>
-  <blockquote>“Focusing is about saying no.”<cite>Steve Jobs, Apple Worldwide Developers Conference, 1997</cite></blockquote>
+  <p class="short" style="margin-top:24px">The copy rules now run inside the prototype skill, so designers get them on every prototype without calling a separate skill.</p>
 </div></section>
 
 <section id="deeper"><div class="wrap">
@@ -186,9 +185,8 @@
     <a href="ux-checks.html"><b>The UX writing check</b><span>The merged copy skill, now inside the prototype workflow.</span><i>/ux-writing</i></a>
     <a href="prototype-workflow.html"><b>How I built the prototype</b><span>How I used the team’s prototype tools on a real feature.</span><i>Resource Availability</i></a>
   </div>
-  <div class="sidebar"><h4>Who did what</h4><p>A team member and I ran the audit and the workshop together. <b>Mine:</b> the research and copy skills, both merges, and building the UX writing check into the prototype skill.</p></div>
-  <p class="todo check">Confirm the split of work with your teammate.</p>
-</div></section>
+  <div class="sidebar"><h4>Who did what</h4><p>A team member and I ran the audit and the workshop together. <b>Mine:</b> the research and copy skills (both written by me in September, and each the result of a merge on 20 Oct), and adding the copy rules to the prototype skill on 4 Nov.</p></div>
+  </div></section>
 </div>
 
 <section><div class="wrap">

@@ -590,3 +590,4 @@ section{padding:clamp(56px,8vw,104px) 0}
 #summary+#fit{padding-top:clamp(32px,4vw,48px)}
 @media (max-width:560px){.exhibit{padding:18px}.exhibit .ex-s,figcaption{font-size:13.5px}}
 #summary{padding-bottom:clamp(24px,3vw,40px)}
+.arrows div:has(>p:only-child){grid-template-columns:1fr}

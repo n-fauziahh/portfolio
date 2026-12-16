@@ -63,15 +63,15 @@
   /* ---------- Version explorer: changes per version, from the release notes ---------- */
   var V = [
     { v: 1, d: '1 Oct', a: 8, c: 0, f: 1, b: 0, dec: [1], s: 'Two design directions built side by side: Alt 2 and Alt 3.' },
-    { v: 2, d: '9 Oct', a: 0, c: 7, f: 0, b: 0, dec: [2], s: 'Alt 3 refined: availability set in one place, and “inactive” treated like any unavailability.' },
+    { v: 2, d: '9 Oct', a: 0, c: 7, f: 0, b: 0, dec: [2], s: 'Alt 3 refined: availability set in one place, and “inactive” treated like any other absence.' },
     { v: 3, d: '16 Oct', a: 6, c: 4, f: 1, b: 3, dec: [3, 4, 5, 6, 7], s: 'Alt 2 frozen as the foundation developers build from. Alt 3 copied fresh to explore Phase 4.' },
     { v: 4, d: '23 Oct', a: 5, c: 6, f: 1, b: 1, dec: [8, 9, 10, 11, 12, 13, 14], s: 'Product owner and steering feedback: flexible tags, working hours, and the leave request panel.' },
     { v: 5, d: '27 Oct', a: 4, c: 5, f: 0, b: 0, dec: [15, 16], s: 'The product’s full navigation, and a release page that explains the change to users.' },
     { v: 6, d: '27 Oct', a: 0, c: 6, f: 0, b: 0, dec: [17, 18], s: 'One prototype link for every phase. Each flow shows only what its phase delivers.' },
-    { v: 7, d: '27 Oct', a: 5, c: 1, f: 0, b: 0, dec: [19, 20, 21], s: 'Early designs for driving hours and recommendations, before handing them to a teammate.' },
+    { v: 7, d: '27 Oct', a: 5, c: 1, f: 0, b: 0, dec: [19, 20, 21], s: 'My first designs for driving hours and recommendations, later improved by a team member.' },
     { v: 8, d: '28 Oct', a: 2, c: 0, f: 1, b: 0, dec: [22], s: 'Pending leave shows on the timeline as a dashed block that never blocks assignment.' },
-    { v: 9, d: '29 Oct', a: 5, c: 8, f: 2, b: 2, dec: [23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33], s: 'Refinement with developers: requests open in a drawer, one word for absence (“Unavailable”), a warning before approving.' },
-    { v: 10, d: '4 Nov', a: 3, c: 2, f: 2, b: 0, dec: [34, 35, 36, 37], s: 'One warning message about planned trips and colleagues on leave: numbers, never names.' }
+    { v: 9, d: '29 Oct', a: 5, c: 8, f: 2, b: 2, dec: [23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33], s: 'Changes from the session with developers: requests open in a side panel, every absence is called “Unavailable”, and a warning shows before approving.' },
+    { v: 10, d: '4 Nov', a: 3, c: 2, f: 2, b: 0, dec: [34, 35, 36, 37], s: 'Before approving leave, the manager sees one warning: the driver’s planned trips, and how many colleagues are already on leave.' }
   ];
   var OPEN = [5, 6, 10, 16]; /* the four decisions still “Not agreed yet” at v10 */
   var SER = [['b', 'Breaking', '#f2a600'], ['a', 'Added', '#257de0'], ['c', 'Changed', '#f47230'], ['f', 'Fixed', '#00b894']];

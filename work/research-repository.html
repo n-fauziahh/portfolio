@@ -35,19 +35,19 @@
 </header>
 
 <section id="summary"><div class="wrap">
-  <p class="eyebrow">Executive summary</p>
+  <p class="eyebrow">In 30 seconds</p>
   <ol class="exec">
     <li><div><b>Research couldn’t be compared, so it couldn’t add up.</b><p>Every session was captured and cleaned differently. A finding stayed inside the study it came from.</p></div></li>
     <li><div><b>One skill, three inputs, one format.</b><p>Miro or PDF exports, Obsidian notes and audio all end up as the same structured, versioned data.</p></div></li>
-    <li><div><b>The skill flags; a person decides.</b><p>Five kinds of uncertainty are flagged, never guessed. A session is final only when every flag is resolved.</p></div></li>
+    <li><div><b>The skill flags, a person decides.</b><p>Five kinds of uncertainty are flagged, never guessed. A session is final only when every flag is resolved.</p></div></li>
     <li><div><b>Themes are a sorting aid, used honestly.</b><p>381 insights from 22 sessions fall into 10 themes. The clusters are weakly separated, so I present them as a starting point, not as proof.</p></div></li>
   </ol>
 </div></section>
 
 <section id="pipeline"><div class="wrap">
   <figure class="exhibit">
-    <p class="ex-n">Exhibit 1</p>
-    <p class="ex-t">From raw session to shared theme in eight steps, and a researcher only has to step in twice</p>
+    <p class="ex-n">The pipeline</p>
+    <p class="ex-t">From raw session to shared theme in eight steps</p>
     <div class="steps" style="--n:4">
       <div><h5>Bring a session</h5><p>Miro/PDF export, Obsidian note, or audio file.</p><span class="out">You: start the run</span></div>
       <div><h5>Transcribe</h5><p>Audio goes through Whisper, with speaker separation.</p></div>
@@ -96,7 +96,7 @@
   </ul>
   <p>When the skill is unsure, it doesn’t guess. It raises one of five flags:</p>
   <figure class="exhibit">
-    <p class="ex-n">Exhibit 2</p>
+    <p class="ex-n">The five flags</p>
     <p class="ex-t">Each flag names a different kind of doubt, so the reviewer knows what to look for</p>
     <div class="table-scroll"><table class="ledger">
       <thead><tr><th>Flag</th><th>What it means</th></tr></thead>
@@ -130,8 +130,8 @@
   <h2>Planning and fleet problems dominate what carriers tell us, and availability is a clear theme of its own</h2>
   <p class="lead">Clean insights are embedded with a sentence-transformer model (all-MiniLM-L6-v2) and grouped by meaning, not by the exact words people used.</p>
   <figure class="exhibit">
-    <p class="ex-n">Exhibit 3</p>
-    <p class="ex-t">In our main product research, one in five insights is about manual planning; driver availability accounts for one in nine</p>
+    <p class="ex-n">Themes</p>
+    <p class="ex-t">In the transport management research, the biggest theme is manual planning: one in five insights</p>
     <div class="bars" role="list" aria-label="Insights per theme">
       <div class="bar" tabindex="0"><span class="lab">Manual Planning &amp; Trip Building</span><span class="trk"><span class="fill" style="width:100.0%"></span></span><span class="val">54</span><span class="tip">54 insights · 19% of 278</span></div>
       <div class="bar" tabindex="0"><span class="lab">Fleet, Trailer &amp; Vehicle Management</span><span class="trk"><span class="fill" style="width:90.7%"></span></span><span class="val">49</span><span class="tip">49 insights · 18% of 278</span></div>
@@ -158,9 +158,9 @@
 
 <section id="use"><div class="read">
   <p class="chapter-tag"><i>Chapter 6</i> In use</p>
-  <h2>The skill earned its place when it fed a real feature, from first interview to usability test</h2>
-  <p>On <a href="resource-availability.html">Resource Availability</a>, I used it twice. First on a discovery interview with two planners in Poland: 24 insights, sorted into <b>Driver Communication &amp; Availability</b>. Then on the usability test of the prototype, where its flags and segment IDs became the evidence column in the findings table.</p>
-  <p>Because each finding carried a segment ID, a decision in the prototype could cite the exact moment a planner said it. That’s the chain the skill was built for: <b>quote → insight → theme → decision</b>.</p>
+  <h2>I used it on a real feature, from the first interview to the usability test</h2>
+  <p>On <a href="resource-availability.html">Resource Availability</a>, I used it twice. First on a discovery interview with two planners in Poland: 24 insights, sorted into <b>Driver Communication &amp; Availability</b>. Then on the usability session of the prototype with a planner in France: 37 insights.</p>
+  <p>Each insight keeps its ID, so a design note can point back to the exact quote. That is the chain the skill was built for: <b>quote → insight → theme → decision</b>.</p>
   <p class="todo">Add one more use, if you have it: did the themes feed personas or a roadmap discussion?</p>
 </div></section>
 
@@ -181,7 +181,6 @@
   <h2>Synthesis is only as good as the data under it</h2>
   <p>The clever part isn’t the model. It’s the boring rules underneath, and being willing to stop and ask when something is unclear. The clusters are only useful because the insights going in are trustworthy.</p>
   <p><b>What I’d improve next:</b> a stronger theme model, or human-named themes, so the groups separate more clearly than a 0.05 score.</p>
-  <blockquote>“Without data, you’re just another person with an opinion.”<cite>W. Edwards Deming, statistician</cite></blockquote>
 </div></section>
 </div>
 
