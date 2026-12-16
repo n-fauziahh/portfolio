@@ -47,14 +47,14 @@
     <p class="ex-t">What this case shows, against what a UX Engineer is asked to do</p>
     <div class="fit">
       <div class="fit-h"><span>The role asks for</span><span>What I did here</span><span>Evidence</span></div>
-      <div><span>Semi-defined problem → tested prototype in code</span><span>A 42-story brief with no acceptance criteria became a working HTML prototype</span><a href="#solution">Exhibit 5</a></div>
+      <div><span>Semi-defined problem → tested prototype in code</span><span>A 42-story brief with no acceptance criteria became a working HTML prototype</span><a href="#solution">Exhibit 6</a></div>
       <div><span>Discovery: interviews, workflow, synthesis</span><span>Planner interviews, processed into traceable insights</span><a href="research-repository.html">Research skill →</a></div>
       <div><span>Design systems and tokens</span><span>Prototype uses only the system’s real tokens and components</span><a href="prototype-workflow.html">Prototype workflow →</a></div>
       <div><span>Testable specs: rules, edge cases, criteria</span><span>28 flows and specs for developers; scripted test cases with success criteria</span><a href="prototype-workflow.html#handover">Handover →</a></div>
       <div><span>Quality and accessibility checks</span><span>Copy checked on every page; 10-heuristic review at publish; status never shown by colour alone</span><a href="ux-checks.html">UX checks →</a></div>
       <div><span>Work with engineers in GitHub</span><span>Branch, checks, publish; “where prototype and story disagree, the story wins”</span><a href="prototype-workflow.html#branches">Branches →</a></div>
-      <div><span>Make assumptions visible</span><span>Every decision has a status (agreed / not yet) and a source</span><a href="#delivery">Exhibit 7</a></div>
-      <div><span>Complex, regulated B2B domain</span><span>Driver availability, leave and a legal limit on what a planner may see</span><a href="#tested">Exhibit 9</a></div>
+      <div><span>Make assumptions visible</span><span>Every decision has a status (agreed / not yet) and a source</span><a href="#delivery">Exhibit 8</a></div>
+      <div><span>Complex, regulated B2B domain</span><span>Driver availability, leave and a legal limit on what a planner may see</span><a href="#tested">Exhibit 10</a></div>
     </div>
     <p class="ex-s">Source: UX Engineer job description, matched to this project’s artefacts.</p>
   </figure>
@@ -89,7 +89,7 @@
     </svg></div>
     <div class="dd-phases">
       <div class="dd-phase" style="--ph:#6f8fe0">
-        <h4><a href="#problem">Discover</a></h4><p class="q">What does the business ask, and what do planners do today?</p>
+        <h4><a href="brief-to-ia.html">Discover</a></h4><p class="q">What does the business ask, and what do planners do today?</p>
         <ul><li>Read the brief: 42 stories, 45 highlights, 12 questions</li><li>Interview with 2 transport planners in Poland</li><li><a href="research-repository.html"><span class="skill">/research-analysis</span></a><br>turns the recording into clean, flagged insights</li></ul>
       </div>
       <div class="dd-phase" style="--ph:#4a6fd6">
@@ -114,28 +114,105 @@
 
 <section id="problem"><div class="wrap">
   <p class="chapter-tag"><i>1</i> The problem</p>
-  <h2 class="short">The brief listed what to build, but the planners explained what was going wrong</h2>
-  <div class="two" style="margin-top:24px">
-    <figure class="exhibit" style="margin:0">
-      <p class="ex-n">Exhibit 3 · The brief</p>
-      <p class="ex-t">42 user stories, and not one acceptance criterion</p>
-      <div class="tally"><div><b>42</b><span>user stories</span></div><div><b>45</b><span>gaps I marked</span></div><div><b>12</b><span>questions I raised</span></div></div>
-      <p class="ex-s">Source: business requirements document, with my highlights and comments.</p>
-    </figure>
-    <figure class="exhibit" style="margin:0">
+  <h2 class="short">The brief listed 42 things to build, but almost half had no answer yet</h2>
+  <figure class="exhibit" style="margin-top:24px">
+    <p class="ex-n">Exhibit 3 · The brief</p>
+    <p class="ex-t">I marked 19 of the 42 stories as “no design answer yet” and asked 12 questions before drawing anything</p>
+    <div class="brief-grid">
+      <div class="doc" aria-label="How one story looks in the brief">
+        <p class="dh">Business requirements · Planner stories</p>
+        <h6>P11 · Be notified when an assigned resource becomes unavailable</h6>
+        <p><mark>As a planner … so that … otherwise …</mark></p>
+        <div class="bubble"><b>My comment</b>“Via email? Or notification in the system?”</div>
+        <p class="miss">✗ No acceptance criteria · ✗ No solution design section, although the title promised one</p>
+      </div>
+      <div><div class="smap">
+<div class="sg"><h5>Planner <small>12</small></h5><div class="sts">
+<span class="st gap" title="P1: See if a driver is really usable · no design yet"><b>P1</b></span>
+<span class="st" title="P2: See availability in the Trip Planner"><b>P2</b></span>
+<span class="st" title="P3: See the reason and duration"><b>P3</b></span>
+<span class="st" title="P4: Handle part-day and irregular absence"><b>P4</b></span>
+<span class="st gap" title="P5: See remaining driving time · no design yet"><b>P5</b></span>
+<span class="st gap cm" title="P6: Warn when a driver lacks capacity · no design yet · I asked a question"><b>P6</b></span>
+<span class="st gap cm" title="P7: Get ranked driver suggestions · no design yet · I asked a question"><b>P7</b></span>
+<span class="st" title="P8: Get ranked asset suggestions"><b>P8</b></span>
+<span class="st gap" title="P9: Understand why it was suggested · no design yet"><b>P9</b></span>
+<span class="st cm" title="P10: Filter by planning limits · I asked a question"><b>P10</b></span>
+<span class="st gap cm" title="P11: Get told when a resource drops out · no design yet · I asked a question"><b>P11</b></span>
+<span class="st gap cm" title="P12: Look up past availability · no design yet · I asked a question"><b>P12</b></span>
+</div></div>
+<div class="sg"><h5>Transport manager <small>4</small></h5><div class="sts">
+<span class="st gap" title="TM1: Set contract driving capacity · no design yet"><b>TM1</b></span>
+<span class="st gap" title="TM2: Keep driver planning details · no design yet"><b>TM2</b></span>
+<span class="st gap cm" title="TM3: Approve or reject driver requests · no design yet · I asked a question"><b>TM3</b></span>
+<span class="st gap cm" title="TM4: Watch recurring limits · no design yet · I asked a question"><b>TM4</b></span>
+</div></div>
+<div class="sg"><h5>Driver <small>5</small></h5><div class="sts">
+<span class="st" title="D1: Request time off in the app"><b>D1</b></span>
+<span class="st" title="D2: Request part-day time off"><b>D2</b></span>
+<span class="st" title="D3: Report a delay"><b>D3</b></span>
+<span class="st" title="D4: Confirm the plan"><b>D4</b></span>
+<span class="st" title="D5: See own remaining driving time"><b>D5</b></span>
+</div></div>
+<div class="sg"><h5>Asset <small>4</small></h5><div class="sts">
+<span class="st gap" title="A1: Mark a truck unavailable · no design yet"><b>A1</b></span>
+<span class="st gap" title="A2: Spot unsuitable assets · no design yet"><b>A2</b></span>
+<span class="st" title="A3: Track maintenance time"><b>A3</b></span>
+<span class="st gap cm" title="A4: Look up past asset availability · no design yet · I asked a question"><b>A4</b></span>
+</div></div>
+<div class="sg"><h5>Operator <small>4</small></h5><div class="sts">
+<span class="st gap" title="OP1: Set own availability · no design yet"><b>OP1</b></span>
+<span class="st gap cm" title="OP2: Availability affects assignment · no design yet · I asked a question"><b>OP2</b></span>
+<span class="st" title="OP3: Get actions only when available"><b>OP3</b></span>
+<span class="st gap cm" title="OP4: See why an assignment changed · no design yet · I asked a question"><b>OP4</b></span>
+</div></div>
+<div class="sg"><h5>Operator manager <small>4</small></h5><div class="sts">
+<span class="st cm" title="OPDM1: Manage team availability · I asked a question"><b>OPDM1</b></span>
+<span class="st" title="OPDM2: Reassign work in exceptions"><b>OPDM2</b></span>
+<span class="st gap cm" title="OPDM3: Approve changes to assigned work · no design yet · I asked a question"><b>OPDM3</b></span>
+<span class="st gap" title="OPDM4: Review reassignment history · no design yet"><b>OPDM4</b></span>
+</div></div>
+<div class="sg"><h5>System <small>9</small></h5><div class="sts">
+<span class="st sys" title="S1: Automation, no screen"><b>S1</b></span>
+<span class="st sys" title="S2: Automation, no screen"><b>S2</b></span>
+<span class="st sys" title="S3: Automation, no screen"><b>S3</b></span>
+<span class="st sys" title="S4: Automation, no screen"><b>S4</b></span>
+<span class="st sys" title="S5: Automation, no screen"><b>S5</b></span>
+<span class="st sys" title="S6: Automation, no screen"><b>S6</b></span>
+<span class="st sys" title="S7: Automation, no screen"><b>S7</b></span>
+<span class="st sys" title="S8: Automation, no screen"><b>S8</b></span>
+<span class="st sys" title="S9: Automation, no screen"><b>S9</b></span>
+</div></div>
+</div>
+<div class="legend smap-key"><span><i class="k gap"></i>Highlighted: no design answer yet (19)</span><span><i class="k cm"></i>My comment or question (12)</span><span><i class="k"></i>Clear enough to design</span></div></div>
+    </div>
+    <p class="ex-s">Source: the business requirements document (42 stories in 7 groups, one sentence each), with my 45 highlights and 12 comments. Story text is shortened here; the comment is word for word. Hover a story to read it.</p>
+  </figure>
+    <figure class="exhibit" style="max-width:640px">
       <p class="ex-n">Exhibit 4 · The planners</p>
       <p class="ex-t">Availability lived on paper, and it broke as the fleet grew</p>
       <p class="quote-card">“Our availability file is on paper. We sometimes forget one or two drivers.”<small>Transport planner, carrier with 50+ drivers</small></p>
       <p class="ex-s">Source: discovery interview, May 2026.</p>
     </figure>
-  </div>
+    <figure class="exhibit">
+      <p class="ex-n">Exhibit 5 · Where it lives</p>
+      <p class="ex-t">Before any screen, I drew two places the feature could live in the menu</p>
+      <div class="ia">
+        <figure><a href="../assets/resource-availability/ia-alt1.webp" target="_blank" rel="noopener" title="Open full size"><img src="../assets/resource-availability/ia-alt1.webp" alt="Information architecture alternative 1: availability set inside the Trip Planner and the fleet lists" loading="lazy"></a><span class="tag">Alternative 1</span><p>Keep fleet admin where it is; add availability events inside the Trip Planner.</p></figure>
+        <figure><a href="../assets/resource-availability/ia-alt2.webp" target="_blank" rel="noopener" title="Open full size"><img src="../assets/resource-availability/ia-alt2.webp" alt="Information architecture alternative 2: a new Resource Availability menu next to the Trip Planner" loading="lazy"></a><span class="tag">Alternative 2</span><p>A new Resource Availability menu next to the Trip Planner.</p></figure>
+      </div>
+      <p class="ex-s">Source: my initial research report and Figma, May 2026. <a href="brief-to-ia.html#ia">Compare them →</a></p>
+    </figure>
+  
+  <p class="todo check">Which IA did the team choose, and why? The v10 screens keep Resource Management in the Enterprise menu and show availability in the Trip Planner, which is closest to Alternative 1.</p>
+  <p class="short" style="color:var(--ink-2)">How I read the brief, every question I asked, and how stories became screens: <a href="brief-to-ia.html">from brief to IA →</a></p>
 </div></section>
 
 <section id="solution"><div class="wrap">
   <p class="chapter-tag"><i>2</i> The solution</p>
   <h2 class="short">Planners now see who can’t take a trip, and why, right where they assign it</h2>
   <figure class="exhibit">
-    <p class="ex-n">Exhibit 5</p>
+    <p class="ex-n">Exhibit 6</p>
     <p class="ex-t">Each unavailable resource shows a hatched block with its reason</p>
     <div class="browser">
       <div class="bar-top"><i></i><i></i><i></i><span>resource-availability/prototype/?tab=phase-3&amp;sub=trip-planner</span><b>v10</b></div>
@@ -151,7 +228,7 @@
     <p class="ex-s">Source: the Resource Availability prototype, v10. Names, companies, places and branding are replaced with made-up ones.</p>
   </figure>
   <figure class="exhibit" id="tour">
-    <p class="ex-n">Exhibit 6 · Try it</p>
+    <p class="ex-n">Exhibit 7 · Try it</p>
     <p class="ex-t">One link holds all eight phases: click a flow to open its screen</p>
     <div class="tour">
       <div class="stages" aria-label="Phases and flows"></div>
@@ -171,7 +248,7 @@
   <p class="chapter-tag"><i>3</i> The delivery</p>
   <h2 class="short">Every version shipped with its decisions, so developers never had to guess why</h2>
   <figure class="exhibit">
-    <p class="ex-n">Exhibit 7 · Try it</p>
+    <p class="ex-n">Exhibit 8 · Try it</p>
     <p class="ex-t">The biggest version came right after refinement with developers: 17 changes in v9</p>
     <div class="legend"><span><i style="background:#f2a600"></i>Breaking</span><span><i style="background:#257de0"></i>Added</span><span><i style="background:#f47230"></i>Changed</span><span><i style="background:#00b894"></i>Fixed</span></div>
     <div class="vchart" id="vchart"><div class="vtip"></div></div>
@@ -183,7 +260,7 @@
     <p class="ex-s">Source: prototype release notes v1–v10. 33 of 37 decisions agreed, 4 still open at handover.</p>
   </figure>
   <figure class="exhibit">
-    <p class="ex-n">Exhibit 8</p>
+    <p class="ex-n">Exhibit 9</p>
     <p class="ex-t">At handover, every phase had a clear status, and only one waited on the business</p>
     <div class="board">
       <div class="col"><h5><span class="ic ok" aria-hidden="true">✓</span>Tested with users</h5><div class="card"><b>Phases 2–3</b><span>Vehicles &amp; drivers, unavailability · Aug 2026</span></div></div>
@@ -201,7 +278,7 @@
   <p class="chapter-tag"><i>4</i> Tested and improved</p>
   <h2 class="short">A planner tested it, and the findings went straight back into the design</h2>
   <figure class="exhibit">
-    <p class="ex-n">Exhibit 9</p>
+    <p class="ex-n">Exhibit 10</p>
     <p class="ex-t">Three findings changed the design; one ran into a legal limit</p>
     <div class="arrows">
       <div><p><b>Planner asked</b>Group vehicles by depot</p><i>→</i><p><b>Changed</b>A base depot field, and tags</p></div>
@@ -217,7 +294,8 @@
 <section id="deeper"><div class="wrap">
   <span class="kicker">Go deeper</span>
   <h2 class="short">The skills behind this project, one page each</h2>
-  <div class="deeper">
+  <div class="deeper four">
+    <a href="brief-to-ia.html"><b>From brief to IA</b><span>How I read a 42-story brief, my 12 questions, and two menu structures.</span><i>Discover · Define</i></a>
     <a href="research-repository.html"><b>Research skill</b><span>How one interview becomes traceable insights and shared themes.</span><i>/research-analysis</i></a>
     <a href="prototype-workflow.html"><b>Prototype workflow</b><span>Design system, Figma, versions, branches and the developer handover.</span><i>/prototype · /prototype-commit</i></a>
     <a href="ux-checks.html"><b>The two UX checks</b><span>Copy on every page, and a heuristic review before publishing.</span><i>/ux-writing · /ux-review</i></a>

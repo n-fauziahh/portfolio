@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From brief to IA | Nabila Fauziah</title>
+<meta name="description" content="How I read a 42-story business brief, the 12 questions I raised, and the two information architectures I drew before designing screens.">
+<link rel="icon" href="../assets/brand/logo-nf.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<div class="progress"></div>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="../index.html" aria-label="Home"><img src="../assets/brand/logo-nf.png" alt=""></a>
+  <ul><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#about">About</a></li><li><a class="pill" href="../index.html#contact">Contact</a></li></ul>
+  <button class="notes-toggle" type="button">Notes on</button>
+</div></header>
+
+<main>
+<header class="case-hero wrap">
+  <a class="back" href="resource-availability.html">← Resource Availability</a>
+  <h1>From brief to IA: what I did with a 42-story brief before drawing a single screen</h1>
+  <p class="sub">A detail page for the Discover and Define stages. Read the <a href="resource-availability.html">case study</a> first for the big picture.</p>
+</header>
+
+<section id="summary"><div class="wrap">
+  <p class="eyebrow">In 30 seconds</p>
+  <ol class="exec">
+    <li><div><b>The brief said what to build, not how to know it works.</b><p>42 one-sentence stories, no acceptance criteria, and no solution design section.</p></div></li>
+    <li><div><b>I marked every gap and asked about it in the document.</b><p>19 stories highlighted, 12 questions, mostly about where a feature lives and who does it.</p></div></li>
+    <li><div><b>Then I drew two menu structures and listed what we had to learn to choose.</b><p>11 questions that research had to answer before we could choose.</p></div></li>
+  </ol>
+</div></section>
+
+<div class="story">
+<section id="brief"><div class="wrap">
+  <p class="chapter-tag"><i>1</i> The brief</p>
+  <h2 class="short">The brief was complete as a list, but not as a specification</h2>
+  <figure class="exhibit" style="margin-top:22px">
+    <p class="ex-n">Exhibit 1</p>
+    <p class="ex-t">What the document held, what it lacked, and what I flagged</p>
+    <div class="two">
+      <div class="doc">
+        <p class="dh">Business requirements &amp; solution design · Resource Availability</p>
+        <h6>1. Identification</h6><p>Module, activity, requestor (product owner).</p>
+        <h6>2. User stories</h6><p>42 stories in 7 groups. Each is one sentence: <mark>As a … so that … otherwise …</mark></p>
+        <h6>3. Problem and business value</h6><p>Two paragraphs, and a table comparing how two countries plan (10 activities).</p>
+        <p class="miss">✗ No acceptance criteria &nbsp;·&nbsp; ✗ No solution design, although the title promises one</p>
+      </div>
+      <div class="tally" style="grid-template-columns:1fr 1fr">
+        <div><b>45</b><span>yellow highlights, across 19 stories with no design answer yet</span></div>
+        <div><b>12</b><span>comments, all questions to the product owner</span></div>
+        <div style="grid-column:1/-1"><b>2</b><span>defects in the document itself: one story’s text repeats another, and one heading is missing from the navigation</span></div>
+      </div>
+    </div>
+    <p class="ex-s">Source: the business requirements document, with my annotations.</p>
+  </figure>
+
+  <figure class="exhibit">
+    <p class="ex-n">Exhibit 2</p>
+    <p class="ex-t">Every transport manager story, and most planner stories, had no design answer yet</p>
+    <div class="smap big">
+<div class="sg"><h5>Planner <small>12</small></h5><div class="sts">
+<span class="st gap" title="P1: See if a driver is really usable · no design yet"><b>P1</b><span>See if a driver is really usable</span></span>
+<span class="st" title="P2: See availability in the Trip Planner"><b>P2</b><span>See availability in the Trip Planner</span></span>
+<span class="st" title="P3: See the reason and duration"><b>P3</b><span>See the reason and duration</span></span>
+<span class="st" title="P4: Handle part-day and irregular absence"><b>P4</b><span>Handle part-day and irregular absence</span></span>
+<span class="st gap" title="P5: See remaining driving time · no design yet"><b>P5</b><span>See remaining driving time</span></span>
+<span class="st gap cm" title="P6: Warn when a driver lacks capacity · no design yet · I asked a question"><b>P6</b><span>Warn when a driver lacks capacity</span></span>
+<span class="st gap cm" title="P7: Get ranked driver suggestions · no design yet · I asked a question"><b>P7</b><span>Get ranked driver suggestions</span></span>
+<span class="st" title="P8: Get ranked asset suggestions"><b>P8</b><span>Get ranked asset suggestions</span></span>
+<span class="st gap" title="P9: Understand why it was suggested · no design yet"><b>P9</b><span>Understand why it was suggested</span></span>
+<span class="st cm" title="P10: Filter by planning limits · I asked a question"><b>P10</b><span>Filter by planning limits</span></span>
+<span class="st gap cm" title="P11: Get told when a resource drops out · no design yet · I asked a question"><b>P11</b><span>Get told when a resource drops out</span></span>
+<span class="st gap cm" title="P12: Look up past availability · no design yet · I asked a question"><b>P12</b><span>Look up past availability</span></span>
+</div></div>
+<div class="sg"><h5>Transport manager <small>4</small></h5><div class="sts">
+<span class="st gap" title="TM1: Set contract driving capacity · no design yet"><b>TM1</b><span>Set contract driving capacity</span></span>
+<span class="st gap" title="TM2: Keep driver planning details · no design yet"><b>TM2</b><span>Keep driver planning details</span></span>
+<span class="st gap cm" title="TM3: Approve or reject driver requests · no design yet · I asked a question"><b>TM3</b><span>Approve or reject driver requests</span></span>
+<span class="st gap cm" title="TM4: Watch recurring limits · no design yet · I asked a question"><b>TM4</b><span>Watch recurring limits</span></span>
+</div></div>
+<div class="sg"><h5>Driver <small>5</small></h5><div class="sts">
+<span class="st" title="D1: Request time off in the app"><b>D1</b><span>Request time off in the app</span></span>
+<span class="st" title="D2: Request part-day time off"><b>D2</b><span>Request part-day time off</span></span>
+<span class="st" title="D3: Report a delay"><b>D3</b><span>Report a delay</span></span>
+<span class="st" title="D4: Confirm the plan"><b>D4</b><span>Confirm the plan</span></span>
+<span class="st" title="D5: See own remaining driving time"><b>D5</b><span>See own remaining driving time</span></span>
+</div></div>
+<div class="sg"><h5>Asset <small>4</small></h5><div class="sts">
+<span class="st gap" title="A1: Mark a truck unavailable · no design yet"><b>A1</b><span>Mark a truck unavailable</span></span>
+<span class="st gap" title="A2: Spot unsuitable assets · no design yet"><b>A2</b><span>Spot unsuitable assets</span></span>
+<span class="st" title="A3: Track maintenance time"><b>A3</b><span>Track maintenance time</span></span>
+<span class="st gap cm" title="A4: Look up past asset availability · no design yet · I asked a question"><b>A4</b><span>Look up past asset availability</span></span>
+</div></div>
+<div class="sg"><h5>Operator <small>4</small></h5><div class="sts">
+<span class="st gap" title="OP1: Set own availability · no design yet"><b>OP1</b><span>Set own availability</span></span>
+<span class="st gap cm" title="OP2: Availability affects assignment · no design yet · I asked a question"><b>OP2</b><span>Availability affects assignment</span></span>
+<span class="st" title="OP3: Get actions only when available"><b>OP3</b><span>Get actions only when available</span></span>
+<span class="st gap cm" title="OP4: See why an assignment changed · no design yet · I asked a question"><b>OP4</b><span>See why an assignment changed</span></span>
+</div></div>
+<div class="sg"><h5>Operator manager <small>4</small></h5><div class="sts">
+<span class="st cm" title="OPDM1: Manage team availability · I asked a question"><b>OPDM1</b><span>Manage team availability</span></span>
+<span class="st" title="OPDM2: Reassign work in exceptions"><b>OPDM2</b><span>Reassign work in exceptions</span></span>
+<span class="st gap cm" title="OPDM3: Approve changes to assigned work · no design yet · I asked a question"><b>OPDM3</b><span>Approve changes to assigned work</span></span>
+<span class="st gap" title="OPDM4: Review reassignment history · no design yet"><b>OPDM4</b><span>Review reassignment history</span></span>
+</div></div>
+<div class="sg"><h5>System <small>9</small></h5><div class="sts">
+<span class="st sys" title="S1: Automation, no screen"><b>S1</b></span>
+<span class="st sys" title="S2: Automation, no screen"><b>S2</b></span>
+<span class="st sys" title="S3: Automation, no screen"><b>S3</b></span>
+<span class="st sys" title="S4: Automation, no screen"><b>S4</b></span>
+<span class="st sys" title="S5: Automation, no screen"><b>S5</b></span>
+<span class="st sys" title="S6: Automation, no screen"><b>S6</b></span>
+<span class="st sys" title="S7: Automation, no screen"><b>S7</b></span>
+<span class="st sys" title="S8: Automation, no screen"><b>S8</b></span>
+<span class="st sys" title="S9: Automation, no screen"><b>S9</b></span>
+</div></div>
+</div>
+<div class="legend smap-key"><span><i class="k gap"></i>Highlighted: no design answer yet (19)</span><span><i class="k cm"></i>My comment or question (12)</span><span><i class="k"></i>Clear enough to design</span></div>
+    <p class="ex-s">Source: the business requirements document. Story titles are shortened.</p>
+  </figure>
+</div></section>
+
+<section id="questions"><div class="wrap">
+  <p class="chapter-tag"><i>2</i> My questions</p>
+  <h2 class="short">Most of my 12 questions were about where a feature lives and who owns it</h2>
+  <figure class="exhibit" style="margin-top:22px">
+    <p class="ex-n">Exhibit 3</p>
+    <p class="ex-t">Every question, word for word, grouped by what it asks</p>
+    <div class="cmts">
+      <div class="theme"><h5>Where does it go on screen? <small>4</small></h5>
+        <q>“Currently we assign driver through trip drawer → dropdown list. Need to ideate.”<small>P7 · ranked driver suggestions</small></q><q>“Again, right now we assign driver through trip drawer → dropdown. We need to find a way how to sort it.”<small>P10 · filter by planning limits</small></q><q>“From the notification? And where user can input the reason? In mass assigned operator?”<small>OP4 · why an assignment changed</small></q><q>“Where?”<small>OPDM3 · approve changes to assigned work</small></q></div>
+      <div class="theme"><h5>Who does it? <small>3</small></h5>
+        <q>“Then who changes the availability status? TM do not add unavailability events?”<small>TM3 · approve or reject requests</small></q><q>“Who will work on this?”<small>TM4 · watch recurring limits</small></q><q>“In enterprise there is no operator.”<small>OPDM1 · manage team availability</small></q></div>
+      <div class="theme"><h5>What does it mean? <small>2</small></h5>
+        <q>“Does this means displaying warning for driver that doesn’t have contract anymore?”<small>P6 · driver lacks capacity</small></q><q>“Via email? Or notification in the system?”<small>P11 · resource drops out</small></q></div>
+      <div class="theme"><h5>Does it clash with what exists? <small>3</small></h5>
+        <q>“Operators right now is assigned on trip level → mass assign operator. And they can also assign operator per planning unit in the trip planner. Does this function collide? Need to check.”<small>OP2 · availability affects assignment</small></q><q>“Adding filter for unavailability events?”<small>P12 · past availability</small></q><q>“Again, should we add filter?”<small>A4 · past asset availability</small></q></div>
+    </div>
+    <p class="ex-s">Source: my comments in the business requirements document. Grouping is mine.</p>
+  </figure>
+</div></section>
+
+<section id="ia"><div class="wrap">
+  <p class="chapter-tag"><i>3</i> Information architecture</p>
+  <h2 class="short">The real question was who sets availability, so I drew one structure for each answer</h2>
+  <figure class="exhibit" style="margin-top:22px">
+    <p class="ex-n">Exhibit 4</p>
+    <p class="ex-t">Two ways to fit availability into the menu</p>
+    <div class="ia">
+      <figure><a href="../assets/resource-availability/ia-alt1.webp" target="_blank" rel="noopener" title="Open full size"><img src="../assets/resource-availability/ia-alt1.webp" alt="Alternative 1: Enterprise menu keeps driver and fleet lists; the Trip Planner gains add, remove and set availability, and custom events" loading="lazy"></a>
+        <span class="tag">Alternative 1</span><h5>Availability inside the Trip Planner</h5>
+        <p>Fleet admin (active or inactive) stays in the Enterprise menu. The Trip Planner gains availability events: maintenance for trucks, leave for drivers. Fits a company where one person manages resources and plans trips.</p></figure>
+      <figure><a href="../assets/resource-availability/ia-alt2.webp" target="_blank" rel="noopener" title="Open full size"><img src="../assets/resource-availability/ia-alt2.webp" alt="Alternative 2: Carrier TMS menu gains a Resource Availability item with set resources and unavailability events" loading="lazy"></a>
+        <span class="tag">Alternative 2</span><h5>A new Resource Availability menu</h5>
+        <p>The Enterprise menu stays the same. A new menu next to the Trip Planner holds resources and their events. Less switching, but the permissions need care where planner and resource manager are two people.</p></figure>
+    </div>
+    <p class="ex-s">Source: my initial research report and its Figma diagrams, May 2026. Dashed boxes are open questions. Click a diagram to open it full size.</p>
+  </figure>
+  <p class="todo check">Which IA did the team choose, and why? The v10 screens keep Resource Management in the Enterprise menu and show availability in the Trip Planner, which is closest to Alternative 1.</p>
+
+  <div class="two">
+    <figure class="exhibit" style="margin:0">
+      <p class="ex-n">Exhibit 5</p>
+      <p class="ex-t">11 questions to answer before choosing</p>
+      <table class="htable">
+        <tr><th>Topic</th><th>What we had to learn</th></tr>
+        <tr><td>Who</td><td>Who sets availability in each customer organisation? Is there a common pattern in logistics?</td></tr>
+        <tr class="key"><td>Words</td><td>Is “inactive” (a permanent admin status) the same as “unavailable for planning” (a temporary event)? I argued they are not, so the design keeps them apart.</td></tr>
+        <tr><td>Roles</td><td>What are the full job descriptions of the resource manager and the planner?</td></tr>
+        <tr><td>Hand-offs</td><td>Do they work one after the other or at the same time? Who solves a conflict with a planned trip?</td></tr>
+        <tr><td>Reasons</td><td>Why does a truck, trailer or driver become unavailable, and why does it come back?</td></tr>
+      </table>
+      <p class="ex-s">Source: my initial research report, May 2026.</p>
+    </figure>
+    <div>
+      <div class="sidebar" style="margin-top:0"><h4>A competitor benchmark shaped the questions</h4><p>In Loadsmart’s Carrier TMS, drivers, trucks and orders share one scheduler, and trucks are never deleted, only made inactive. That made me separate “inactive” from “unavailable for planning” before designing.</p></div>
+      <div class="sidebar" style="border-left-color:var(--blue)"><h4>What I changed afterwards</h4><p>I drafted a one-page brief template with six items (problem, goal, users, business value, known limits, a contact), so the next brief starts with what this one lacked. It is still a proposal to the business team.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="screens"><div class="wrap">
+  <p class="chapter-tag"><i>4</i> From story to screen</p>
+  <h2 class="short">Each screen in the prototype answers named stories from the brief</h2>
+  <figure class="exhibit" style="margin-top:22px">
+    <p class="ex-n">Exhibit 6</p>
+    <p class="ex-t">Four examples: the story codes on top, the screen that answers them below</p>
+    <div class="s2s">
+      <figure><img src="../assets/resource-availability/trip-planner.webp" alt="Trip Planner with hatched unavailable blocks" loading="lazy"><figcaption><span class="codes"><span class="st"><b>P2</b></span><span class="st"><b>P3</b></span><span class="st gap"><b>A1</b></span></span><b>Trip Planner</b>Unavailable trucks show a hatched block with the reason and duration.</figcaption></figure>
+      <figure><img src="../assets/resource-availability/leave-requests.webp" alt="Leave requests list" loading="lazy"><figcaption><span class="codes"><span class="st"><b>D1</b></span><span class="st gap cm"><b>TM3</b></span></span><b>Leave requests</b>Drivers ask in the app; the manager approves or rejects.</figcaption></figure>
+      <figure><img src="../assets/resource-availability/add-event.webp" alt="Add event form with date, time and repeat" loading="lazy"><figcaption><span class="codes"><span class="st"><b>P4</b></span></span><b>Add event</b>Part-day and repeating absence, with a start and end time.</figcaption></figure>
+      <figure><img src="../assets/resource-availability/team-availability.webp" alt="Team availability for office staff" loading="lazy"><figcaption><span class="codes"><span class="st cm"><b>OPDM1</b></span></span><b>Team availability</b>Managers see who in the office team is away.</figcaption></figure>
+    </div>
+    <p class="ex-s">Source: prototype v10 and the business requirements document. Names and places are replaced with fictional ones.</p>
+  </figure>
+  <p class="todo check">Confirm these four story-to-screen links.</p>
+</div></section>
+</div>
+
+<section><div class="wrap">
+  <a class="next-case" href="research-repository.html"><span>Next →</span><h3>The research skill: how the planner interviews became traceable insights</h3></a>
+</div></section>
+</main>
+<footer>Nabila Fauziah · <a href="../index.html#contact">Get in touch</a></footer>
+<script src="../js/site.js"></script>
+</body>
+</html>
