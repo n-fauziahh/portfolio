@@ -240,27 +240,21 @@
   </figure>
   <figure class="exhibit" id="how-built">
     <p class="ex-n">How I build it</p>
-    <p class="ex-t">I call a skill, it writes a file, and the file is what developers see</p>
-    <div class="pflow">
-      <div class="hd">I call</div><div class="ar h"></div><div class="hd">It writes (my files)</div><div class="ar h"></div><div class="hd">Developers see</div>
-
-      <div class="c c1"><b>/prototype</b>“Build the leave request screen”</div><div class="ar">→</div>
-      <div class="c c2"><code>index.html</code><small>Only design-system parts and agreed labels. The copy is checked before anyone sees it.</small></div><div class="ar">→</div>
-      <div class="c c3"><b>The screen</b>It looks and works like the product</div>
-
-      <div class="c c1"><b>/prototype</b>“Add phase 4 and its flows”</div><div class="ar">→</div>
-      <div class="c c2"><code>phases.js</code><small>The phase list: each phase, its status, and its flows</small></div><div class="ar">→</div>
-      <div class="c c3"><b>The Stages panel</b>One section per phase. A flow that is built is a link. One that is not is greyed, with the reason.</div>
-
-      <div class="c c1"><b>/prototype</b>Step 5: write the flows</div><div class="ar">→</div>
-      <div class="c c2"><code>FLOWS.md</code><small>Each journey in words: who does it, in what order, and what they get. A script checks it covers every click in the code.</small></div><div class="ar">→</div>
-      <div class="c c3"><b>The flows page</b>Linked from the Stages panel. /prototype-to-figma also reads it to lay out the Figma frames.</div>
-
-      <div class="c c1"><b>/prototype-commit</b>Claude asks: “Add these changes to a new version?” It only asks when the design changed.</div><div class="ar">→</div>
-      <div class="c c2"><code>release-notes.json</code><small>On Yes: the new version, drafted from the changes, with its decisions. I approve it first.</small></div><div class="ar">→</div>
-      <div class="c c3"><b>What’s New and a red badge</b>The browser remembers the last version each person opened, so anything newer shows as unread.</div>
+    <p class="ex-t">What happens when I type /prototype</p>
+    <p class="pask"><b>/prototype</b> add the leave warning to phase 4</p>
+    <div class="pwrap">
+      <div class="phead"><span></span><span>Claude does</span><span>Why</span><span>It leaves behind</span></div>
+      <ol class="psteps">
+        <li><div class="do"><b>Asks where the design comes from</b>A Figma frame, my description, the live app, an existing prototype, or the product’s code.</div><div class="pwhy"><i>Why</i>So it builds what I mean, not a guess.</div><div class="out">nothing yet</div></li>
+        <li><div class="do"><b>Opens a new branch</b>Before it touches a file.</div><div class="pwhy"><i>Why</i>The main branch is the live prototype developers use. Work in progress stays off it.</div><div class="out">a branch named after the prototype</div></li>
+        <li><div class="do"><b>Looks everything up in the design system</b>Each colour, size, icon and component by its real name. Table and filter labels from the team’s naming list.</div><div class="pwhy"><i>Why</i>The prototype uses the product’s own CSS, so developers can copy what they see. Nothing is made up.</div><div class="out">492 tokens, 252 icons, 143 agreed labels</div></li>
+        <li><div class="do"><b>Builds the screen, and adds it to the Stages panel</b>New pages start from shared cards, fields and the record drawer.</div><div class="pwhy"><i>Why</i>Every phase and flow gets its own link, so reviewers open the same screen.</div><div class="out"><code>index.html</code> <code>phases.js</code></div></li>
+        <li><div class="do"><b>Checks its own work</b>Scripts check every class and icon, every label, and the copy against our UX writing rules. Then it clicks every button.</div><div class="pwhy"><i>Why</i>A mistake here looks fine on screen, so nobody would notice it.</div><div class="out">a list of fixes, before I see the page</div></li>
+        <li><div class="do"><b>Writes the flows</b>Each journey in words: who does it, in what order, and what they get.</div><div class="pwhy"><i>Why</i>Code shows what each button does. It can’t show the journey. A script checks every click is covered.</div><div class="out"><code>FLOWS.md</code></div></li>
+        <li class="ship"><div class="do"><b>Then I type /prototype-commit</b>Claude asks: “Add these changes to a new version?” On Yes, it drafts the version from the changes. I approve it, and it publishes.</div><div class="pwhy"><i>Why</i>Developers see a red badge on What’s New, and read what changed and why.</div><div class="out"><code>release-notes.json</code><br>one link on GitHub Pages</div></li>
+      </ol>
     </div>
-    <p class="ex-s">Source: the prototype skills and the Resource Availability files in the team repo, up to 4 Nov 2026. I wrote the four files in the middle for this feature. A team member also made 2 of the 11 commits to the screen. Team members wrote the skills, the Stages panel and the badge. <a href="prototype-workflow.html#map">See the full skill →</a></p>
+    <p class="ex-s">Source: the /prototype and /prototype-commit skills, and the Resource Availability files in the team repo, up to 4 Nov 2026. Team members wrote both skills. Mine: the copy check in step 5 and the shared starters in step 4. The four files in the last column are mine for this feature. <a href="prototype-workflow.html#map">See the full skill →</a></p>
   </figure>
 </div></section>
 

@@ -625,3 +625,16 @@ section{padding:clamp(56px,8vw,104px) 0}
 .pflow .ar{display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:18px}
 .pflow .ar.h{visibility:hidden}
 @media (max-width:760px){.pflow{grid-template-columns:1fr}.pflow .hd{display:none}.pflow .ar{transform:rotate(90deg);height:18px}.pflow .ar.h{display:none}.pflow .c1{margin-top:14px}}
+/* what happens when I type /prototype */
+.pask{display:inline-block;font:500 15px/1.4 ui-monospace,Menlo,monospace;background:#17181c;color:#f5f6f8;border-radius:10px;padding:10px 14px;margin:0 0 16px}
+.pask b{color:#f59e0b;font-weight:600}
+.psteps{list-style:none;margin:0;padding:0;counter-reset:ps}
+.psteps>li{counter-increment:ps;display:grid;grid-template-columns:34px 1.25fr 1fr 190px;gap:14px;align-items:start;padding:12px 0;border-top:1px solid var(--line)}
+.psteps>li::before{content:counter(ps);width:28px;height:28px;border-radius:50%;background:#fff4ec;border:1px solid #e9c9a8;font:600 13px/26px var(--text);text-align:center}
+.psteps>li.ship::before{content:"↗";background:#fdf0f7;border-color:#efc3dc}
+.psteps .do{font-size:15px;line-height:1.45}.psteps .do b{display:block;font-size:15.5px;margin-bottom:2px}
+.psteps .pwhy{font-size:14px;line-height:1.45;color:var(--ink-2)}.psteps .pwhy i{font-style:normal;font-weight:600;color:var(--muted);font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;display:block;margin-bottom:2px}
+.psteps .out{font-size:13.5px;line-height:1.4;color:var(--muted)}.psteps .out code{display:inline-block;font:600 13px/1.3 ui-monospace,Menlo,monospace;color:#16326b;background:#eef4ff;border:1px solid #c9dafc;border-radius:6px;padding:2px 6px;margin:0 0 3px}
+.pwrap .phead{display:grid;grid-template-columns:34px 1.25fr 1fr 190px;gap:14px;font:600 11.5px/1.3 var(--text);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:0 0 6px}
+@media (max-width:760px){.psteps>li{grid-template-columns:30px 1fr}.psteps .pwhy,.psteps .out{grid-column:2}.pwrap .phead{display:none}}
+.psteps .pwhy i{display:none}@media (max-width:760px){.psteps .pwhy i{display:block}}
