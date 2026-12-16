@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resource Availability | Nabila Fauziah</title>
+<meta name="description" content="How I took a 42-story business brief to a tested, developer-ready prototype with a team-built set of Claude Code skills.">
+<link rel="icon" href="../assets/brand/logo-nf.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<div class="progress"></div>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="../index.html" aria-label="Home"><img src="../assets/brand/logo-nf.png" alt=""></a>
+  <ul><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#about">About</a></li><li><a class="pill" href="../index.html#contact">Contact</a></li></ul>
+  <button class="notes-toggle" type="button">Notes on</button>
+</div></header>
+
+<main>
+<header class="case-hero wrap">
+  <a class="back" href="../index.html#work">← All work</a>
+  <h1>Resource Availability: from a 42-story brief to a tested prototype developers could build from</h1>
+  <p class="sub">Transport planners were tracking which drivers and trucks were free from memory and on paper. I designed the feature that replaces that, end to end, using a set of Claude Code skills our design team built together.</p>
+  <dl class="facts">
+    <div><dt>My role</dt><dd>Product Designer. I owned Phases 1–5 and 8 of 8</dd></div>
+    <div><dt>Company</dt><dd>CtrlChain · Transport management (B2B logistics)</dd></div>
+    <div><dt>Timeline</dt><dd>Jul – Nov 2026</dd></div>
+    <div><dt>Tools</dt><dd>Claude Code skills, Figma, GitHub Pages, Lyssna, Azure DevOps</dd></div>
+  </dl>
+  <nav class="toc" aria-label="On this page"><a href="#summary">Summary</a><a href="#journey">The journey</a><a href="#discover">1 · Requirements</a><a href="#synthesis">2 · Synthesis</a><a href="#prototype">3 · Prototype</a><a href="#figma">4 · Figma</a><a href="#versions">5 · Versions</a><a href="#handover">6 · Developers</a><a href="#branches">7 · Branches</a><a href="#testing">8 · Testing</a><a href="#loop">9 · Back into design</a><a href="#reflection">Reflection</a></nav>
+</header>
+
+<section id="summary"><div class="wrap">
+  <p class="eyebrow">Executive summary</p>
+  <ol class="exec">
+    <li><div><b>The real problem was memory, not missing data.</b><p>Planners at a 50-driver carrier kept availability on paper and in their heads. They told us that memory “won’t work” if the fleet doubles.</p></div></li>
+    <li><div><b>The brief told us what, but not when it was done.</b><p>The business requirements listed 42 user stories with no acceptance criteria. I marked 45 gaps and raised 12 questions before designing anything.</p></div></li>
+    <li><div><b>Skills turned each step into something repeatable and traceable.</b><p>One skill analysed the interviews, another built the prototype on the real design system and checked its copy, a third rebuilt it in Figma.</p></div></li>
+    <li><div><b>Every version carried its decisions.</b><p>Ten versions in five weeks held 37 numbered decisions, each with a status and a source, so developers never had to guess why something changed.</p></div></li>
+    <li><div><b>Testing fed straight back into the decision log.</b><p>A usability session in Lyssna showed what worked and what nobody could find. The findings became new decisions, and one collided with a legal rule.</p></div></li>
+  </ol>
+  <p class="todo check">Confirm the “50+ drivers” number is fine to share publicly, and whether the UK sessions happened. If yes, the testing chapter gets stronger.</p>
+</div></section>
+
+<section id="journey"><div class="wrap">
+  <figure class="exhibit">
+    <p class="ex-n">Exhibit 1</p>
+    <p class="ex-t">Each stage of the Double Diamond had a skill doing the repeatable work, so my time went into the judgement calls</p>
+    <div class="svg-scroll"><svg viewBox="0 0 1000 300" role="img" aria-labelledby="dd-t dd-d">
+      <title id="dd-t">Double Diamond for Resource Availability</title>
+      <desc id="dd-d">Two diamonds. Discover and Define form the first, ending in a framed problem. Develop and Deliver form the second, ending in stories ready for development. A loop arrow runs from Deliver back to Develop for usability testing.</desc>
+      <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2e6bd1"/></marker></defs>
+      <polygon points="30,130 255,22 480,130 255,238" fill="#dfe6fb" stroke="#9fb4ea" stroke-width="1.5"/>
+      <polygon points="520,130 745,22 970,130 745,238" fill="#d1eafa" stroke="#93c4e6" stroke-width="1.5"/>
+      <line x1="255" y1="22" x2="255" y2="238" stroke="#9fb4ea" stroke-dasharray="4 4"/>
+      <line x1="745" y1="22" x2="745" y2="238" stroke="#93c4e6" stroke-dasharray="4 4"/>
+      <g font-family="Albert Sans, sans-serif" font-size="20" font-weight="600" fill="#17181c" text-anchor="middle">
+        <text x="160" y="125">Discover</text><text x="370" y="125">Define</text><text x="650" y="125">Develop</text><text x="860" y="125">Deliver</text>
+      </g>
+      <g font-family="Hanken Grotesk, sans-serif" font-size="14" fill="#3a3d45" text-anchor="middle">
+        <text x="160" y="148">brief + interviews</text><text x="370" y="148">themes + framing</text><text x="650" y="148">prototype + Figma</text><text x="860" y="148">versions + handover</text>
+      </g>
+      <g font-family="Hanken Grotesk, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">
+        <text x="30" y="16" text-anchor="start">START · 42 stories, 45 gaps</text>
+        <text x="500" y="262">framed</text><text x="500" y="278">problem</text><line x1="500" y1="132" x2="500" y2="248" stroke="#9aa3b2" stroke-dasharray="2 4"/>
+        <text x="970" y="16" text-anchor="end">9 stories ready for dev</text>
+      </g>
+      <path d="M860 244 C 860 292, 650 292, 650 248" fill="none" stroke="#2e6bd1" stroke-width="2" marker-end="url(#ah)"/>
+      <text x="755" y="296" font-family="Hanken Grotesk, sans-serif" font-size="13.5" fill="#2e6bd1" text-anchor="middle">test in Lyssna → findings → new decisions</text>
+    </svg></div>
+    <div class="dd-phases">
+      <div class="dd-phase" style="--ph:#6f8fe0">
+        <h4><a href="#discover">Discover</a></h4><p class="q">What does the business ask, and what do planners do today?</p>
+        <ul><li>Read the brief: 42 stories, 45 highlights, 12 questions</li><li>Interview with 2 transport planners in Poland</li><li><span class="skill">/research-analysis</span><br>turns the recording into clean, flagged insights</li></ul>
+      </div>
+      <div class="dd-phase" style="--ph:#4a6fd6">
+        <h4><a href="#synthesis">Define</a></h4><p class="q">Which problem do we solve first?</p>
+        <ul><li><span class="skill">BERT clustering</span><br>places 24 insights in the team’s shared themes</li><li>Framing: “a red block with a reason” in the planner</li><li>Phases agreed with the product owner</li></ul>
+      </div>
+      <div class="dd-phase" style="--ph:#3e93cf">
+        <h4><a href="#prototype">Develop</a></h4><p class="q">What could it look like, in our real components?</p>
+        <ul><li><span class="skill">/prototype</span><br>builds HTML on the compiled design system</li><li><span class="skill">/ux-writing</span><br>checks every page against 39 rules</li><li><span class="skill">/prototype-to-figma</span><br>rebuilds screens from the library</li></ul>
+      </div>
+      <div class="dd-phase" style="--ph:#2b7fb8">
+        <h4><a href="#versions">Deliver</a></h4><p class="q">Can developers build it, and do planners get it?</p>
+        <ul><li><span class="skill">/prototype-commit</span><br>versions + 37 decisions, 3 gates</li><li><span class="skill">/prototype-handover</span><br>28 flows, specs and a release page</li><li>Usability test in Lyssna, 8 tasks</li></ul>
+      </div>
+    </div>
+    <p class="ex-s">Source: project handover notes, release notes (v1–v10) and the team’s skill library, CtrlChain, July–November 2026. Skill names are the team’s Claude Code commands.</p>
+  </figure>
+  <p class="todo check">I placed BERT clustering under Define. Check that matches how you used it on this project (the Poland session was clustered into the shared dataset).</p>
+</div></section>
+
+<div class="story">
+
+<section id="discover"><div class="read">
+  <p class="chapter-tag"><i>Chapter 1</i> Discover</p>
+  <h2>The brief listed 42 user stories but never said when one was done, so I started by marking what it left out</h2>
+  <p class="lead">Resource Availability is the carrier side of resource management: knowing which drivers, trucks and trailers can take a trip, and why the others can’t.</p>
+  <p>The business requirements document arrived as 42 user stories in seven groups, written as “As a… so that… otherwise…”. That format is good at explaining <em>why</em>. It says nothing about rules, edge cases or acceptance criteria, which is exactly what a developer needs.</p>
+  <p>So my first pass was a gap pass. I highlighted 45 places where behaviour was undefined and left 12 comments for the business owner. A typical one: <em>“Via email? Or notification in the system?”</em> I also logged two problems in the document itself: its title promised a solution design section that did not exist, and two stories described the same thing.</p>
+  <div class="metrics">
+    <div class="metric"><b>42</b><span>user stories in the brief</span></div>
+    <div class="metric"><b>0</b><span>acceptance criteria</span></div>
+    <div class="metric"><b>45</b><span>gaps I highlighted</span></div>
+    <div class="metric"><b>12</b><span>questions raised</span></div>
+  </div>
+  <p>A brief only tells you what the business believes. To see what planners actually do, we interviewed two transport planners at a carrier in Poland. What they said reframed the project.</p>
+  <blockquote>“Most of our resource management runs from memory… our availability file is on paper.”<cite>Transport planner, carrier in Poland</cite></blockquote>
+  <p>With 50+ drivers, they admitted they “sometimes forget one or two”, and the cost showed up later: drivers calling at 3 pm asking, “Where is my job?” They didn’t want a new tool to learn. They wanted the planner they already used to show <b>a red block with a reason</b>: sick, holiday, broken equipment, operational delay.</p>
+  <div class="finding"><p>The problem wasn’t a missing screen. It was that availability lived in people’s heads, and it would break the moment the fleet grew.</p></div>
+  <p class="todo">Add 1 sentence on <b>how you used Claude here</b>: did you load the brief into Claude Code (for example with an upload or ADO skill) to list the gaps, or did you mark them by hand? Be precise; interviewers will ask.</p>
+</div></section>
+
+<section id="synthesis"><div class="read">
+  <p class="chapter-tag"><i>Chapter 2</i> Define</p>
+  <h2>A research skill turned one interview into 24 traceable insights, and placed them next to everything the team had heard before</h2>
+  <p class="lead">An interview is only useful if anyone can check what was said, and by whom. That’s what <span class="skill">/research-analysis</span> is for.</p>
+  <p>The skill is the pipeline I describe in <a href="research-repository.html">the research repository case</a>. For this project it did four things in a row:</p>
+  <figure class="exhibit">
+    <p class="ex-n">Exhibit 2</p>
+    <p class="ex-t">The skill does the cleaning and sorting; I make the two calls a machine shouldn’t</p>
+    <div class="steps" style="--n:4">
+      <div><h5>Transcribe</h5><p>Audio becomes text with timestamps.</p><span class="out">raw transcript</span></div>
+      <div><h5>Segment &amp; flag</h5><p>Text is split into insights. Anything unclear is flagged, never guessed.</p><span class="out">24 insights + flags</span></div>
+      <div><h5>Human review</h5><p>I resolve each flag in a review sheet. The session becomes v1.1.</p><span class="out">checked insights</span></div>
+      <div><h5>Cluster (BERT)</h5><p>Each insight is placed into the team’s existing themes.</p><span class="out">themes across sessions</span></div>
+    </div>
+    <p class="ex-s">Source: research-analysis skill readme and the compiled research view (v2.15), CtrlChain, October 2026.</p>
+  </figure>
+  <p>The clustering is where one interview stops being an anecdote. These insights landed in the theme <b>Driver Communication &amp; Availability</b>, next to what other carriers had already told us. That gave the product owner a reason to prioritise this work that didn’t depend on one conversation.</p>
+  <div class="decision">
+    <p class="label">Decision</p>
+    <p>Frame the feature around <b>blocking reasons inside the existing trip planner</b>, not a separate availability tool. We agreed phases with the product owner so each one could ship and be tested on its own.</p>
+  </div>
+  <p class="todo check">Check: were the 24 Poland insights clustered in the shared dataset before design started, or later? And add the date the phases were agreed.</p>
+</div></section>
+
+<section id="prototype"><div class="read">
+  <p class="chapter-tag"><i>Chapter 3</i> Develop</p>
+  <h2>The prototype was built on the real design system, so the first draft already spoke the developers’ language</h2>
+  <p class="lead">Most prototypes are pictures of software. Ours were working HTML built from the same compiled CSS the product uses.</p>
+  <p><span class="skill">/prototype</span> was built by a fellow designer on the team. It has one strict rule: <em>never invent a visual value</em>. Every colour, spacing and icon comes from the design system’s index of 492 tokens and 252 icons. If something is missing, the prototype shows a visible “design system gap” instead of quietly making one up.</p>
+  <p>My part was to make it write well, too. I added the team’s UX writing check into the prototype skill, so copy is reviewed while the screen is being built, not after.</p>
+  <figure class="exhibit">
+    <p class="ex-n">Exhibit 3</p>
+    <p class="ex-t">Copy is checked inside every prototype run, against the same 39 rules the whole team uses</p>
+    <div class="steps" style="--n:4">
+      <div><h5>Build</h5><p>Pages built from design-system components and tokens.</p></div>
+      <div><h5>Sweep copy</h5><p><span class="skill">/ux-writing</span> checks each page against 39 rules and a 358-term glossary.</p></div>
+      <div><h5>Fix or dismiss</h5><p>Every FAIL is fixed. A CHECK that’s fine is recorded on a dismissed list, so it isn’t raised again.</p></div>
+      <div><h5>Guard</h5><p>The commit stops if the prototype’s copy of the rules drifts from the team’s source.</p></div>
+    </div>
+    <p class="ex-s">Source: ux-writing skill and prototype skill documentation; commit history of the prototype repository, CtrlChain, October–November 2026.</p>
+  </figure>
+  <p>That last guard was my addition too. Without it, a prototype could pass its checks against an old version of the rules, and nobody would notice.</p>
+  <div class="decision">
+    <p class="label">Decision</p>
+    <p>Freeze one design direction (Alt 2) as the foundation developers build from, and explore the next phase in a fresh copy (Alt 3). Exploring never breaks what developers are already reading.</p>
+  </div>
+  <p class="todo">Add a <b>screenshot</b> of the trip planner with an unavailable driver (the red block), and one of the leave-request warning. Blur any customer or person names.</p>
+</div></section>
+
+<section id="figma"><div class="read">
+  <p class="chapter-tag"><i>Chapter 4</i> Develop</p>
+  <h2>Figma became the place to polish and review, not the place to start</h2>
+  <p class="lead">Because the prototype came first, Figma frames were generated from it, not drawn from scratch.</p>
+  <p><span class="skill">/prototype-to-figma</span> rebuilds each screen from the Figma component library, with every layer bound to a design token. It doesn’t copy pixels; it uses the same components a designer would drag in by hand. A designer then runs through five checks before a frame counts as done.</p>
+  <p>For the leave-request warning, that gave me a set of frames for the states that matter: the warning itself, the pending card, and the edge cases. Where the library had no matching component, the frame carries a “DS gap” card, which goes to the design system team instead of being patched locally.</p>
+  <div class="sidebar"><h4>Why this order matters</h4><p>Starting in code means the hard questions (what happens with 11 pending requests? what if the trip spans a weekend?) come up in week one. Figma is still where the team critiques, comments and aligns visually.</p></div>
+  <p class="todo">List the <b>5 designer checks</b> (from the Figma handover notes, 29 Oct) and add a Figma screenshot of frames L1–L3.</p>
+</div></section>
+
+<section id="versions"><div class="read">
+  <p class="chapter-tag"><i>Chapter 5</i> Deliver</p>
+  <h2>Every version carried its decisions, so nobody had to ask “why did this change?”</h2>
+  <p class="lead">Ten versions in five weeks. Each one shipped with release notes listing what changed and the decisions behind it.</p>
+  <p>Our versioning system gave every decision a number, a status (<b>Agreed</b> or <b>Not agreed yet</b>) and a source: a meeting, a test or a story. By v10 the log held 37 decisions. When a developer saw something new, the answer to “why?” was one click away.</p>
+  <figure class="exhibit">
+    <p class="ex-n">Exhibit 4</p>
+    <p class="ex-t">Four of the 37 decisions show how the log kept design, scope and process in one place</p>
+    <div class="table-scroll"><table class="ledger">
+      <thead><tr><th>Decision</th><th>What we agreed</th><th>Type</th></tr></thead>
+      <tbody>
+        <tr><td>D3</td><td>Alt 2 is frozen as the development foundation; the next phase is explored in Alt 3.</td><td>Process</td></tr>
+        <tr><td>D15</td><td>One release page per release, so a tester sees only what is new.</td><td>Process</td></tr>
+        <tr><td>D17</td><td>One prototype link for all phases, never a separate link per phase.</td><td>Handover</td></tr>
+        <tr><td>D34–37</td><td>Leave-request warning: one banner that counts the person’s planned trips and colleagues already on leave. Numbers, never names. It warns but never blocks.</td><td>Design</td></tr>
+      </tbody>
+    </table></div>
+    <p class="ex-s">Source: prototype release notes v1 (1 Oct 2026) to v10 (4 Nov 2026), CtrlChain. Decisions D34–37 were made with the product owner.</p>
+  </figure>
+  <p>D34–37 is a good example of the detail the log holds. In the test data, 5 of 11 pending leave requests trigger the warning, which let us check the rule against realistic cases before a developer saw it.</p>
+  <p class="todo check">The versioning system was built by a teammate. Say in one line <b>what you contributed</b> to it (for example the “Not designed yet” rows or breaking-change notes in What’s New).</p>
+</div></section>
+
+<section id="handover"><div class="read">
+  <p class="chapter-tag"><i>Chapter 6</i> Deliver</p>
+  <h2>Developers got one link and one rule: where the prototype and the story disagree, the story wins</h2>
+  <p class="lead">A prototype is only a handover if developers can find the behaviour, not just the look.</p>
+  <p>Next to the prototype, the handover skill produces readable documents from the same source, so they can’t fall out of sync:</p>
+  <figure class="exhibit">
+    <p class="ex-n">Exhibit 5</p>
+    <p class="ex-t">Four views of the same prototype answer four different developer questions</p>
+    <div class="steps" style="--n:4">
+      <div><h5>Flows</h5><p>28 flows, each with the role, steps, decisions and open questions.</p><span class="out">“What does the user do?”</span></div>
+      <div><h5>Specs</h5><p>Behaviour, rules and edge cases for complex parts, like the leave warning.</p><span class="out">“What are the rules?”</span></div>
+      <div><h5>Stages drawer</h5><p>Inside the prototype: what is designed, what isn’t yet, open questions.</p><span class="out">“Is this final?”</span></div>
+      <div><h5>Release page</h5><p>What changed in this version and why.</p><span class="out">“What’s new?”</span></div>
+    </div>
+    <p class="ex-s">Source: FLOWS and HANDOVER documents of the prototype repository, CtrlChain, October 2026.</p>
+  </figure>
+  <p>We agreed one rule at refinement on 29 October: if the prototype and an Azure DevOps story disagree, <b>the story wins</b>. It sounds small. It stopped every “but the prototype shows…” debate, because the prototype’s job is to explain, and the story’s job is to commit.</p>
+  <p>At that refinement, nine Phase 4 stories moved to <b>Ready for dev</b>.</p>
+</div></section>
+
+<section id="branches"><div class="read">
+  <p class="chapter-tag"><i>Chapter 7</i> Deliver</p>
+  <h2>A branch per prototype, a tag per audience, and three gates before anything goes live</h2>
+  <p class="lead">Five designers pushing prototypes to one repository needs rules, or the shared link breaks the day before a test.</p>
+  <p>The team agreed its git guidelines on 14 October, after an audit of 1,041 commits. In plain terms:</p>
+  <figure class="exhibit">
+    <p class="ex-n">Exhibit 6</p>
+    <p class="ex-t">Work happens on a branch; only a checked “publish” reaches the link that developers and testers open</p>
+    <div class="svg-scroll"><svg viewBox="0 0 700 190" role="img" aria-labelledby="gf-t">
+      <title id="gf-t">Branch flow: branch from main, commit, run three gates, publish to main, GitHub Pages serves it, tag the version shown to an audience.</title>
+      <line x1="20" y1="40" x2="680" y2="40" stroke="#17181c" stroke-width="2"/>
+      <text x="20" y="24" font-size="13" fill="#6b7280" font-family="Hanken Grotesk, sans-serif">main → GitHub Pages (the shared link)</text>
+      <path d="M80 40 C 110 40, 110 120, 150 120 L 440 120 C 480 120, 480 40, 520 40" fill="none" stroke="#2e6bd1" stroke-width="2"/>
+      <g fill="#fff" stroke="#2e6bd1" stroke-width="2"><circle cx="190" cy="120" r="7"/><circle cx="260" cy="120" r="7"/><circle cx="330" cy="120" r="7"/></g>
+      <rect x="375" y="104" width="70" height="32" rx="8" fill="#fff6d6" stroke="#f0c94a"/>
+      <text x="410" y="125" font-size="12.5" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" fill="#17181c">3 gates</text>
+      <circle cx="80" cy="40" r="7" fill="#17181c"/><circle cx="520" cy="40" r="8" fill="#17181c"/>
+      <path d="M560 26 h88 l10 14 l-10 14 h-88z" fill="#e8f3ec" stroke="#1f7a4d"/>
+      <text x="606" y="45" font-size="12" text-anchor="middle" font-family="ui-monospace, monospace" fill="#17181c">tag</text>
+      <g font-size="12.5" font-family="Hanken Grotesk, sans-serif" fill="#3a3d45" text-anchor="middle">
+        <text x="80" y="66">branch</text>
+        <text x="260" y="150">commit (saves, doesn’t publish)</text>
+        <text x="520" y="66">publish</text>
+        <text x="606" y="78">prototype-date-audience</text>
+      </g>
+      <text x="410" y="178" font-size="12" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" fill="#6b7280">handover build · flow check · naming check, then a browser check</text>
+    </svg></div>
+    <p class="ex-s">Source: team git guidelines, agreed 14 October 2026; prototype commit skill. A hook blocks direct commits on main.</p>
+  </figure>
+  <p>The tag is what makes testing safe. When I show a version to planners, it gets a tag like <code>resource-availability-2026-08-20-users</code>. Weeks later we can still open exactly what they saw, even after main has moved on.</p>
+  <p>The repository holds one folder per prototype. My Resource Availability folder has a landing page that points to the live prototype, the test cases, the release notes and the internal design alternatives. That landing page is also the status board:</p>
+  <figure class="exhibit">
+    <p class="ex-n">Exhibit 7</p>
+    <p class="ex-t">By the time I handed over, every phase had a clear status, and only one was waiting on the business</p>
+    <div class="board">
+      <div class="col"><h5><span class="ic ok" aria-hidden="true">✓</span>Tested with users</h5><div class="card"><b>Phases 2–3</b><span>Vehicles &amp; drivers, unavailability · Aug 2026</span></div></div>
+      <div class="col"><h5><span class="ic dev" aria-hidden="true">→</span>Ready for dev</h5><div class="card"><b>Phase 4</b><span>9 stories · refinement 29 Oct</span></div></div>
+      <div class="col"><h5><span class="ic done" aria-hidden="true">●</span>Design done</h5><div class="card"><b>Phases 2, 3, 8</b><span>Frozen in Alt 2</span></div></div>
+      <div class="col"><h5><span class="ic warn" aria-hidden="true">!</span>Blocked</h5><div class="card"><b>Phase 5</b><span>Driving hours · business rules not ready</span></div></div>
+      <div class="col"><h5><span class="ic hand" aria-hidden="true">↗</span>Handed over</h5><div class="card"><b>Phases 6–7</b><span>To a teammate, in Alt 3</span></div><div class="card"><b>Phase 1</b><span>Technical only, no UI</span></div></div>
+    </div>
+    <p class="ex-s">Source: handover notes, 27 November 2026. Phase 4 was not yet user-tested.</p>
+  </figure>
+  <p class="todo check">Confirm the tag example matches your real naming, and the Phase 2–3 descriptions. I wrote them from the test cases.</p>
+</div></section>
+
+<section id="testing"><div class="read">
+  <p class="chapter-tag"><i>Chapter 8</i> Deliver → Develop</p>
+  <h2>One 47-minute session in Lyssna showed what worked, and the one control nobody could find</h2>
+  <p class="lead">Because the prototype was real HTML on a stable link, we could put it in front of a planner without building anything extra.</p>
+  <p>I wrote eight test cases for Phases 2–3, from exploring the menu to assigning a driver while one vehicle is unavailable. Each had an objective, a starting point, a prompt read aloud, success criteria, what to observe and follow-up questions. The tagged prototype link went into a Lyssna study, followed by five survey questions.</p>
+  <p>I ran the session with a transport planner in France. The recording then went through the same <span class="skill">/research-analysis</span> skill as the discovery interview. The single microphone meant the tool couldn’t tell voices apart, so speakers were assigned by content and six transcription loops were removed. That left 37 usable segments and eight flags, all of which I resolved by hand.</p>
+  <figure class="exhibit">
+    <p class="ex-n">Exhibit 8</p>
+    <p class="ex-t">Familiar patterns made the core tasks easy; the problems were all about visibility and missing context</p>
+    <div class="table-scroll"><table class="ledger">
+      <thead><tr><th>Area</th><th>What we saw</th><th>Evidence</th></tr></thead>
+      <tbody>
+        <tr><td>Worked</td><td>Adding and assigning felt easy because it reused a pattern planners already knew.</td><td>S01, S16, S27</td></tr>
+        <tr><td>Missed</td><td>The visibility toggle wasn’t found without help, and “hide” was read as “limit to my group”.</td><td>S13, S14</td></tr>
+        <tr><td>Missed</td><td>The red/green availability dot went unnoticed.</td><td>S33</td></tr>
+        <tr><td>Asked for</td><td>Group vehicles by depot (today they reorder rows by hand).</td><td>S17–S20</td></tr>
+        <tr><td>Asked for</td><td>Show the rental company for hired vehicles.</td><td>S04, S05, S38</td></tr>
+        <tr><td>Asked for</td><td>Tell sickness apart from holiday.</td><td>S26</td></tr>
+        <tr><td>Asked for</td><td>Warn before double-booking a driver (unprompted).</td><td>S34, S35</td></tr>
+        <tr><td>Behaviour</td><td>Assigns driver first, then vehicle, then trailer; prefers the drawer out of habit.</td><td>S31, S36</td></tr>
+      </tbody>
+    </table></div>
+    <p class="ex-s">Source: usability session, 20 August 2026, one transport planner in France (47 min). Segment IDs (S01–S39) refer to the processed transcript.</p>
+  </figure>
+  <p>One session is not a sample. I treated these as signals to check, not conclusions, and said so when I shared them.</p>
+  <p class="todo check">Did the UK participants take the test? If yes, add how many and whether they confirmed the same issues. If not, say “one session” plainly, as it is now.</p>
+  <p class="todo">Add how the session got from Lyssna into the skill (exported the recording? the transcript?). One sentence is enough.</p>
+</div></section>
+
+<section id="loop"><div class="read">
+  <p class="chapter-tag"><i>Chapter 9</i> Back into Develop</p>
+  <h2>Findings went back into the decision log, and one of them ran straight into a legal rule</h2>
+  <p class="lead">A finding only matters if it changes the next version. Each one became a decision with the session as its source.</p>
+  <figure class="exhibit">
+    <p class="ex-n">Exhibit 9</p>
+    <p class="ex-t">Most findings became design changes; one became an open trade-off that the business had to own</p>
+    <div class="table-scroll"><table class="ledger">
+      <thead><tr><th>Finding</th><th>What changed in the prototype</th></tr></thead>
+      <tbody>
+        <tr><td>Group by depot</td><td>A Base Depot field, and tags with suggestions (D9, D13).</td></tr>
+        <tr><td>Double-booking</td><td>Conflict message: “…is unavailable during the trip’s scheduled time.”</td></tr>
+        <tr><td>Who else is away?</td><td>The leave warning counts overlapping trips and colleagues on leave (D34–37).</td></tr>
+        <tr><td>Sick vs holiday</td><td><b>Not done.</b> Legal decided leave and driver events must not show a reason (D7, D21).</td></tr>
+      </tbody>
+    </table></div>
+    <p class="ex-s">Source: release notes and decision log v1–v10, CtrlChain, 2026. Links between findings and decisions are my reading of the log.</p>
+  </figure>
+  <p>The sick-versus-holiday request is the one I learned most from. Planners wanted the reason; privacy rules said a reason about a person’s health doesn’t belong in a planning tool. Design couldn’t make that call. My job was to make the trade-off visible, record it as a decision with legal as its source, and design the best version within the rule: show <em>that</em> someone is unavailable, never <em>why</em>.</p>
+  <div class="finding"><p>Making an assumption visible is not the same as winning the argument. Sometimes the best outcome is a clear “no” with a source attached.</p></div>
+  <p class="todo check">Please confirm each link in Exhibit 9. Some decisions (for example the conflict message) may have come from other sources, not the test.</p>
+</div></section>
+
+<section id="reflection"><div class="read">
+  <span class="kicker">Reflection</span>
+  <h2>The skills didn’t design anything; they made every step checkable</h2>
+  <p>Looking back, the value wasn’t speed. It was that every artefact, from an insight to a decision to a line of copy, pointed back to where it came from. That’s what let a product owner, a developer and a tester trust the same link.</p>
+  <div class="sidebar"><h4>Who built what</h4><p>The skills were a team effort. A fellow designer built <span class="skill">/prototype</span>, <span class="skill">/prototype-to-figma</span> and the handover skill; others built the versioning, the development log and the git guidelines.</p><p>My part: the Resource Availability prototype itself (the most commits in the repository), the UX writing check inside <span class="skill">/prototype</span>, the commit-time sync guard, and the research pipeline behind <span class="skill">/research-analysis</span>.</p></div>
+  <p><b>What I’d do next:</b> test Phase 4 with planners before it’s built, and run a second and third session so the findings in Exhibit 8 are more than one person’s view.</p>
+  <p class="todo check">Do you want teammates named (first names) in the “Who built what” box? I used roles for now to keep it safe for a public page.</p>
+</div></section>
+</div>
+
+<section><div class="wrap">
+  <a class="next-case" href="research-repository.html"><span>Next case study →</span><h3>The research skill behind it: turning any interview into traceable data</h3></a>
+</div></section>
+</main>
+<footer>Nabila Fauziah · <a href="../index.html#contact">Get in touch</a></footer>
+<script src="../js/site.js"></script>
+</body>
+</html>
