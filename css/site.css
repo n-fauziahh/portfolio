@@ -569,3 +569,24 @@ html.has-pnav { scroll-padding-top: 136px; }
 .steps.dd4 a{margin-top:auto;padding-top:10px;font-size:14px;font-weight:600;color:var(--blue);text-decoration:none}
 .steps.dd4 a:hover{text-decoration:underline}
 .exhibit,.exhibit>*,.split>*{min-width:0}.tree{max-width:100%}
+
+/* ===== Type scale: one set of sizes for every page =====
+   Display 38–64 · Section 28–44 · Card title 20–26 · Lead 19–24
+   Body 17–19 · Secondary 16 · Caption 13.5 · Label 12–15 */
+body{font-size:clamp(17px,1.35vw,19px)}
+h1,.intro h1{font-size:clamp(38px,5.2vw,64px)}
+h2,.section-head h2{font-size:clamp(28px,3.4vw,44px)}
+.lead,.intro .lead,.case-hero .sub{font-size:clamp(19px,2vw,24px)}
+.feature h3,.next-case h3{font-size:clamp(22px,2.2vw,26px)}
+.exhibit .ex-t{font-size:clamp(19px,2vw,22px)}
+.eyebrow,.section-head p.eyebrow,.story .kicker{font-size:15px;font-weight:500}
+.section-head p.eyebrow{margin-top:0}
+.finding p{font-size:inherit}
+.feature .hook,.decision p,.case-card .hook{font-size:16.5px}
+.sidebar{font-size:16px}
+.exec p{font-size:16.5px}
+.iaf .src,.ia .tag,.bubble b{font-size:12px}
+section{padding:clamp(56px,8vw,104px) 0}
+#summary+#fit{padding-top:clamp(32px,4vw,48px)}
+@media (max-width:560px){.exhibit{padding:18px}.exhibit .ex-s,figcaption{font-size:13.5px}}
+#summary{padding-bottom:clamp(24px,3vw,40px)}

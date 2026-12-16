@@ -15,7 +15,7 @@
 <div class="progress"></div>
 <header class="nav"><div class="wrap">
   <a class="logo" href="../index.html" aria-label="Home"><img src="../assets/brand/logo-nf.png" alt=""></a>
-  <ul><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#process">How I work</a></li><li><a class="pill" href="../index.html#contact">Contact</a></li></ul>
+  <ul><li><a href="../index.html#work">Case studies</a></li><li><a href="../index.html#process">How I work</a></li><li><a class="pill" href="../index.html#contact">Contact</a></li></ul>
 
 </div></header>
 
@@ -24,7 +24,7 @@
   <a class="back" href="resource-availability.html">← Resource Availability</a>
   <h1>How I built the Resource Availability prototype with the team’s tools, and what I added to them</h1>
   <p class="sub">Our design team shares a set of Claude Code tools for prototyping, built by several team members. This page shows what I made with them on one feature, and the parts I added for everyone. Read the <a href="resource-availability.html">case study</a> first for the big picture.</p>
-  <nav class="toc" aria-label="On this page"><a href="#summary">Summary</a><a href="#split">Mine and the team’s</a><a href="#system">1 · Design system</a><a href="#decisions">2 · Decisions</a><a href="#handover">3 · Handover</a><a href="#added">4 · What I added</a></nav>
+  <nav class="toc" aria-label="On this page"><a href="#summary">Summary</a><a href="#split">Mine and the team’s</a><a href="#system">1 · Design system</a><a href="#decisions">2 · Versions</a><a href="#handover">3 · Handover</a><a href="#added">4 · What I added</a></nav>
 </header>
 
 <section id="summary"><div class="wrap">
@@ -69,9 +69,27 @@
 </div></section>
 
 <section id="decisions"><div class="wrap">
-  <p class="chapter-tag"><i>2</i> Decisions</p>
-  <h2 class="short">Each version lists its changes and the numbered decisions behind them</h2>
-  <p class="lead short">Here is one decision, from the log to the screen: the leave warning in v10.</p>
+  <p class="chapter-tag"><i>2</i> Versions</p>
+  <h2 class="short">Developers never have to ask what changed: every version tells them, and why</h2>
+  <ol class="exec" style="margin-top:22px">
+    <li><div><b>A badge on the prototype.</b><p>When I publish a new version, the Stages tab and the Release Notes button show an unread count, and the drawer opens on What’s New. A developer sees the change the moment they open the link.</p></div></li>
+    <li><div><b>A release notes page, in a format developers know.</b><p>One panel per version, newest first, shaped like GitHub Releases: breaking changes first, then Added, Changed, and Prototype fixes marked “Nothing to build”.</p></div></li>
+    <li><div><b>The reason behind every change.</b><p>Each change points to a numbered decision with its status (agreed, or not yet), who agreed it and when.</p></div></li>
+  </ol>
+  <figure class="exhibit">
+    <p class="ex-n">The release notes page</p>
+    <p class="ex-t">Ten versions, the latest open, with one line on top that tells developers what is ready to build</p>
+    <div class="browser"><div class="bar-top"><i></i><i></i><i></i><span>…/resource-availability/release-notes</span><b>v10</b></div>
+      <div class="scr"><img src="../assets/resource-availability/release-notes.webp" alt="Release notes page: a list of versions v1 to v10, and the v10 panel open with its Added changes" loading="lazy"></div></div>
+    <p class="ex-s">Source: the real prototype, v10, 4 Nov 2026. A team member built the release notes page and the badge; I wrote all 10 versions and 37 decisions for this feature.</p>
+  </figure>
+  <figure class="exhibit">
+    <p class="ex-n">Why it changed</p>
+    <p class="ex-t">The bottom of each version lists its decisions, so nobody has to dig through chat to find out why</p>
+    <img src="../assets/resource-availability/release-why.webp" alt="Decisions 34 to 37, each marked Agreed, with who agreed it and the date" loading="lazy">
+    <p class="ex-s">Source: release notes v10. The product owner’s name is replaced with their role.</p>
+  </figure>
+  <p class="lead short" style="margin-top:40px">Here is one of those decisions, from the release notes to the screen: the leave warning.</p>
   <div class="two" style="margin-top:22px;max-width:900px">
     <figure class="exhibit" style="margin:0">
       <p class="ex-n">Before deciding</p>
