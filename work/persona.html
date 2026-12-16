@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Persona Research | Nabila Fauziah</title>
+<link rel="icon" href="../assets/brand/logo-nf.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<div class="progress"></div>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="../index.html" aria-label="Home"><img src="../assets/brand/logo-nf.png" alt=""></a>
+  <ul><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#about">About</a></li><li><a class="pill" href="../index.html#contact">Contact</a></li></ul>
+  <button class="notes-toggle" type="button">Notes on</button>
+</div></header>
+
+<main>
+<header class="case-hero wrap">
+  <a class="back" href="../index.html#work">← All work</a>
+  <h1>Do personas carry our biases? A 2×2 experiment</h1>
+  <p class="sub">My Master’s thesis: the first study of how a persona’s format and warmth shape the way people judge it, and what that means for designers who use personas every day.</p>
+  <dl class="facts">
+    <div><dt>My role</dt><dd>Researcher (Master’s thesis)</dd></div>
+    <div><dt>Institution</dt><dd>Tilburg University, the Netherlands</dd></div>
+    <div><dt>Year</dt><dd>2023</dd></div>
+    <div><dt>Tools</dt><dd>Qualtrics, RStudio</dd></div>
+  </dl>
+  <nav class="toc" aria-label="On this page"><a href="#summary">Summary</a><a href="#why">Why it matters</a><a href="#design">The experiment</a><a href="#stimuli">The personas</a><a href="#measures">Measures</a><a href="#findings">Findings</a><a href="#meaning">So what?</a></nav>
+  <figure class="cover-img"><img src="../assets/brand/thumb-persona.webp" alt="Persona profiles used in the experiment"></figure>
+</header>
+
+<section id="summary"><div class="wrap">
+  <p class="eyebrow">In 30 seconds</p>
+  <div class="tldr">
+    <div><h3>The question</h3><p>Do a persona’s presentation (data-driven or story-based) and warmth (low or high) change how people stereotype it and connect with it?</p></div>
+    <div><h3>What I did</h3><p>A 2×2 between-subjects experiment with 86 participants, using validated scales, two-way ANOVA, correlation and regression.</p></div>
+    <div><h3>What I found</h3><p>Warmth drives empathy and likability. Story-based personas seem more competent. And stereotypes persist whatever the format.</p></div>
+  </div>
+</div></section>
+
+<div class="story">
+<section id="why"><div class="read">
+  <span class="kicker">Why it matters</span>
+  <h2>A tool meant to reduce bias can carry it</h2>
+  <p class="lead">Personas help designers keep real users in mind. But making one involves manual choices, like which photo to use and how to describe someone.</p>
+  <p>Those choices can carry stereotypes. A persona that confirms a stereotype can sway designers’ opinions, then their product decisions, and eventually how products affect society.</p>
+  <p>There is also an adoption problem. Friess (2012) found that four months after personas were created, only a small share of design conversations mentioned them. If people don’t trust or connect with a persona, it doesn’t get used.</p>
+  <div class="finding"><p>Earlier studies looked at the limits of personas, but none had tested how <b>presentation style</b> and <b>warmth</b> together shape stereotype ratings and persona perception.</p></div>
+</div></section>
+
+<section id="design"><div class="read">
+  <span class="kicker">The experiment</span>
+  <h2>Four versions, one question</h2>
+  <p>I used a 2×2 between-subjects design. Each participant saw one of four personas, assigned at random:</p>
+  <ul>
+    <li>Data-driven persona, high warmth</li>
+    <li>Data-driven persona, low warmth</li>
+    <li>Engaging (story-based) persona, high warmth</li>
+    <li>Engaging (story-based) persona, low warmth</li>
+  </ul>
+  <div class="decision">
+    <p class="label">Decision</p>
+    <p>Keep competence low in every persona.</p>
+    <p><b>Why:</b> to test whether warmth judgements have a stronger effect on perception, the “primacy of warmth” described by Cuddy et al. (2008).</p>
+  </div>
+  <p><b>198 people</b> took part. After removing incomplete or anomalous responses, <b>86</b> remained. Their experience with personas varied (44% moderate, 29% slight, 16% none, 11% high) and was spread evenly across conditions. Average age was 28 (SD = 8.55).</p>
+</div>
+<figure class="shot"><img src="../assets/persona/04.webp" alt="Distribution of participants across the four conditions" loading="lazy" style="width:min(100%, 700px);margin-inline:auto"><figcaption>Participants per condition and their average persona experience.</figcaption></figure>
+</section>
+
+<section id="stimuli"><div class="read">
+  <span class="kicker">The personas</span>
+  <h2>Same facts, different telling</h2>
+  <p>I built two persona profiles from public datasets: an elderly persona (high warmth, low competence) from the CURE-Elderly-Personas project, and a homeless persona (low warmth, low competence) from the LGBTQIA+ Quality of Life study.</p>
+  <p>Each was written as a data-driven persona, then rewritten as an engaging story with the same content. The <b>only</b> difference between formats was the presentation.</p>
+</div>
+<figure class="duo"><div><img src="../assets/persona/02.webp" alt="Data-driven persona of Siegfried" loading="lazy"><img src="../assets/persona/07.webp" alt="Engaging, story-based persona of Siegfried" loading="lazy"></div><figcaption>The same persona, data-driven (left) and story-based (right).</figcaption></figure>
+</section>
+
+<section id="measures"><div class="read">
+  <span class="kicker">Measures</span>
+  <h2>Validated scales, checked for reliability</h2>
+  <ul>
+    <li><b>Stereotype content</b> (warmth, competence): Cuddy et al.’s (2009) scale, 5-point Likert. Cronbach’s alpha: warmth .91, competence .86.</li>
+    <li><b>Persona perception</b> (immersion: similarity, likability, empathy): Salminen et al.’s (2020) Persona Perception Scale, 7-point Likert. Alpha: overall .90.</li>
+  </ul>
+  <p>Participants read their persona for at least 60 seconds, wrote a summary and picked suitable TV programmes for it, to make sure they understood it. A pre-study confirmed that the photos produced the intended warmth. I analysed the data in RStudio with a two-way ANOVA, correlation and regression.</p>
+</div></section>
+
+<section id="findings"><div class="read">
+  <span class="kicker">Findings</span>
+  <h2>Stereotypes persist, whatever the format</h2>
+  <ul>
+    <li><b>Format shapes competence.</b> Engaging personas were seen as more competent than data-driven ones, whatever their warmth.</li>
+    <li><b>Warmth drives immersion.</b> High-warmth personas were seen as warmer and earned more similarity, likability and empathy.</li>
+    <li><b>Warmth comes first.</b> Warmth correlated with likability, empathy and similarity, in line with the primacy of warmth.</li>
+    <li><b>Stereotypes persist.</b> The low-warmth (homeless) persona was judged less warm and less immersive in both formats.</li>
+    <li><b>Similarity and competence go together.</b> The more similar people felt to a persona, the more competent they rated it.</li>
+  </ul>
+</div>
+<figure class="shot"><img src="../assets/persona/09.webp" alt="Average stereotype content and persona perception scores across four conditions" loading="lazy" style="width:min(100%, 820px);margin-inline:auto"><figcaption>Average scores across the four conditions.</figcaption></figure>
+</section>
+
+<section id="meaning"><div class="read">
+  <span class="kicker">So what?</span>
+  <h2>What this means for designers</h2>
+  <ul>
+    <li>Be careful with low-warmth personas: they can reinforce stereotypes, and people connect with them less.</li>
+    <li>Story-based personas can raise perceived competence, which may help personas that would otherwise be judged as low in competence.</li>
+    <li>Future research should include more diverse participants and study long-term persona use in real teams, for example through ethnography.</li>
+  </ul>
+  <p class="todo">Connect this to your <b>practice today</b>. For example: does it shape how you designed the persona-check skill at CtrlChain (see <a href="designops-ai.html">DesignOps for AI</a>)? A link from research to real work is what makes a thesis interesting to a hiring lead.</p>
+</div></section>
+</div>
+
+<section><div class="wrap">
+  <a class="next-case" href="az360.html"><span>Next case study →</span><h3>AZ360: one sales engine for Allianz across Asia Pacific</h3></a>
+</div></section>
+</main>
+<footer>Nabila Fauziah · <a href="../index.html#contact">Get in touch</a></footer>
+<script src="../js/site.js"></script>
+</body>
+</html>

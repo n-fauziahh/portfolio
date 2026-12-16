@@ -1,33 +1,25 @@
-# Nabila Fauziah · Portfolio Presentation
+# Nabila Fauziah · Portfolio
 
-My UI/UX portfolio as an interactive HTML presentation, built with Claude Code.
-The look and content come from my Framer portfolio (nabilaportfolio.framer.website).
+My UI/UX portfolio website, built with Claude Code. The look comes from my Framer portfolio. The content is rewritten for storytelling.
 
-## Files
+## Structure
 
-- `index.html`: all slides and their content
-- `styles.css`: colors, fonts and layout
-- `deck.js`: slide navigation (keyboard, swipe, overview, zoom)
-- `assets/`: images, one folder per case study
+- `index.html`: homepage
+- `work/`: one page per case study
+- `css/site.css`: styles
+- `js/site.js`: small interactions (notes toggle, reading progress, image zoom)
+- `assets/`: images
+- `CONTENT-GUIDE.md`: how the story is structured, and how to keep writing
 
-## Present it
+## Presenting
 
-| Key | Action |
-| --- | --- |
-| `→` / `Space` | next slide |
-| `←` | previous slide |
-| `G` | overview of all slides |
-| `F` | fullscreen |
-| `Home` / `End` | first / last slide |
-
-Link to a slide with `#number`, for example `index.html#8`.
-To export a PDF, open the page in Chrome, print (Ctrl/Cmd + P), and choose **Save as PDF**.
+Yellow notes mark content still to write. Hide them with the **Notes** button, or add `?present` to the address (for example `index.html?present`).
 
 ## Edit and publish
 
 ```bash
 git pull
-# edit index.html, then:
+# edit the files, then:
 git add -A
 git commit -m "Update portfolio"
 git push

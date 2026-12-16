@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inspire App Homepage Redesign | Nabila Fauziah</title>
+<link rel="icon" href="../assets/brand/logo-nf.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<div class="progress"></div>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="../index.html" aria-label="Home"><img src="../assets/brand/logo-nf.png" alt=""></a>
+  <ul><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#about">About</a></li><li><a class="pill" href="../index.html#contact">Contact</a></li></ul>
+  <button class="notes-toggle" type="button">Notes on</button>
+</div></header>
+
+<main>
+<header class="case-hero wrap">
+  <a class="back" href="../index.html#work">← All work</a>
+  <h1>Redesigning a sales homepage around how financial advisors think</h1>
+  <p class="sub">End-to-end research for Allianz Indonesia’s Inspire App: from card sorting with 60 advisors to an AI-assisted analysis of 2,217 open answers after launch.</p>
+  <dl class="facts">
+    <div><dt>My role</dt><dd>Led the user research, with a UI designer</dd></div>
+    <div><dt>Company</dt><dd>Allianz Life Indonesia · Bancassurance</dd></div>
+    <div><dt>Year</dt><dd>2023</dd></div>
+    <div><dt>Tools</dt><dd>Kardsort, Casolysis, Python (BERT, WordCloud), Excel, Figma</dd></div>
+  </dl>
+  <p class="todo check">Your Framer page lists the tools as “Kardsort, Cas Maze, Phyton, Excel, Figma”, but the text mentions <b>Casolysis</b>. I used Casolysis and corrected “Phyton” to Python. Please confirm, and add the <b>timeline</b>.</p>
+  <nav class="toc" aria-label="On this page"><a href="#summary">Summary</a><a href="#context">Context</a><a href="#cardsort">Card sorting</a><a href="#competitors">Competitors</a><a href="#testing">Testing</a><a href="#learned">What advisors taught us</a><a href="#measure">Measuring</a><a href="#outcome">Outcome</a><a href="#reflection">Reflection</a></nav>
+  <figure class="cover-img"><img src="../assets/brand/thumb-homepage-redesign.webp" alt="Redesigned Inspire App homepage on an iPad"></figure>
+</header>
+
+<section id="summary"><div class="wrap">
+  <p class="eyebrow">In 30 seconds</p>
+  <div class="tldr">
+    <div><h3>The problem</h3><p>The homepage had no clear information architecture, so Financial Advisors struggled to move through their daily sales tasks.</p></div>
+    <div><h3>What I did</h3><p>Led research across the whole Double Diamond: card sorting, competitor evaluation, two tested concepts, then a post-launch evaluation with UEQ, meCUE and BERT.</p></div>
+    <div><h3>The outcome</h3><p>UEQ improved by 6.02% on average and usefulness by 9.68%. Three months after launch, 174 users rated usability 6.13 out of 7, and 57% of responses were positive.</p></div>
+  </div>
+</div></section>
+
+<div class="story">
+<section id="context"><div class="read">
+  <span class="kicker">Context</span>
+  <h2>A sales tool that advisors open every day</h2>
+  <p class="lead">Inspire App supports Allianz Indonesia’s Bancassurance team through the whole sales journey, from managing leads to after-sale service.</p>
+  <p>Its homepage is the first thing a Financial Advisor sees every morning. Early research showed the information architecture wasn’t built around their work, which made daily sales activity harder than it needed to be.</p>
+  <p>The goal: a homepage with a clear, research-based structure and visual hierarchy, optimised for sales activity, and better looking.</p>
+  <p class="todo">Add <b>why it mattered to the business</b>: how many advisors use the app? What did a slow or confusing homepage cost them (time, missed follow-ups)?</p>
+</div>
+<figure class="duo"><div><img src="../assets/homepage-redesign/01.webp" alt="Old Inspire App homepage" loading="lazy"><img src="../assets/homepage-redesign/02.webp" alt="New Inspire App homepage" loading="lazy"></div><figcaption>Before and after.</figcaption></figure>
+</section>
+
+<section id="cardsort"><div class="read">
+  <span class="kicker">Moment 1 · Card sorting</span>
+  <h2>Let advisors draw the map</h2>
+  <div class="decision">
+    <p class="label">Decision</p>
+    <p>Run an open card sort with no predefined categories, so the structure would come from advisors’ mental models, not ours.</p>
+  </div>
+  <p>Using Kardsort, I listed existing and potential Inspire features. <b>60 Financial Advisors</b> grouped them in whatever way made sense to them. I then analysed the results in Casolysis with average-link hierarchical clustering, producing a distance matrix and a dendrogram: features that sit closer together were grouped together more often.</p>
+</div>
+<figure class="duo"><div><img src="../assets/homepage-redesign/03.webp" alt="Card sorting dendrogram" loading="lazy"><img src="../assets/homepage-redesign/04.webp" alt="Resulting information architecture" loading="lazy"></div><figcaption>The dendrogram, and the information architecture it led to.</figcaption></figure>
+<div class="read"><p class="todo">Add <b>one surprise</b> from the card sort: a feature advisors grouped differently than the team expected. This is the “aha” moment of the story.</p></div>
+</section>
+
+<section id="competitors"><div class="read">
+  <span class="kicker">Moment 2 · Looking sideways</span>
+  <h2>What competitors do well, and where they fall short</h2>
+  <p>I reviewed competing apps for their key features, design style and visual appeal. The comparison showed patterns and gaps in the market, which I turned into concrete opportunities for Inspire.</p>
+</div>
+<figure class="shot"><img src="../assets/homepage-redesign/05.webp" alt="Opportunities identified from competitor review" loading="lazy"><figcaption>Opportunities from the competitor review.</figcaption></figure>
+</section>
+
+<section id="testing"><div class="read">
+  <span class="kicker">Moment 3 · Two concepts, tested fairly</span>
+  <h2>Testing two directions instead of defending one</h2>
+  <p>Combining the card sort and competitor insights, I worked with the UI designer on two alternative concepts.</p>
+  <div class="decision">
+    <p class="label">Decision</p>
+    <p>Test both concepts with real advisors, and counterbalance the order to reduce bias.</p>
+    <p>Six advisors took part. Half started with Concept 1 and half with Concept 2. After each, they rated it with the User Experience Questionnaire (UEQ), then chose a favourite and explained why.</p>
+  </div>
+</div>
+<figure class="duo"><div><img src="../assets/homepage-redesign/07.webp" alt="Design concept 1" loading="lazy"><img src="../assets/homepage-redesign/08.webp" alt="Design concept 2" loading="lazy"></div><figcaption>The two concepts tested with advisors.</figcaption></figure>
+<div class="read"><p class="todo">Add <b>which concept won and why</b>. Readers will wonder.</p></div>
+</section>
+
+<section id="learned"><div class="read">
+  <span class="kicker">Moment 4 · What advisors taught us</span>
+  <h2>The insight no one in the office would have guessed</h2>
+  <div class="finding"><p>Advisors often share their iPad with bank staff or customers. When others see their KPI scores, it can shape how the advisor is perceived. So they asked for a way to <b>hide KPIs</b> on the homepage.</p></div>
+  <p>Testing also showed two more needs:</p>
+  <ul>
+    <li>More detail on each customer’s submission status, including the reason behind it.</li>
+    <li>A way to compare fund performance with the IHSG (Indonesia Stock Exchange Composite Index).</li>
+  </ul>
+  <p>These insights decided which concept to take forward and how to refine it.</p>
+</div>
+<figure class="shot"><img src="../assets/homepage-redesign/09.webp" alt="Final homepage design" loading="lazy" style="width:min(100%, 420px);margin-inline:auto"><figcaption>The final design.</figcaption></figure>
+</section>
+
+<section id="measure"><div class="read">
+  <span class="kicker">Moment 5 · Measuring after launch</span>
+  <h2>Numbers to show the change, words to explain it</h2>
+  <p>To evaluate the new homepage, I combined three methods:</p>
+  <ul>
+    <li><b>UEQ before and after:</b> to measure change across five UX dimensions.</li>
+    <li><b>meCUE three months after launch:</b> 174 users (margin of error 5.6%), to understand perceived usefulness, usability, aesthetics, status and commitment.</li>
+    <li><b>BERT sentiment analysis and a word cloud:</b> on 2,217 responses to two open questions.</li>
+  </ul>
+  <div class="decision">
+    <p class="label">Decision</p>
+    <p>Use an AI model to classify 2,217 open answers, instead of tagging them by hand.</p>
+    <p><b>Why:</b> manual tagging is slow and open to human bias. BERT reads context and nuance, and I reported its accuracy (84.18%) so readers know how far to trust the result.</p>
+  </div>
+</div>
+<figure class="duo"><div><img src="../assets/homepage-redesign/13.webp" alt="BERT sentiment classification result" loading="lazy"><img src="../assets/homepage-redesign/15.webp" alt="Word cloud of positive adjectives" loading="lazy"></div><figcaption>Sentiment from BERT, and the adjectives advisors used most.</figcaption></figure>
+</section>
+
+<section id="outcome"><div class="read">
+  <span class="kicker">Outcome</span>
+  <h2>More useful, more usable, and a clear next step</h2>
+  <div class="metrics">
+    <div class="metric"><b>+6.02%</b><span>average UEQ improvement across five dimensions</span></div>
+    <div class="metric"><b>+9.68%</b><span>in usefulness, the largest gain</span></div>
+    <div class="metric"><b>6.13</b><span>meCUE usability (of 7); usefulness 6.09, visual appeal 6.12</span></div>
+    <div class="metric"><b>57%</b><span>positive responses; 25% neutral, 18% negative</span></div>
+  </div>
+  <p style="margin-top:28px">Advisors most often described the new homepage as <b>good, easier, attractive, complete and helpful</b>. The most common negative words were <b>long, slow and inflexible</b>, mostly about loading times and having to recreate a pipeline entry to fix a customer’s name. That gave the team a clear next step beyond the design itself.</p>
+  <p class="todo check">Your Framer page says <b>26% neutral</b> in one place and <b>25%</b> in another. 57 + 25 + 18 = 100, so I used 25%. Please confirm.</p>
+  <p class="todo">Add <b>what happened next</b>: was the loading issue fixed? Did the hide-KPI option ship?</p>
+</div></section>
+
+<section id="reflection"><div class="read">
+  <span class="kicker">Reflection</span>
+  <h2>Evidence made the team brave</h2>
+  <p>Using the full Double Diamond gave design, development and stakeholders the confidence to make bold, informed decisions. With user feedback at every stage, the Scrum and management teams trusted the process, and development moved forward with less resistance to change.</p>
+  <p>Combining numbers (UEQ, meCUE) with words (sentiment, adjectives) gave a fuller picture than either alone. And using AI for the open answers saved time while keeping the analysis consistent.</p>
+  <p class="todo">Add <b>what you would do differently</b> (for example: a larger usability test, or tracking a business metric such as daily active advisors).</p>
+</div></section>
+</div>
+
+<section><div class="wrap">
+  <a class="next-case" href="persona.html"><span>Next case study →</span><h3>Do personas carry our biases? A 2×2 experiment</h3></a>
+</div></section>
+</main>
+<footer>Nabila Fauziah · <a href="../index.html#contact">Get in touch</a></footer>
+<script src="../js/site.js"></script>
+</body>
+</html>

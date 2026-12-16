@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Research Repository | Nabila Fauziah</title>
+<link rel="icon" href="../assets/brand/logo-nf.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<div class="progress"></div>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="../index.html" aria-label="Home"><img src="../assets/brand/logo-nf.png" alt=""></a>
+  <ul><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#about">About</a></li><li><a class="pill" href="../index.html#contact">Contact</a></li></ul>
+  <button class="notes-toggle" type="button">Notes on</button>
+</div></header>
+
+<main>
+<header class="case-hero wrap">
+  <a class="back" href="../index.html#work">← All work</a>
+  <h1>From scattered notes to one source of truth: an AI research repository</h1>
+  <p class="sub">A pipeline I designed and built so CtrlChain’s interviews, whether they start as a Miro board, a note or an audio file, become clean and traceable data the whole team can analyse in Claude Code.</p>
+  <dl class="facts">
+    <div><dt>My role</dt><dd>Product Designer: designed and built the pipeline</dd></div>
+    <div><dt>Company</dt><dd>CtrlChain · Logistics &amp; Supply Chain</dd></div>
+    <div><dt>Year</dt><dd>2026</dd></div>
+    <div><dt>Tools</dt><dd>Claude Code, Python, Whisper, sentence-transformers (BERT), Obsidian, GitHub</dd></div>
+  </dl>
+  <p class="todo">Add <b>Timeline</b> and <b>who uses it</b> (how many researchers or designers?). Also confirm the role: did you build it alone?</p>
+  <nav class="toc" aria-label="On this page"><a href="#summary">Summary</a><a href="#problem">Problem</a><a href="#pipeline">Pipeline</a><a href="#rules">Rules</a><a href="#loop">Human in the loop</a><a href="#clustering">Clustering</a><a href="#outcome">Outcome</a><a href="#reflection">Reflection</a></nav>
+  <figure class="cover-img"><img src="../assets/brand/thumb-research-repository.webp" alt="Pipeline from raw sessions to an Obsidian view"></figure>
+</header>
+
+<section id="summary"><div class="wrap">
+  <p class="eyebrow">In 30 seconds</p>
+  <div class="tldr">
+    <div><h3>The problem</h3><p>User research for our transport management system was spread across Miro boards, notes and recordings. Every session was cleaned differently, so findings couldn’t be compared or traced back to a person.</p></div>
+    <div><h3>What I did</h3><p>Built one pipeline for every input, with strict cleaning rules, a review step for researchers, and semantic clustering across all sessions.</p></div>
+    <div><h3>The outcome</h3><p>22 sessions in one dataset, 381 insights each traceable to its exact source, and 10 themes no single session could have shown.</p></div>
+  </div>
+</div></section>
+
+<div class="story">
+<section id="problem"><div class="read">
+  <span class="kicker">The problem</span>
+  <h2>Research was piling up faster than we could make sense of it</h2>
+  <p class="lead">Interviews, demos and usability sessions were captured in completely different formats, and every researcher cleaned and tagged them their own way.</p>
+  <p>Findings stayed locked inside single sessions. There was no reliable way to compare themes across studies, or to trace an insight back to who said it. A misread sticky note or a loosely paraphrased quote could quietly distort the analysis.</p>
+  <p>When I audited how the team captured and analysed sessions, I found the core gap: <b>no shared, structured format</b> that every session could flow into, and <b>no agreed rules</b> for cleaning raw notes.</p>
+  <p class="todo">Add a <b>concrete moment</b> that shows the cost: a time two researchers reached different conclusions from the same data, or a quote nobody could trace. Stories stick; descriptions don’t.</p>
+</div></section>
+
+<section id="pipeline"><div class="read">
+  <span class="kicker">Moment 1 · One pipeline, three inputs</span>
+  <h2>Meet research where it already is</h2>
+  <div class="decision">
+    <p class="label">Decision</p>
+    <p>Accept research in whatever form it arrives, instead of asking researchers to change how they capture it.</p>
+    <p>A Miro export, an Obsidian note or a raw recording all go into the same pipeline. Audio is transcribed with Whisper and split by speaker, so even a recording becomes structured data without anyone retyping it.</p>
+  </div>
+  <p class="todo">Add the <b>why</b> and <b>trade-off</b> behind this decision. For example: “Changing everyone’s note-taking habits would have slowed adoption, so I made the pipeline do the extra work.” Is that what happened?</p>
+</div>
+<figure class="shot"><img src="../assets/research-repository/01.webp" alt="From raw session to synthesised insight: the end-to-end pipeline" loading="lazy"><figcaption>The end-to-end pipeline, run in Claude Code and stored in GitHub.</figcaption></figure>
+</section>
+
+<section id="rules"><div class="read">
+  <span class="kicker">Moment 2 · The rules</span>
+  <h2>Rules that keep the data honest</h2>
+  <p>The heart of the system is a small set of cleaning rules every session follows:</p>
+  <ul>
+    <li><b>Keep the original next to the clean version.</b> Each insight is stored with its exact wording, so nothing is paraphrased away.</li>
+    <li><b>Fix grammar, never meaning.</b> Only typos and grammar are corrected.</li>
+    <li><b>Know who said it.</b> Every insight carries participant details such as role, region and experience. Missing fields are marked, never left blank.</li>
+  </ul>
+  <p>Two principles hold it together:</p>
+  <div class="finding"><p><b>Garbage in, garbage out:</b> if a source is hard to read, the pipeline stops and asks instead of guessing.<br><b>Flag, never interpret:</b> when meaning is uncertain, a human decides.</p></div>
+</div>
+<figure class="shot"><img src="../assets/research-repository/02.webp" alt="One insight before and after cleaning" loading="lazy"><figcaption>One insight, before and after: the original wording is always one field away.</figcaption></figure>
+</section>
+
+<section id="loop"><div class="read">
+  <span class="kicker">Moment 3 · Human in the loop</span>
+  <h2>AI does the sorting, researchers make the calls</h2>
+  <p>Anything ambiguous is flagged, not interpreted. The pipeline produces a colour-coded review file where researchers resolve uncertain cases, confirm interpretations, and separate their own observations from what a participant actually said, so interviewer comments never leak into participant data.</p>
+  <p>A session is finalised and versioned only after every flag is resolved, which keeps a clear history of how each insight was handled.</p>
+</div>
+<figure class="shot"><img src="../assets/research-repository/03.webp" alt="Review file with flagged insights for researchers" loading="lazy"><figcaption>The review file: flagged insights wait for a researcher’s decision.</figcaption></figure>
+</section>
+
+<section id="clustering"><div class="read">
+  <span class="kicker">Moment 4 · Finding the themes</span>
+  <h2>Grouping insights by meaning, not by words</h2>
+  <p>Cleaned insights are embedded and clustered with a sentence-transformer model (all-MiniLM-L6-v2). It groups insights by what they mean across every session, rather than by the exact words people used. Running it again after each new session keeps the themes sharp as the dataset grows.</p>
+  <p class="todo">This is the most interesting part for a design lead, and it is missing: <b>what did the 10 themes tell you?</b> Name one or two themes and one product decision they changed. That turns a tool story into an impact story.</p>
+</div>
+<figure class="shot"><img src="../assets/research-repository/04.webp" alt="381 insights grouped into 10 themes" loading="lazy"><figcaption>381 insights from 22 sessions, grouped into 10 themes.</figcaption></figure>
+</section>
+
+<section id="outcome"><div class="read">
+  <span class="kicker">Outcome</span>
+  <h2>One shared, traceable source of truth</h2>
+  <div class="metrics">
+    <div class="metric"><b>22</b><span>research sessions unified into one dataset</span></div>
+    <div class="metric"><b>381</b><span>insights cleaned, tagged and clustered</span></div>
+    <div class="metric"><b>10</b><span>themes surfaced across all studies</span></div>
+  </div>
+  <p style="margin-top:28px">The repository lives in GitHub. Researchers run the pipeline by opening the folder in Claude Code and asking it, in plain language, to process a session. It syncs to Obsidian, so any designer can read the synthesis without touching code. Every new session strengthens the shared analysis instead of fragmenting it. The clusters also feed persona creation.</p>
+  <p class="todo">Add <b>before vs. after</b> for the team: how long did synthesis take before, and now? Or how many teammates now use it?</p>
+</div></section>
+
+<section id="reflection"><div class="read">
+  <span class="kicker">Reflection</span>
+  <h2>Synthesis is only as good as the data under it</h2>
+  <p>Standardising how sessions are captured and cleaned, and being willing to stop and ask when something is unclear, matters far more than any clever analysis on top. Models like sentence-transformers only produce useful themes because the foundation underneath is trustworthy.</p>
+  <p>Standardising research isn’t about removing the researcher. It gives every researcher the same reliable foundation to build on.</p>
+  <p class="todo">Add <b>what you would improve next</b> (for example: limits of the model, sessions it still struggles with).</p>
+  <blockquote>“Without data, you’re just another person with an opinion.”<cite>W. Edwards Deming, statistician</cite></blockquote>
+</div></section>
+</div>
+
+<section><div class="wrap">
+  <a class="next-case" href="inspire-app.html"><span>Next case study →</span><h3>Redesigning a sales homepage around how financial advisors think</h3></a>
+</div></section>
+</main>
+<footer>Nabila Fauziah · <a href="../index.html#contact">Get in touch</a></footer>
+<script src="../js/site.js"></script>
+</body>
+</html>

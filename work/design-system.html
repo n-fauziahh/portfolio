@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Booking.com Design System Rebuild | Nabila Fauziah</title>
+<link rel="icon" href="../assets/brand/logo-nf.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<div class="progress"></div>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="../index.html" aria-label="Home"><img src="../assets/brand/logo-nf.png" alt=""></a>
+  <ul><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#about">About</a></li><li><a class="pill" href="../index.html#contact">Contact</a></li></ul>
+  <button class="notes-toggle" type="button">Notes on</button>
+</div></header>
+
+<main>
+<header class="case-hero wrap">
+  <a class="back" href="../index.html#work">← All work</a>
+  <h1>Rebuilding Booking.com’s design system, from the tokens up</h1>
+  <p class="sub">A bootcamp project where I audited Booking.com’s interface, then rebuilt its foundations: tokens, components, interaction states and governance.</p>
+  <dl class="facts">
+    <div><dt>My role</dt><dd>Solo designer</dd></div>
+    <div><dt>Context</dt><dd>Memorisely Design System Bootcamp</dd></div>
+    <div><dt>Year</dt><dd>2025</dd></div>
+    <div><dt>Tools</dt><dd>Figma</dd></div>
+  </dl>
+  <p class="muted" style="margin-top:20px;font-size:16px">A learning project. I am not affiliated with Booking.com.</p>
+  <p class="todo">Confirm you worked <b>alone</b>, and add the <b>timeline</b>. Being upfront that this is a bootcamp project builds trust with senior readers; the quality of your thinking is what they look for here.</p>
+  <nav class="toc" aria-label="On this page"><a href="#summary">Summary</a><a href="#audit">Audit</a><a href="#tokens">Tokens</a><a href="#components">Components</a><a href="#states">States &amp; docs</a><a href="#governance">Governance</a><a href="#reflection">Reflection</a></nav>
+  <figure class="cover-img"><img src="../assets/designsystem/01.gif" alt="Redesigned Booking.com interface"></figure>
+</header>
+
+<section id="summary"><div class="wrap">
+  <p class="eyebrow">In 30 seconds</p>
+  <div class="tldr">
+    <div><h3>The problem</h3><p>An audit showed incomplete and overlapping interaction states (the primary button’s hover and active states looked the same), tight spacing and a small border radius that felt dated.</p></div>
+    <div><h3>What I did</h3><p>Ran an interface inventory, rebuilt the tokens from primitives to semantic aliases, restructured components for light and dark mode, and set up governance.</p></div>
+    <div><h3>The outcome</h3><p>Three refined atomic components, mode switching through semantic variables, documented interaction states, and a decision process for growing the system.</p></div>
+  </div>
+</div></section>
+
+<div class="story">
+<section id="audit"><div class="read">
+  <span class="kicker">Moment 1 · The audit</span>
+  <h2>Small inconsistencies, big confusion</h2>
+  <p class="lead">Before changing anything, I looked at what existed: an interface inventory, plus a review of the front-end implementation.</p>
+  <p>Many interaction states were missing or overlapped. The clearest example: the primary button’s hover and active states looked identical, which made the interface less clear for users. Tight spacing and a small border radius made the layout feel cramped and dated.</p>
+</div>
+<figure class="duo"><div><img src="../assets/designsystem/02.webp" alt="Active state darkened for clearer distinction" loading="lazy"><img src="../assets/designsystem/03.webp" alt="Hover state with a muted background" loading="lazy"></div><figcaption>Making active and hover states clearly different.</figcaption></figure>
+</section>
+
+<section id="tokens"><div class="read">
+  <span class="kicker">Moment 2 · Tokens</span>
+  <h2>Getting the foundation right first</h2>
+  <div class="decision">
+    <p class="label">Decision</p>
+    <p>Rebuild the tokens before touching any component: raw values become primitives, and primitives become semantic aliases.</p>
+    <p><b>Why:</b> every component depends on them. Decisions made here keep the system consistent and make light and dark mode possible.</p>
+  </div>
+  <p>To choose a structure and naming, I benchmarked other design systems through the Component Gallery and adopted common best practices.</p>
+</div>
+<figure class="shot"><img src="../assets/designsystem/11.webp" alt="From raw values to primitives to semantic aliases" loading="lazy"><figcaption>From raw value to primitive to semantic alias.</figcaption></figure>
+<figure class="duo"><div><img src="../assets/designsystem/04.webp" alt="Primitive colour variables" loading="lazy"><img src="../assets/designsystem/05.webp" alt="Semantic variables with light and dark modes" loading="lazy"></div><figcaption>Primitive variables (left) and semantic variables with light and dark modes (right).</figcaption></figure>
+</section>
+
+<section id="components"><div class="read">
+  <span class="kicker">Moment 3 · Components</span>
+  <h2>Components that adapt, without breaking</h2>
+  <p>I redesigned atomic and molecule components and linked them to semantic aliases in both modes. Variants use boolean toggles, instance swaps and mode-specific settings.</p>
+  <p>For easier content updates, I used nested properties and text variables. When a component needed its own styling, I created component-specific tokens, keeping the system consistent but flexible.</p>
+</div>
+<figure class="duo"><div><img src="../assets/designsystem/06.webp" alt="Card component variants" loading="lazy"><img src="../assets/designsystem/07.webp" alt="Date picker component variants" loading="lazy"></div><figcaption>Card and picker variants across states and modes.</figcaption></figure>
+</section>
+
+<section id="states"><div class="read">
+  <span class="kicker">Moment 4 · States and documentation</span>
+  <h2>Predictable behaviour, written down</h2>
+  <p>I defined consistent hover, active and disabled states, and documented each component with guidelines and property definitions, so it is implemented the same way every time.</p>
+</div>
+<figure class="duo"><div><img src="../assets/designsystem/08.webp" alt="Card anatomy documentation" loading="lazy"><img src="../assets/designsystem/12.webp" alt="Button states" loading="lazy"></div><figcaption>Component anatomy and the full set of button states.</figcaption></figure>
+</section>
+
+<section id="governance"><div class="read">
+  <span class="kicker">Moment 5 · Governance</span>
+  <h2>A system that can grow without falling apart</h2>
+  <p>I adapted Brad Frost’s design system governance process into a clear workflow for creating and updating components, so a team can keep the system consistent as it scales.</p>
+  <p class="todo">Add a <b>short example</b> of the governance flow: what happens when a designer asks for a new component?</p>
+</div>
+<figure class="shot"><img src="../assets/designsystem/10.webp" alt="Design system token hierarchy" loading="lazy"><figcaption>The token hierarchy behind the system.</figcaption></figure>
+</section>
+
+<section id="reflection"><div class="read">
+  <span class="kicker">Reflection</span>
+  <h2>Like building a house, one brick at a time</h2>
+  <p>There is no single formula for a design system, but an interface inventory and a gap analysis are essential when refining one that exists.</p>
+  <p>For me, building a design system is like building a house: you need a solid foundation and the patience to lay each brick with precision. Skip one, and the structure suffers. That’s why decisions about tokens and variables come first.</p>
+  <p class="todo">Add <b>how you use this today</b>, for example in your work at CtrlChain. It turns a learning project into proof of a skill you apply.</p>
+</div></section>
+</div>
+
+<section><div class="wrap">
+  <a class="next-case" href="designops-ai.html"><span>Back to the first case study →</span><h3>35 skills and no map: bringing focus to a design team’s AI workflow</h3></a>
+</div></section>
+</main>
+<footer>Nabila Fauziah · <a href="../index.html#contact">Get in touch</a></footer>
+<script src="../js/site.js"></script>
+</body>
+</html>
