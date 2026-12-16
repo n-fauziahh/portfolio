@@ -6,23 +6,23 @@
   var SHOTS = {
     'trip-planner': { img: 'trip-planner', url: 'prototype/?tab=phase-3&sub=trip-planner', cap: '<b>Trip Planner.</b> Unavailable vehicles show a hatched block with the reason: cleaning, maintenance, inactive.' },
     'trip-overview': { img: 'trip-overview', url: 'prototype/?tab=phase-3&sub=trip-planner', cap: '<b>Assign resources.</b> Opening a trip shows each stop and the vehicle, trailer and driver assigned to it.' },
-    'trips': { img: 'trips', url: 'prototype/?tab=phase-3&sub=trip-actions', cap: '<b>Trips list.</b> The entry point for trip actions, where assignment warnings appear.' },
+    'trips': { img: 'trips', url: 'prototype/?tab=phase-3&sub=trip-actions', cap: '<b>Trips list.</b> Where planners start trip actions.' },
     'driver-info': { img: 'driver-info', url: 'prototype/?tab=phase-4&sub=driver-information', cap: '<b>Driver details.</b> Status, active period and working hours for every driver, in one table.' },
     'leave-requests': { img: 'leave-requests', url: 'prototype/?tab=phase-4&sub=manager', cap: '<b>Leave requests.</b> Pending requests sit beside the timeline. A warning icon marks the ones that clash with work.' },
-    'leave-warning': { img: 'leave-warning', url: 'prototype/?tab=phase-4&sub=manager', cap: '<b>The warning (v10).</b> One message, numbers never names, and it never blocks approval.' },
+    'leave-warning': { img: 'leave-warning', url: 'prototype/?tab=phase-4&sub=manager', cap: '<b>The warning (v10).</b> Before approving, the manager sees the driver’s planned trips, and how many others are already on leave.' },
     'add-event': { img: 'add-event', url: 'prototype/?tab=phase-4&sub=manager', cap: '<b>Add event.</b> Mark a driver unavailable for a period, once or repeating.' },
-    'driving-hours': { img: 'driving-hours', url: 'prototype/?tab=phase-6&sub=trip-planner', cap: '<b>Driving hours (early design).</b> Handed over to a teammate to continue.' },
-    'select-driver': { img: 'select-driver', url: 'prototype/?tab=phase-7&sub=trip-details', cap: '<b>Select driver (early design).</b> Recommendations, handed over to a teammate.' },
+    'driving-hours': { img: 'driving-hours', url: 'prototype/?tab=phase-6&sub=trip-planner', cap: '<b>Driving hours.</b> My early design, now being improved by a team member.' },
+    'select-driver': { img: 'select-driver', url: 'prototype/?tab=phase-7&sub=trip-details', cap: '<b>Select driver.</b> My early design for recommendations, now being improved by a team member.' },
     'team-availability': { img: 'team-availability', url: 'prototype/?tab=phase-8&sub=team-manager', cap: '<b>Team availability.</b> The same logic for office staff: planners, operators, managers.' }
   };
   var PHASES = [
     { n: 1, t: 'Fleet per subgroup', s: ['tech', 'Tech only'], flows: [['Fleet refactor', null]] },
     { n: 2, t: 'Fleet foundations', s: ['done', 'Design done'], flows: [['Carrier groups', null], ['New fleet menu', null]] },
     { n: 3, t: 'Basic availability', s: ['done', 'Design done'], flows: [['Trip Planner', 'trip-planner'], ['Assign resources', 'trip-overview'], ['Trip actions', 'trips']] },
-    { n: 4, t: 'Richer driver availability', s: ['design', 'Ready for dev'], flows: [['Driver details', 'driver-info'], ['Leave requests', 'leave-requests'], ['Leave warning', 'leave-warning'], ['Add event', 'add-event']] },
-    { n: 5, t: 'Driving hours integration', s: ['up', 'Blocked'], flows: [['Not designed yet', null]] },
-    { n: 6, t: 'Driving hours in planning', s: ['hand', 'Handed over'], flows: [['Trip Planner', 'driving-hours']] },
-    { n: 7, t: 'Resource recommendations', s: ['hand', 'Handed over'], flows: [['Select driver', 'select-driver']] },
+    { n: 4, t: 'Richer driver availability', s: ['design', 'In design'], flows: [['Driver details', 'driver-info'], ['Leave requests', 'leave-requests'], ['Leave warning', 'leave-warning'], ['Add event', 'add-event']] },
+    { n: 5, t: 'Driving hours integration', s: ['up', 'Upcoming'], flows: [['Not designed yet', null]] },
+    { n: 6, t: 'Driving hours in planning', s: ['design', 'In design'], flows: [['Trip Planner', 'driving-hours']] },
+    { n: 7, t: 'Resource recommendations', s: ['design', 'In design'], flows: [['Select driver', 'select-driver']] },
     { n: 8, t: 'Office staff availability', s: ['done', 'Design done'], flows: [['Team availability', 'team-availability']] }
   ];
 

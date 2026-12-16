@@ -116,7 +116,11 @@
   <h2 class="short">Planners see who can’t take a trip, right where they assign it</h2>
   <figure class="exhibit">
     <p class="ex-n">Where it lives</p>
-    <p class="ex-t">I drew two options for where it could live. The final menu takes the best of both.</p>
+    <p class="ex-t">I drew two places the feature could live. The final menu combines parts of both.</p>
+    <div class="ia">
+      <figure><a href="../assets/resource-availability/ia-alt1.webp" target="_blank" rel="noopener" title="Open full size"><img src="../assets/resource-availability/ia-alt1.webp" alt="Information architecture alternative 1: availability set inside the Trip Planner and the fleet lists" loading="lazy"></a><span class="tag">Alternative 1</span><p>Availability is set inside the Trip Planner. Fleet admin stays where it is.</p></figure>
+      <figure><a href="../assets/resource-availability/ia-alt2.webp" target="_blank" rel="noopener" title="Open full size"><img src="../assets/resource-availability/ia-alt2.webp" alt="Information architecture alternative 2: a new Resource Availability menu next to the Trip Planner" loading="lazy"></a><span class="tag">Alternative 2</span><p>A new Resource Availability menu next to the Trip Planner.</p></figure>
+    </div>
     <p class="tag" style="margin:16px 0 8px">Final · built in v10</p>
     <div class="iaf" role="img" aria-label="Final structure: Resource Management inside the Enterprise menu, holding drivers, vehicles and trailers, and their availability; the Trip Planner shows availability.">
       <div class="col"><p class="root">Enterprise menu</p>
@@ -134,7 +138,7 @@
       </div>
     </div>
     <p class="why"><b>Why a mix:</b> management asked that every resource, team members included, be managed in one place.</p>
-    <p class="ex-s">Source: my research report and Figma (May 2026), and the v10 prototype. <a href="brd-to-ia.html#ia">See both options →</a></p>
+    <p class="ex-s">Source: my research report and Figma (May 2026), and the v10 prototype. <a href="brd-to-ia.html#ia">See why →</a></p>
   </figure>
   <figure class="exhibit">
     <p class="ex-n">The screen</p>
@@ -153,18 +157,17 @@
     <p class="ex-s">Source: prototype v10. Names, companies and places are made up.</p>
   </figure>
   <figure class="exhibit" id="tour">
-    <p class="ex-n">The real prototype</p>
-    <p class="ex-t">One link for developers. The panel on the right walks through all eight phases.</p>
-    <div class="browser">
-      <div class="bar-top"><i></i><i></i><i></i><span>Resource Availability · Trip Planner</span><b>v10</b></div>
-      <img src="../assets/resource-availability/stages-drawer.webp" alt="The Resource Availability prototype on the Trip Planner screen, with the Stages drawer open on the right. The drawer shows What’s New for version 10, then each phase with its status and flows." loading="lazy">
+    <p class="ex-n">Click through it</p>
+    <p class="ex-t">One link for developers. Pick a flow, just like in the prototype’s Stages panel.</p>
+    <div class="tour">
+      <div class="stages" aria-label="Phases and flows"></div>
+      <div>
+        <div class="browser"><div class="bar-top"><i></i><i></i><i></i><span>resource-availability/prototype/</span><b>v10</b></div>
+          <div class="scr"><img src="../assets/resource-availability/trip-planner.webp" alt="" loading="lazy"></div></div>
+        <p class="tour-cap" aria-live="polite"></p>
+      </div>
     </div>
-    <ul class="callouts">
-      <li><b>What’s New</b> opens the latest release notes.</li>
-      <li><b>Each phase has a status</b>, from Design done to Upcoming.</li>
-      <li><b>Each flow is a link</b>, so everyone gives feedback on the same screen.</li>
-    </ul>
-    <p class="ex-s">Source: prototype v10, 4 Nov 2026. Names are made up. A team member built the drawer. What’s in it is mine.</p>
+    <p class="ex-s">Screens from prototype v10, 4 Nov 2026. Names, companies and places are made up. Greyed flows aren’t designed yet, or have no screen. A team member built the Stages panel. The phases and screens are mine.</p>
   </figure>
   <figure class="exhibit" id="how-built">
     <p class="ex-n">How I build it</p>
@@ -230,6 +233,17 @@
       <div class="col"><h5><span class="ic hand" aria-hidden="true">↗</span>Other</h5><div class="card"><b>Phases 6–7</b><span>My first design, now improved by a team member</span></div><div class="card"><b>Phase 1</b><span>Technical only, no screens</span></div></div>
     </div>
     <p class="ex-s">Source: the phase list in the prototype, 4 Nov 2026.</p>
+  </figure>
+  <figure class="exhibit" id="figma">
+    <p class="ex-n">In Figma</p>
+    <p class="ex-t">The same screens in Figma, with a note for developers beside each part</p>
+    <img src="../assets/resource-availability/figma-annotated.webp" alt="Figma frame of the Availability Details drawer, with numbered markers 1 to 4 on its parts and a note card for each marker on the right" loading="lazy" style="border-radius:12px;border:1px solid var(--line)">
+    <ul class="callouts">
+      <li><b>Built with /prototype-to-figma</b>, from the team’s real Figma components, not redrawn by hand.</li>
+      <li><b>Numbered markers</b> sit on the real elements. The note beside each one says what it shows and why.</li>
+      <li><b>Notes link to the next frame</b>, so anyone can follow the flow, with or without a Dev Mode seat.</li>
+    </ul>
+    <p class="ex-s">Source: my Figma file for Resource Availability, Nov 2026. A team member built the skill. The frames and notes are mine.</p>
   </figure>
 </div></section>
 
