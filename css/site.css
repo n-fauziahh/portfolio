@@ -203,7 +203,8 @@ blockquote cite { display: block; margin-top: 10px; font: 400 15px var(--text); 
 .todo::before { content: "✎ To write · "; font-weight: 600; }
 .todo.check::before { content: "⚠ Check · "; }
 .todo ul { margin-top: 6px; padding-left: 20px; }
-body.hide-notes .todo { display: none; }
+.todo { display: none; }
+body.show-notes .todo { display: block; }
 
 /* ---------- motion ---------- */
 .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .7s ease; }

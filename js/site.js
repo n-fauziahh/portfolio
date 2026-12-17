@@ -1,6 +1,6 @@
 {
   // Drafting notes are hidden. Add ?notes to the URL to see them while editing.
-  document.body.classList.toggle('hide-notes', !new URLSearchParams(location.search).has('notes'));
+  document.body.classList.toggle('show-notes', new URLSearchParams(location.search).has('notes'));
 
   // Nav border + reading progress
   const nav = document.querySelector('.nav');
