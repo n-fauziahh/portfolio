@@ -670,3 +670,4 @@ section{padding:clamp(56px,8vw,104px) 0}
 .skillset a:hover{text-decoration:underline}
 @media (max-width:1000px){.skillset{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:600px){.skillset{grid-template-columns:1fr}}
+.career i{display:block;font-style:normal;font-size:14px;color:var(--muted);margin-top:2px}
