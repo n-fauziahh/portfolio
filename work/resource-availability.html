@@ -47,34 +47,29 @@
 <section id="setup"><div class="wrap">
   <figure class="exhibit">
     <p class="ex-n">The setup</p>
-    <p class="ex-t">Before prototyping: what a designer needs in their workspace</p>
-    <div class="setup">
-      <div class="su-g">
-        <p class="su-h">Get once</p>
-        <ol>
-          <li><b>The team’s prototype repo</b><span>One shared folder on GitHub with every prototype. Everything below lives inside it.</span></li>
-          <li><b>Claude Code, opened in that folder</b><span>It picks up the team’s rules and guides by itself. Nothing to paste.</span></li>
-        </ol>
+    <p class="ex-t">Before prototyping: the designer’s workspace</p>
+    <div class="ws" role="img" aria-label="Two steps: clone the team's prototype repo from GitHub once, then open Claude Code at the top of the folder. Inside the folder, Claude reads the house rules, a safety hook and the skills. The page is made from the product's real styles and ready-made parts, and my prototype uses both.">
+      <div class="ws-steps">
+        <div class="ws-s"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9"/><path d="M12 11v9M9 17l3 3 3-3"/></svg><b>1. Clone the repo</b><i>from GitHub, once</i></div>
+        <span class="ws-ar">↓</span>
+        <div class="ws-s"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg><b>2. Open Claude Code</b><i>at the top of the folder</i></div>
       </div>
-      <div class="su-g">
-        <p class="su-h">Already in the repo</p>
-        <ol start="3">
-          <li><b>Real product styles</b><span>The developers export the product’s own CSS: 314 components, 492 tokens, 252 icons. So a prototype looks like the real product.</span></li>
-          <li><b>Ready-made parts</b><span>The app frame, side drawers and forms that every prototype reuses. A new prototype doesn’t start from a blank page.</span></li>
-          <li><b>House rules for Claude</b><span>A CLAUDE.md file Claude reads every session. Use the real styles, keep the agreed column names, describe every flow, never work on the live version.</span></li>
-          <li><b>A safety net</b><span>A small script (a hook) that blocks Claude from saving changes straight to the live version.</span></li>
-          <li><b>Step-by-step guides (skills)</b><span>Claude follows them when I ask: build a prototype, save a new version, copy screens to Figma. The journey below shows where I used each one.</span></li>
-        </ol>
+      <div class="ws-f">
+        <p class="ws-tab">prototype repo/</p>
+        <p class="ws-row">Claude reads</p>
+        <div class="ws-tiles"><div class="ws-t"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg><b>House rules</b><code>CLAUDE.md</code></div><div class="ws-t"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><b>Safety net</b><code>hook</code></div><div class="ws-t"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 7h6"/></svg><b>Guides</b><code>skills</code></div></div>
+        <p class="ws-row">The page is made of</p>
+        <div class="ws-tiles"><div class="ws-t"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="18" rx="2"/><path d="M10 8l5-4 5 5-10 10"/><circle cx="6.5" cy="17" r="1"/></svg><b>Real styles</b><code>design-system/</code></div><div class="ws-t"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/><rect x="8" y="3" width="8" height="8" rx="1"/></svg><b>Ready parts</b><code>_shared/</code></div><div class="ws-t me"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 9v11"/></svg><b>My prototype</b><code>resource-availability/</code></div></div>
       </div>
     </div>
-    <p class="ex-s">Source: the team’s prototype repo, Aug–Nov 2026. The setup is the team’s work. I added 5 of the house rules, from problems I hit while prototyping.</p>
+    <p class="ex-s">Source: the team’s prototype repo, Aug–Nov 2026. The setup is the team’s. I added 5 of the house rules.</p>
   </figure>
 </div></section>
 
 <section id="journey"><div class="wrap">
   <figure class="exhibit">
     <p class="ex-n">The journey</p>
-    <p class="ex-t">What I did at each stage, and the skills that helped</p>
+    <p class="ex-t">Four stages, and the skills I used in each. The details follow below.</p>
     <div class="svg-scroll"><svg viewBox="0 0 1000 300" role="img" aria-labelledby="dd-t dd-d">
       <title id="dd-t">Double Diamond for Resource Availability</title>
       <desc id="dd-d">Two diamonds. Discover and Define form the first, ending in a framed problem. Develop and Deliver form the second, ending in design versions ready for development. A loop arrow runs from Deliver back to Develop for usability testing.</desc>
@@ -99,23 +94,19 @@
     </svg></div>
     <div class="dd-phases">
       <div class="dd-phase" style="--ph:#6f8fe0">
-        <h4><a href="brd-to-ia.html">Discover</a></h4><p class="q">What does the business ask, and what do planners do today?</p>
-        <ul><li>Read the BRD: 42 requirements, 19 need design, 12 questions</li><li>Interview with 2 transport planners in Poland</li><li><a href="research-repository.html"><span class="skill">/research-analysis</span></a><br>turns the recording into clean, flagged insights</li></ul>
+        <h4><a href="brd-to-ia.html">Discover</a></h4><p class="dd-k"><a href="research-repository.html"><span class="skill">/research-analysis</span></a></p>
       </div>
       <div class="dd-phase" style="--ph:#4a6fd6">
-        <h4><a href="research-repository.html">Define</a></h4><p class="q">Which problem do we solve first?</p>
-        <ul><li><span class="skill">BERT clustering</span><br>places 24 insights in the team’s shared themes</li><li>The problem to solve first: planners can’t see who is unavailable while they plan trips. So we show it in the planner, as a blocked period with the reason.</li></ul>
+        <h4><a href="research-repository.html">Define</a></h4><p class="dd-k"><span class="skill">BERT clustering</span></p>
       </div>
       <div class="dd-phase" style="--ph:#3e93cf">
-        <h4><a href="#solution">Develop</a></h4><p class="q">What could it look like, in our real components?</p>
-        <ul><li><a href="prototype-workflow.html"><span class="skill">/prototype</span></a><br>builds HTML on the real design system</li><li><a href="ux-checks.html"><span class="skill">/ux-writing</span></a><br>checks the copy against the team’s rules</li><li><a href="prototype-workflow.html"><span class="skill">/prototype-to-figma</span></a><br>keeps the Figma frames in step</li></ul>
+        <h4><a href="#solution">Develop</a></h4><p class="dd-k"><a href="prototype-workflow.html"><span class="skill">/prototype</span></a> <a href="ux-checks.html"><span class="skill">/ux-writing</span></a> <a href="prototype-workflow.html"><span class="skill">/prototype-to-figma</span></a></p>
       </div>
       <div class="dd-phase" style="--ph:#2b7fb8">
-        <h4><a href="#delivery">Deliver</a></h4><p class="q">Can developers build it, and do planners get it?</p>
-        <ul><li><a href="prototype-workflow.html#handover"><span class="skill">/prototype-commit</span></a><br>writes the version and publishes</li><li>Usability test in Lyssna, 8 tasks</li></ul>
+        <h4><a href="#delivery">Deliver</a></h4><p class="dd-k"><a href="prototype-workflow.html#handover"><span class="skill">/prototype-commit</span></a></p>
       </div>
     </div>
-    <p class="ex-s">Source: my research notes and the release notes, May–Nov 2026. <span class="skill">/research-analysis</span> and <span class="skill">/ux-writing</span> are mine. The prototype skills are the team’s.</p>
+    <p class="ex-s">Source: my research notes and the release notes, May–Nov 2026. /research-analysis and /ux-writing are mine. The prototype skills are the team’s.</p>
   </figure>
   <p class="todo check">I placed BERT clustering under Define. Check that matches how you used it on this project (the Poland session was clustered into the shared dataset).</p>
 </div></section>
