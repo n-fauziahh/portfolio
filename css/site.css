@@ -707,3 +707,8 @@ section{padding:clamp(56px,8vw,104px) 0}
 .wp-s code{display:block;margin-top:8px;font-size:12px;color:#1d4fa3;background:#eef3fd;border-radius:6px;padding:4px 6px;overflow-wrap:anywhere}
 .wp-s:last-child{border:2px dashed var(--blue)}
 @media (max-width:760px){.wp{grid-template-columns:minmax(0,1fr)}.wp .ws-ar{transform:rotate(90deg);justify-self:center}}
+.dd-phase .dd-w{margin:2px 0 10px;font-size:14.5px;line-height:1.4;color:var(--ink-2)}
+.dd-phase ul.dd-sk{gap:8px}
+.dd-sk li{display:grid;gap:3px;justify-items:start}
+.dd-sk li span{font-size:13.5px;color:var(--muted);line-height:1.35}
+.dd-sk .skill{font-size:12.5px;margin:0}
