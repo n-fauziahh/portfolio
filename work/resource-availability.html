@@ -47,16 +47,25 @@
 <section id="setup"><div class="wrap">
   <figure class="exhibit">
     <p class="ex-n">The setup</p>
-    <p class="ex-t">What I built on: four layers the team keeps in the prototype repo, under every skill I used</p>
-    <div class="stackup">
-      <div class="su-top"><b>Skills</b><span>The recipes I call for one task: <span class="skill">/prototype</span>, <span class="skill">/prototype-commit</span>, <span class="skill">/prototype-to-figma</span>. The journey below shows where I used each one.</span></div>
-      <div class="su-on">Always on. Nobody has to call these.</div>
-      <div class="su-pair">
-        <div><b>House rules</b><i>CLAUDE.md</i><span>Claude reads it at the start of every session. Use the real design system, keep the agreed column names, document every flow, never build on main.</span></div>
-        <div><b>Safety net</b><i>A hook</i><span>A small script that runs before every command Claude runs. It blocks a commit on main, because main is the live site.</span></div>
+    <p class="ex-t">Before prototyping: what a designer needs in their workspace</p>
+    <div class="setup">
+      <div class="su-g">
+        <p class="su-h">Get once</p>
+        <ol>
+          <li><b>The team’s prototype repo</b><span>One shared folder on GitHub with every prototype. Everything below lives inside it.</span></li>
+          <li><b>Claude Code, opened in that folder</b><span>It picks up the team’s rules and guides by itself. Nothing to paste.</span></li>
+        </ol>
       </div>
-      <div><b>Shared parts</b><i>_shared/</i><span>The pieces every prototype reuses, like the app frame, side drawers, forms, the Stages drawer and the version log. A component map translates the developers’ Angular components into the HTML a prototype must use.</span></div>
-      <div class="su-base"><b>Design system</b><i>The product’s real CSS</i><span>Exported by the frontend developers from the product code: 314 components, 492 tokens, 252 icons. The prototype links it directly, so it looks like the real product and developers see their own components.</span></div>
+      <div class="su-g">
+        <p class="su-h">Already in the repo</p>
+        <ol start="3">
+          <li><b>Real product styles</b><span>The developers export the product’s own CSS: 314 components, 492 tokens, 252 icons. So a prototype looks like the real product.</span></li>
+          <li><b>Ready-made parts</b><span>The app frame, side drawers and forms that every prototype reuses. A new prototype doesn’t start from a blank page.</span></li>
+          <li><b>House rules for Claude</b><span>A CLAUDE.md file Claude reads every session. Use the real styles, keep the agreed column names, describe every flow, never work on the live version.</span></li>
+          <li><b>A safety net</b><span>A small script (a hook) that blocks Claude from saving changes straight to the live version.</span></li>
+          <li><b>Step-by-step guides (skills)</b><span>Claude follows them when I ask: build a prototype, save a new version, copy screens to Figma. The journey below shows where I used each one.</span></li>
+        </ol>
+      </div>
     </div>
     <p class="ex-s">Source: the team’s prototype repo, Aug–Nov 2026. The setup is the team’s work. I added 5 of the house rules, from problems I hit while prototyping.</p>
   </figure>
