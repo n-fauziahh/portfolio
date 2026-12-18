@@ -672,3 +672,19 @@ section{padding:clamp(56px,8vw,104px) 0}
 @media (max-width:1000px){.skillset{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:600px){.skillset{grid-template-columns:1fr}}
 .career i{display:block;font-style:normal;font-size:14px;color:var(--muted);margin-top:2px}
+
+/* setup layers on the RA page */
+.stackup{display:grid;gap:8px}
+.stackup>div{display:grid;grid-template-columns:minmax(120px,170px) minmax(0,1fr);gap:4px 20px;align-items:start;background:#eef2fc;border-radius:10px;padding:14px 18px}
+.stackup b{font:600 16px var(--display)}
+.stackup i{font-style:normal;font-size:13px;color:var(--muted);grid-column:1}
+.stackup span{grid-column:2;grid-row:1/span 2;font-size:15.5px;line-height:1.5}
+.stackup .su-top{background:#fff;border:1.5px solid var(--blue)}
+.stackup .su-top span{grid-row:1}
+.stackup .su-on{display:block;background:none;padding:2px 2px 0;font-size:13px;color:var(--muted)}
+.stackup .su-pair{align-items:stretch;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px;background:none;padding:0}
+.stackup .su-pair>div{align-content:start;display:grid;grid-template-columns:minmax(0,1fr);gap:2px;background:#dfe6fb;border-radius:10px;padding:14px 18px}
+.stackup .su-pair span{grid-column:1;grid-row:auto;margin-top:6px}
+.stackup .su-pair i{grid-column:1}
+.stackup .su-base{background:#d1eafa}
+@media (max-width:600px){.stackup>div{grid-template-columns:minmax(0,1fr)}.stackup span,.stackup .su-top span{grid-column:1;grid-row:auto;margin-top:6px}}
