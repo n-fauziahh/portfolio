@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/site.css?v=20261218g">
+<link rel="stylesheet" href="../css/site.css?v=20261219a">
 </head>
 <body>
 <div class="progress"></div>
@@ -112,6 +112,12 @@
 <section id="problem"><div class="wrap">
   <p class="chapter-tag"><i>1</i> The problem</p>
   <h2 class="short">Availability lived on paper and in planners’ heads</h2>
+  <figure class="exhibit">
+  <p class="ex-n">Where it breaks</p>
+  <p class="ex-t">The product already handles setup and assigning. Knowing who is away happens outside it.</p>
+  <div class="bp2"><div class="bp2-lanes"><span></span><span></span><span class="ln">Today</span><span class="ln nw">With Resource Availability</span></div><div class="bp2-s"><span class="bp2-flag"></span><p class="bp2-h"><span class="bp2-n">1</span>Set up resources</p><div class="bp2-c t"><span class="bp2-l">Today</span><p><b>Enterprise menu</b><br>User Manager, Fleet Manager</p></div><div class="bp2-c n"><span class="bp2-l">With Resource Availability</span><p>Same records, in one place: Resource Management</p></div></div><div class="bp2-s m"><span class="bp2-flag">Manual</span><p class="bp2-h"><span class="bp2-n">2</span>Someone is away</p><div class="bp2-c t"><span class="bp2-l">Today</span><p>Leave and repairs go on paper</p></div><div class="bp2-c n"><span class="bp2-l">With Resource Availability</span><p>Register it: with an end date, open-ended or repeating</p></div></div><div class="bp2-s m"><span class="bp2-flag">Manual</span><p class="bp2-h"><span class="bp2-n">3</span>Plan the day</p><div class="bp2-c t"><span class="bp2-l">Today</span><p>Planner checks memory and paper</p></div><div class="bp2-c n"><span class="bp2-l">With Resource Availability</span><p>See who is away as a striped block</p></div></div><div class="bp2-s"><span class="bp2-flag"></span><p class="bp2-h"><span class="bp2-n">4</span>Assign trips</p><div class="bp2-c t"><span class="bp2-l">Today</span><p><b>Trip Planner</b>, where everyone looks free</p></div><div class="bp2-c n"><span class="bp2-l">With Resource Availability</span><p>A warning before assigning someone who is away</p></div></div></div>
+  <p class="ex-s">Source: my interviews with two planners (May 2026) and the Business Requirement Document.</p>
+</figure>
   <div class="metrics" style="margin-top:24px">
     <div class="metric"><b>42</b><span>requirements in the Business Requirement Document</span></div>
     <div class="metric"><b>19</b><span>of them need design. I highlighted each one.</span></div>
@@ -128,7 +134,8 @@
 
 <section id="solution"><div class="wrap">
   <p class="chapter-tag"><i>2</i> The solution</p>
-  <h2 class="short">Planners see who can’t take a trip, right where they assign it</h2>
+  <h2 class="short">Planners log who can’t work, and see it right where they assign trips</h2>
+  <p class="short">Planners register when a driver, vehicle or trailer can’t work: with an end date, open-ended, or repeating every week or month. The Trip Planner then shows it while they assign trips.</p>
   <figure class="exhibit">
     <p class="ex-n">Where it lives</p>
     <p class="ex-t">I drew two places the feature could live. The final menu combines parts of both.</p>
@@ -154,6 +161,17 @@
     </div>
     <p class="why"><b>Why a mix:</b> management asked that every resource, team members included, be managed in one place.</p>
     <p class="ex-s">Source: my research report and Figma (May 2026), and the v10 prototype. <a href="brd-to-ia.html#ia">See why →</a></p>
+  </figure>
+  <figure class="exhibit">
+    <p class="ex-n">Scoping</p>
+    <p class="ex-t">I summed up the requirements, then split them into 8 phases with the product owner</p>
+    <p class="sc2-flow"><span><b>42</b> requirements</span><span class="ar">→</span><span><b>19</b> need design</span><span class="ar">→</span><span class="me"><b>8</b> phases</span></p>
+    <ul class="sc2-sum">
+      <li><b>Register</b> when a driver, vehicle or trailer can’t work: with an end date, open-ended, or repeating</li>
+      <li><b>See it</b> in the Trip Planner, while assigning trips</li>
+      <li><b>Later:</b> leave requests, driving hours, suggested drivers, and the office team</li></ul>
+    <ol class="sc2-g"><li><span class="sc2-n">1</span><b>Subgroup-level fleet</b><i>Tech only</i></li><li><span class="sc2-n">2</span><b>Fleet management and foundations</b><i>Design done</i></li><li><span class="sc2-n">3</span><b>Basic resource availability</b><i>Design done</i></li><li><span class="sc2-n">4</span><b>Richer driver availability</b><i>In design</i></li><li><span class="sc2-n">5</span><b>Driving hours integration</b><i>Upcoming</i></li><li><span class="sc2-n">6</span><b>Driving hours as planning information</b><i>In design</i></li><li><span class="sc2-n">7</span><b>Resource recommendations</b><i>In design</i></li><li><span class="sc2-n">8</span><b>Office personnel availability</b><i>Design done</i></li></ol>
+    <p class="ex-s">Source: the phases in my prototype’s Stages drawer, Oct–Nov 2026.</p>
   </figure>
   <figure class="exhibit">
     <p class="ex-n">The screen</p>
@@ -185,8 +203,8 @@
   <figure class="exhibit" id="how-built">
     <p class="ex-n">How I build it</p>
     <p class="ex-t">What happens when I type /prototype</p>
-    <div class="hb" role="img" aria-label="When I type /prototype, Claude asks where the design comes from, opens a branch, looks up the real tokens, icons and labels, builds from shared parts, checks classes, copy and clicks, and writes the flows. Then /prototype-commit makes a new version that I approve, and publishes one live link.">
-      <p class="hb-ask"><code>/prototype</code> add the leave warning to phase 4</p>
+    <div class="hb" role="img" aria-label="When I ask /prototype to build phase 2 from the information architecture and phases in Figma, Claude asks where the design comes from, opens a branch, looks up the real tokens, icons and labels, builds from shared parts, checks classes, copy and clicks, and writes the flows. Then /prototype-commit makes a new version that I approve, and publishes one live link.">
+      <p class="hb-ask"><code>/prototype</code> create the prototype for phase 2, from the information architecture and the phases in this Figma link</p>
       <ol class="hb-t"><li><span class="hb-n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.3 2.4c-.5.2-.8.6-.8 1.1M12 16h.01"/></svg></span><div><b>Ask</b><i>where the design comes from</i></div></li><li><span class="hb-n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="8" r="2"/><path d="M6 7v10M18 10c0 4-6 3-12 7"/></svg></span><div><b>Branch</b><i>off the live version</i></div><code>branch</code></li><li><span class="hb-n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></span><div><b>Look up</b><i>real tokens, icons, labels</i></div></li><li><span class="hb-n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><path d="M17 13v8M13 17h8"/></svg></span><div><b>Build</b><i>from shared parts</i></div><code>index.html</code></li><li><span class="hb-n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg></span><div><b>Check</b><i>classes, copy, clicks</i></div><code>fix list</code></li><li><span class="hb-n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 6h6a3 3 0 0 1 0 6h-2a3 3 0 0 0 0 6h6"/></svg></span><div><b>Write flows</b><i>each journey in words</i></div><code>FLOWS.md</code></li></ol>
       <div class="hb-ship"><span class="hb-n d"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 4v5c0 4-3 7.5-7 9-4-1.5-7-5-7-9V7z"/><path d="M9 12l2 2 4-4"/></svg></span><div><b><code>/prototype-commit</code></b><i>new version, approved by me, then published</i></div><span class="hb-ar">→</span><span class="hb-n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><div><b>One live link</b><i>developers read what changed</i></div></div>
     </div>

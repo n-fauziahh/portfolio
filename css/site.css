@@ -770,3 +770,49 @@ section{padding:clamp(56px,8vw,104px) 0}
  .eq-t code{font-size:10.5px}
  .eq-op{align-self:center;padding-top:22px}
 }
+/* RA problem: the service blueprint */
+.bp2{display:grid;grid-template-columns:132px repeat(4,minmax(0,1fr));grid-template-rows:auto auto auto auto;column-gap:10px;row-gap:8px;margin-top:8px}
+.bp2-lanes,.bp2-s{grid-row:1/-1;display:grid;grid-template-rows:subgrid}
+.bp2-lanes .ln{font-size:13px;font-weight:600;color:var(--muted);align-self:center}
+.bp2-lanes .ln.nw{color:var(--blue)}
+.bp2-flag{font:600 11px var(--display);letter-spacing:.05em;text-transform:uppercase;color:#b45309;min-height:14px;border-bottom:2px solid transparent;padding-bottom:4px}
+.bp2-s.m .bp2-flag{border-color:#f2c98d}
+.bp2-h{display:flex;align-items:center;gap:8px;font:600 14.5px var(--display);color:var(--ink);margin:0}
+.bp2-n{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#eef0f3;color:var(--ink-2);font:600 11.5px var(--display);flex:none}
+.bp2-s.m .bp2-n{background:#fbe7c8;color:#8a4b00}
+.bp2-c{border-radius:12px;padding:12px 14px}
+.bp2-c p{margin:0;font-size:13.5px;line-height:1.4;color:var(--ink-2)}
+.bp2-c p b{font-weight:600;color:var(--ink)}
+.bp2-c.t{background:#f5f6f8}
+.bp2-s.m .bp2-c.t{background:#fdf3e4}
+.bp2-s.m .bp2-c.t p{color:#7a4300}
+.bp2-c.n{background:#eef2fc}
+.bp2-c.n p{color:#1d3f7a}
+.bp2-l{display:none}
+@media (max-width:760px){
+ .bp2{grid-template-columns:minmax(0,1fr);grid-template-rows:none;row-gap:18px}
+ .bp2-lanes{display:none}
+ .bp2-s{grid-row:auto;grid-template-rows:none;gap:6px}
+ .bp2-flag{order:2;justify-self:start;border:0;padding:0;min-height:0;display:none}
+ .bp2-s.m .bp2-flag{display:block;position:static}
+ .bp2-s.m{grid-template-columns:1fr auto}
+ .bp2-s.m .bp2-h{grid-column:1;grid-row:1}
+ .bp2-s.m .bp2-flag{grid-column:2;grid-row:1;align-self:center}
+ .bp2-s.m .bp2-c{grid-column:1/-1}
+ .bp2-l{display:block;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+ .bp2-c.n .bp2-l{color:var(--blue)}
+ .bp2-s.m .bp2-c.t .bp2-l{color:#b45309}
+}
+/* RA solution: scoping */
+.sc2-flow{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:4px 0 14px;font-size:14px;color:var(--muted)}
+.sc2-flow b{font:500 26px var(--display);color:var(--ink);margin-right:4px}
+.sc2-flow .me b{color:var(--blue)}
+.sc2-flow .ar{color:var(--blue)}
+.sc2-sum{margin:0 0 18px;padding-left:18px;display:grid;gap:4px}
+.sc2-sum li{font-size:14px;color:var(--ink-2)}
+.sc2-g{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:1fr;gap:8px}
+.sc2-g li{background:#f5f6f8;border-radius:12px;padding:12px 14px;display:grid;grid-template-rows:auto 1fr auto;gap:6px}
+.sc2-n{font:600 12px var(--display);color:var(--blue)}
+.sc2-g b{font:600 14px/1.3 var(--display);color:var(--ink)}
+.sc2-g i{font-style:normal;font-size:12px;color:var(--muted)}
+@media (max-width:760px){.sc2-g{grid-template-columns:repeat(2,minmax(0,1fr))}.sc2-g li{padding:10px 12px}.sc2-g b{font-size:13px}}
