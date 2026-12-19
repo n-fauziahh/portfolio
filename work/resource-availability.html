@@ -31,7 +31,7 @@
     <div><dt>Timeline</dt><dd>May – Nov 2026</dd></div>
     <div><dt>Tools</dt><dd>Claude Code, GitHub, Obsidian, Figma, Lyssna (testing), Microsoft Clarity (analytics), BERT (theme clustering)</dd></div>
   </dl>
-  <nav class="toc" aria-label="On this page"><a href="#summary">Summary</a><a href="#journey">The journey</a><a href="#problem">1 · Problem</a><a href="#solution">2 · Solution</a><a href="#tested">3 · Tested</a><a href="#delivery">4 · Delivery</a><a href="#fit">What it shows</a><a href="#deeper">Go deeper</a></nav>
+  <nav class="toc" aria-label="On this page"><a href="#summary">Summary</a><a href="#journey">The journey</a><a href="#problem">1 · Problem</a><a href="#solution">2 · Solution</a><a href="#build">3 · Build</a><a href="#tested">4 · Tested</a><a href="#delivery">5 · Delivery</a><a href="#fit">What it shows</a><a href="#deeper">Go deeper</a></nav>
 </header>
 
 <section id="summary"><div class="wrap">
@@ -44,24 +44,7 @@
 </div></section>
 
 
-<section id="setup"><div class="wrap">
-  <figure class="exhibit">
-    <p class="ex-n">The setup</p>
-    <p class="ex-t">Before prototyping: the designer’s workspace</p>
-    <div class="eq" role="img" aria-label="Clone the prototype repo, then open Claude Code in the repo folder. Claude reads the house rules in CLAUDE.md, a safety hook and the skills, and builds with the product’s real styles and ready-made parts. Together they make my prototype. The styles come from the product code, exported by the frontend team.">
-      <p class="eq-steps"><span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9"/><path d="M12 11v9M9 17l3 3 3-3"/></svg>Clone the repo</span><span class="eq-ar">→</span><span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>Open Claude Code in the repo folder</span></p>
-      <div class="eq-row">
-        <div class="eq-g"><p>Claude reads</p><div class="eq-ts"><div class="eq-t"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg><b>Rules</b><code>CLAUDE.md</code></div><div class="eq-t"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><b>Safety</b><code>hook</code></div><div class="eq-t"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 7h6"/></svg><b>Guides</b><code>skills</code></div></div><div class="eq-cs"><span>Never invent a colour</span><span>Blocks saves to live</span><span>e.g. /prototype</span></div></div>
-        <span class="eq-op">+</span>
-        <div class="eq-g"><p>Claude builds with</p><div class="eq-ts"><div class="eq-t"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="18" rx="2"/><path d="M10 8l5-4 5 5-10 10"/><circle cx="6.5" cy="17" r="1"/></svg><b>Styles</b><code>design-system/</code></div><div class="eq-t"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/><rect x="8" y="3" width="8" height="8" rx="1"/></svg><b>Parts</b><code>_shared/</code></div></div><div class="eq-cs"><span>Real product CSS</span><span>Menu, filters</span></div></div>
-        <span class="eq-op">=</span>
-        <div class="eq-g eq-res"><p>Result</p><div class="eq-ts"><div class="eq-t me"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 9v11"/></svg><b>Prototype</b><code>resource-availability/</code></div></div><div class="eq-cs"><span>The screens I test</span></div></div>
-      </div>
-      <p class="eq-src"><span class="eq-c"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 5l-2 14"/></svg>Product code</span><span class="eq-ar">→</span><span class="eq-c"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M8 7l4-4 4 4"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>Frontend export</span><span class="eq-ar">→</span><span class="eq-c"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="18" rx="2"/><path d="M10 8l5-4 5 5-10 10"/><circle cx="6.5" cy="17" r="1"/></svg>Styles</span><em>where the styles come from</em></p>
-    </div>
-    <p class="ex-s">Source: the team’s prototype repo and the design system’s own readme, Aug–Nov 2026. The setup is the team’s. I added 5 of the house rules.</p>
-  </figure>
-</div></section>
+
 
 <section id="journey"><div class="wrap">
   <figure class="exhibit">
@@ -138,7 +121,7 @@
   <p class="short">Planners register when a driver, vehicle or trailer can’t work: with an end date, open-ended, or repeating every week or month. The Trip Planner then shows it while they assign trips.</p>
   <figure class="exhibit">
     <p class="ex-n">Where it lives</p>
-    <p class="ex-t">I drew two places the feature could live. The final menu combines parts of both.</p>
+    <p class="ex-t">First: where should it live? I drew two options, and the final menu combines parts of both.</p>
     <div class="ia">
       <figure><a href="../assets/resource-availability/ia-alt1.webp" target="_blank" rel="noopener" title="Open full size"><img src="../assets/resource-availability/ia-alt1.webp" alt="Information architecture alternative 1: availability set inside the Trip Planner and the fleet lists" loading="lazy"></a><span class="tag">Alternative 1</span><p>Availability is set inside the Trip Planner. Fleet admin stays where it is.</p></figure>
       <figure><a href="../assets/resource-availability/ia-alt2.webp" target="_blank" rel="noopener" title="Open full size"><img src="../assets/resource-availability/ia-alt2.webp" alt="Information architecture alternative 2: a new Resource Availability menu next to the Trip Planner" loading="lazy"></a><span class="tag">Alternative 2</span><p>A new Resource Availability menu next to the Trip Planner.</p></figure>
@@ -164,7 +147,7 @@
   </figure>
   <figure class="exhibit">
     <p class="ex-n">Scoping</p>
-    <p class="ex-t">I summed up the requirements, then split them into 8 phases with the product owner</p>
+    <p class="ex-t">Then: what comes first? I summed up the requirements and split them into 8 phases with the product owner.</p>
     <p class="sc2-flow"><span><b>42</b> requirements</span><span class="ar">→</span><span><b>19</b> need design</span><span class="ar">→</span><span class="me"><b>8</b> phases</span></p>
     <ul class="sc2-sum">
       <li><b>Register</b> when a driver, vehicle or trailer can’t work: with an end date, open-ended, or repeating</li>
@@ -173,9 +156,40 @@
     <ol class="sc2-g"><li><span class="sc2-n">1</span><b>Subgroup-level fleet</b><i>Tech only</i></li><li><span class="sc2-n">2</span><b>Fleet management and foundations</b><i>Design done</i></li><li><span class="sc2-n">3</span><b>Basic resource availability</b><i>Design done</i></li><li><span class="sc2-n">4</span><b>Richer driver availability</b><i>In design</i></li><li><span class="sc2-n">5</span><b>Driving hours integration</b><i>Upcoming</i></li><li><span class="sc2-n">6</span><b>Driving hours as planning information</b><i>In design</i></li><li><span class="sc2-n">7</span><b>Resource recommendations</b><i>In design</i></li><li><span class="sc2-n">8</span><b>Office personnel availability</b><i>Design done</i></li></ol>
     <p class="ex-s">Source: the phases in my prototype’s Stages drawer, Oct–Nov 2026.</p>
   </figure>
+</div></section>
+
+<section id="build"><div class="wrap">
+  <p class="chapter-tag"><i>3</i> The build</p>
+  <h2 class="short">I built each phase as a working prototype, on the product’s real design system</h2>
+  <figure class="exhibit" id="setup">
+    <p class="ex-n">The setup</p>
+    <p class="ex-t">Before building: what every designer’s workspace has</p>
+    <div class="eq" role="img" aria-label="Clone the prototype repo, then open Claude Code in the repo folder. Claude reads the house rules in CLAUDE.md, a safety hook and the skills, and builds with the product’s real styles and ready-made parts. Together they make my prototype. The styles come from the product code, exported by the frontend team.">
+      <p class="eq-steps"><span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9"/><path d="M12 11v9M9 17l3 3 3-3"/></svg>Clone the repo</span><span class="eq-ar">→</span><span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>Open Claude Code in the repo folder</span></p>
+      <div class="eq-row">
+        <div class="eq-g"><p>Claude reads</p><div class="eq-ts"><div class="eq-t"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg><b>Rules</b><code>CLAUDE.md</code></div><div class="eq-t"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><b>Safety</b><code>hook</code></div><div class="eq-t"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 7h6"/></svg><b>Guides</b><code>skills</code></div></div><div class="eq-cs"><span>Never invent a colour</span><span>Blocks saves to live</span><span>e.g. /prototype</span></div></div>
+        <span class="eq-op">+</span>
+        <div class="eq-g"><p>Claude builds with</p><div class="eq-ts"><div class="eq-t"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="18" rx="2"/><path d="M10 8l5-4 5 5-10 10"/><circle cx="6.5" cy="17" r="1"/></svg><b>Styles</b><code>design-system/</code></div><div class="eq-t"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/><rect x="8" y="3" width="8" height="8" rx="1"/></svg><b>Parts</b><code>_shared/</code></div></div><div class="eq-cs"><span>Real product CSS</span><span>Menu, filters</span></div></div>
+        <span class="eq-op">=</span>
+        <div class="eq-g eq-res"><p>Result</p><div class="eq-ts"><div class="eq-t me"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 9v11"/></svg><b>Prototype</b><code>resource-availability/</code></div></div><div class="eq-cs"><span>The screens I test</span></div></div>
+      </div>
+      <p class="eq-src"><span class="eq-c"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 5l-2 14"/></svg>Product code</span><span class="eq-ar">→</span><span class="eq-c"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M8 7l4-4 4 4"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>Frontend export</span><span class="eq-ar">→</span><span class="eq-c"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="18" rx="2"/><path d="M10 8l5-4 5 5-10 10"/><circle cx="6.5" cy="17" r="1"/></svg>Styles</span><em>where the styles come from</em></p>
+    </div>
+    <p class="ex-s">Source: the team’s prototype repo and the design system’s own readme, Aug–Nov 2026. The setup is the team’s. I added 5 of the house rules.</p>
+  </figure>
+  <figure class="exhibit" id="how-built">
+    <p class="ex-n">How I build it</p>
+    <p class="ex-t">How a phase gets built: what happens when I ask /prototype</p>
+    <div class="hb" role="img" aria-label="When I ask /prototype to build phase 2 from the information architecture and phases in Figma, Claude asks where the design comes from, opens a branch, looks up the real tokens, icons and labels, builds from shared parts, checks classes, copy and clicks, and writes the flows. Then /prototype-commit makes a new version that I approve, and publishes one live link.">
+      <p class="hb-ask"><code>/prototype</code> create the prototype for phase 2, from the information architecture and the phases in this Figma link</p>
+      <ol class="hb-t"><li><span class="hb-n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.3 2.4c-.5.2-.8.6-.8 1.1M12 16h.01"/></svg></span><div><b>Ask</b><i>where the design comes from</i></div></li><li><span class="hb-n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="8" r="2"/><path d="M6 7v10M18 10c0 4-6 3-12 7"/></svg></span><div><b>Branch</b><i>off the live version</i></div><code>branch</code></li><li><span class="hb-n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></span><div><b>Look up</b><i>real tokens, icons, labels</i></div></li><li><span class="hb-n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><path d="M17 13v8M13 17h8"/></svg></span><div><b>Build</b><i>from shared parts</i></div><code>index.html</code></li><li><span class="hb-n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg></span><div><b>Check</b><i>classes, copy, clicks</i></div><code>fix list</code></li><li><span class="hb-n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 6h6a3 3 0 0 1 0 6h-2a3 3 0 0 0 0 6h6"/></svg></span><div><b>Write flows</b><i>each journey in words</i></div><code>FLOWS.md</code></li></ol>
+      <div class="hb-ship"><span class="hb-n d"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 4v5c0 4-3 7.5-7 9-4-1.5-7-5-7-9V7z"/><path d="M9 12l2 2 4-4"/></svg></span><div><b><code>/prototype-commit</code></b><i>new version, approved by me, then published</i></div><span class="hb-ar">→</span><span class="hb-n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><div><b>One live link</b><i>developers read what changed</i></div></div>
+    </div>
+    <p class="ex-s">Source: the team’s prototype skills, up to 4 Nov 2026. Team members wrote both. Mine: the copy check (step 5), the shared starters (step 4), and the four files. <a href="prototype-workflow.html#map">See the full skill →</a></p>
+  </figure>
   <figure class="exhibit">
     <p class="ex-n">The screen</p>
-    <p class="ex-t">Anyone who’s away shows up as a striped block on the planning board</p>
+    <p class="ex-t">The result: anyone who’s away shows up as a striped block on the planning board</p>
     <div class="browser">
       <div class="bar-top"><i></i><i></i><i></i><span>resource-availability/prototype/?tab=phase-3&amp;sub=trip-planner</span><b>v10</b></div>
       <div class="scr"><img src="../assets/resource-availability/trip-planner.webp" alt="Trip Planner with hatched unavailability blocks for cleaning, inactive and maintenance" loading="lazy">
@@ -200,23 +214,13 @@
     <p class="tour-cap" aria-live="polite"></p>
     <p class="ex-s">Screens from prototype v10, 4 Nov 2026. Names, companies and places are made up. Greyed flows aren’t designed yet, or have no screen. A team member built the Stages drawer. The phases and screens are mine.</p>
   </figure>
-  <figure class="exhibit" id="how-built">
-    <p class="ex-n">How I build it</p>
-    <p class="ex-t">What happens when I type /prototype</p>
-    <div class="hb" role="img" aria-label="When I ask /prototype to build phase 2 from the information architecture and phases in Figma, Claude asks where the design comes from, opens a branch, looks up the real tokens, icons and labels, builds from shared parts, checks classes, copy and clicks, and writes the flows. Then /prototype-commit makes a new version that I approve, and publishes one live link.">
-      <p class="hb-ask"><code>/prototype</code> create the prototype for phase 2, from the information architecture and the phases in this Figma link</p>
-      <ol class="hb-t"><li><span class="hb-n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.3 2.4c-.5.2-.8.6-.8 1.1M12 16h.01"/></svg></span><div><b>Ask</b><i>where the design comes from</i></div></li><li><span class="hb-n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="8" r="2"/><path d="M6 7v10M18 10c0 4-6 3-12 7"/></svg></span><div><b>Branch</b><i>off the live version</i></div><code>branch</code></li><li><span class="hb-n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></span><div><b>Look up</b><i>real tokens, icons, labels</i></div></li><li><span class="hb-n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><path d="M17 13v8M13 17h8"/></svg></span><div><b>Build</b><i>from shared parts</i></div><code>index.html</code></li><li><span class="hb-n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg></span><div><b>Check</b><i>classes, copy, clicks</i></div><code>fix list</code></li><li><span class="hb-n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 6h6a3 3 0 0 1 0 6h-2a3 3 0 0 0 0 6h6"/></svg></span><div><b>Write flows</b><i>each journey in words</i></div><code>FLOWS.md</code></li></ol>
-      <div class="hb-ship"><span class="hb-n d"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 4v5c0 4-3 7.5-7 9-4-1.5-7-5-7-9V7z"/><path d="M9 12l2 2 4-4"/></svg></span><div><b><code>/prototype-commit</code></b><i>new version, approved by me, then published</i></div><span class="hb-ar">→</span><span class="hb-n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><div><b>One live link</b><i>developers read what changed</i></div></div>
-    </div>
-    <p class="ex-s">Source: the team’s prototype skills, up to 4 Nov 2026. Team members wrote both. Mine: the copy check (step 5), the shared starters (step 4), and the four files. <a href="prototype-workflow.html#map">See the full skill →</a></p>
-  </figure>
 </div></section>
 
 <section id="tested"><div class="wrap">
-  <p class="chapter-tag"><i>3</i> Tested</p>
+  <p class="chapter-tag"><i>4</i> Tested</p>
   <h2 class="short">A planner in France tried phases 2 and 3, and told me what worked and what was missing</h2>
   <figure class="exhibit">
-    <p class="ex-n">What she said</p>
+    <p class="ex-n">What the planner said</p>
     <p class="ex-t">Easy to understand, with three requests for later</p>
     <div class="arrows">
       <div><p><b>Worked</b>“Very easy to understand. It keeps the same visual language as the rest of the TMS.”</p></div>
@@ -230,7 +234,7 @@
 </div></section>
 
 <section id="delivery"><div class="wrap">
-  <p class="chapter-tag"><i>4</i> The delivery</p>
+  <p class="chapter-tag"><i>5</i> The delivery</p>
   <h2 class="short">Every version says what changed, and why</h2>
   <figure class="exhibit" id="versions-page">
     <p class="ex-n">The release notes</p>
@@ -265,7 +269,7 @@
   <figure class="exhibit">
     <div class="fit">
       <div class="fit-h"><span>What I do</span><span>How it showed up here</span><span>Evidence</span></div>
-      <div><span>Turn a broad problem into a prototype people can try</span><span>The Business Requirement Document became a working HTML prototype</span><a href="#solution">The screen</a></div>
+      <div><span>Turn a broad problem into a prototype people can try</span><span>The Business Requirement Document became a working HTML prototype</span><a href="#build">The screen</a></div>
       <div><span>Find out how people really work</span><span>Interviews with planners in Poland, turned into 24 insights</span><a href="research-repository.html">Research skill</a></div>
       <div><span>Build on the design system, not next to it</span><span>The prototype is built from the design system’s real components</span><a href="prototype-workflow.html">How I built it</a></div>
                               <div><span>Make complex work simple, within legal limits</span><span>Planners see that a driver is away, but never why, because Legal does not allow it</span><a href="#tested">Test session</a></div>
